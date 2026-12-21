@@ -1,0 +1,4 @@
+#!/bin/sh
+# Yerel kaynak kütüphanesi (NotebookLM gerektirmez). Yardım: ortaklar/araclar/kaynak -h
+# Asıl iş: arac.py (macOS/Linux/Windows ortak).
+cd "$(dirname "$0")/../.." && exec "$(command -v python3 || command -v python)" ortaklar/araclar/arac.py kaynak "$@"

@@ -1,0 +1,334 @@
+#!/usr/bin/env python3
+"""Çalışma kaydı (calismalar/calismalar.json).
+
+Kullanım:
+  ortaklar/araclar/calisma liste                 aktif ve arşivdeki çalışmalar
+  ortaklar/araclar/calisma baslat                oturum başı bağlamı (SessionStart hook)
+  ortaklar/araclar/calisma ekle KOD "AD" --tur T --dil D [--hedef H] [--klasor K] [--durum S]
+  ortaklar/araclar/calisma durum KOD "yeni durum"
+  ortaklar/araclar/calisma arsivle KOD [--not "neden"]
+  ortaklar/araclar/calisma geri KOD              arşivden aktife al
+  ortaklar/araclar/calisma kural KOD "kural"     çalışmaya özel kural ekle (o çalışmanın klasörüne)
+  ortaklar/araclar/calisma ayar [ANAHTAR DEGER]  ortaklar/ayarlar.json'u göster/değiştir
+                                                 (ilk_kurulum_tamam, gemini_birlikte_calisma, notebooklm: true/false)
+  ekle ... --alan ALAN   aynı alanda birden çok çalışma varsa: calismalar/ALAN/KOD/ + calismalar/ALAN/ortak/
+
+Her çalışmanın kendi klasörü (varsayılan calismalar/KOD/) ve o klasörde
+CALISMAYA-OZEL-KURALLAR.md dosyası vardır. Bir çalışmanın kuralı başka çalışmaya uygulanmaz.
+"""
+import argparse
+import datetime
+import json
+import os
+import sys
+
+KOK = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DOSYA = os.path.join(KOK, "calismalar", "calismalar.json")
+KURAL_DOSYASI = "CALISMAYA-OZEL-KURALLAR.md"
+AYAR = os.path.join(KOK, "ortaklar", "ayarlar.json")
+VARSAYILAN = {"ilk_kurulum_tamam": False, "gemini_birlikte_calisma": False, "notebooklm": False,
+              "kullanici_adi": "", "rehber_adim": 1, "zotero": False, "gelistirici_modu": False, "eposta": ""}
+
+
+def ayar_oku():
+    v = dict(VARSAYILAN)
+    if os.path.exists(AYAR):
+        with open(AYAR, encoding="utf-8") as f:
+            v.update(json.load(f))
+    return v
+
+
+def ayar_yaz(v):
+    with open(AYAR, "w", encoding="utf-8") as f:
+        json.dump(v, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
+
+def handoff_kur(c):
+    """Yalnızca Gemini ile birlikte çalışılıyorsa: ortaklar/handoff/<alan ya da kod>/."""
+    if not ayar_oku()["gemini_birlikte_calisma"]:
+        return None
+    ad = c.get("alan") or c["kod"]
+    d = os.path.join(KOK, "ortaklar", "handoff", ad)
+    os.makedirs(d, exist_ok=True)
+    for f, bas in [("claude-istek.md", "Claude → Gemini istekleri"), ("gemini-bulgular.md", "Gemini bulguları"),
+                   ("gemini-istek.md", "Gemini → Claude istekleri")]:
+        fp = os.path.join(d, f)
+        if not os.path.exists(fp):
+            with open(fp, "w", encoding="utf-8") as fh:
+                fh.write(f"# {bas} — {ad}\n\nBiçim: ortaklar/handoff/README.md\n")
+    return os.path.relpath(d, KOK)
+TURLER = ["araştırma makalesi", "vaka raporu", "derleme", "okul projesi", "bildiri", "diğer"]
+
+
+def oku():
+    with open(DOSYA, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def yaz(v):
+    tmp = DOSYA + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(v, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    os.replace(tmp, DOSYA)
+
+
+def bugun():
+    return datetime.date.today().isoformat()
+
+
+def bul(liste, kod):
+    for i, c in enumerate(liste):
+        if c["kod"] == kod:
+            return i
+    return None
+
+
+def kural_yolu(c):
+    return c.get("kurallar") or os.path.join(c.get("klasor") or f"calismalar/{c['kod']}/", KURAL_DOSYASI)
+
+
+def klasor_kur(c):
+    k = os.path.join(KOK, c["klasor"])
+    os.makedirs(k, exist_ok=True)
+    kp = os.path.join(KOK, kural_yolu(c))
+    if not os.path.exists(kp):
+        with open(kp, "w", encoding="utf-8") as f:
+            f.write(f"# Çalışmaya özel kurallar — {c['ad']} [{c['kod']}]\n\n"
+                    "Bu dosyadaki kurallar YALNIZCA bu çalışmada geçerlidir; başka çalışmaya aktarılmaz.\n"
+                    "Genel kurallar: AGENTS.md ve .claude/ altındaki skill/ajanlar.\n\n"
+                    f"- Tür: {c['tur']} · Dil: {c['dil']}" + (f" · Hedef: {c['hedef']}" if c.get('hedef') else "") + "\n\n"
+                    "## Kurallar\n")
+    np_ = os.path.join(k, "NOTLAR.md")
+    if not os.path.exists(np_):
+        with open(np_, "w", encoding="utf-8") as f:
+            f.write(f"# {c['ad']} — notlar\n")
+
+
+def satir(n, c):
+    hedef = f" → {c['hedef']}" if c.get("hedef") else ""
+    return (f"{n}. {c['ad']} [{c['kod']}] — {c['tur']}, {c['dil']}{hedef}\n"
+            f"   Klasör: {c.get('klasor') or '—'} · Özel kurallar: {kural_yolu(c)}\n"
+            f"   Durum: {c.get('durum') or '—'} (güncelleme {c.get('guncelleme', '—')})")
+
+
+def liste(v):
+    print("AKTİF ÇALIŞMALAR")
+    print("\n".join(satir(i, c) for i, c in enumerate(v["aktif"], 1)) or "(yok)")
+    print("\nARŞİV")
+    for c in v["arsiv"]:
+        print(f"- {c['ad']} [{c['kod']}] — arşiv {c.get('arsiv_tarihi', '—')}"
+              + (f": {c['arsiv_notu']}" if c.get("arsiv_notu") else ""))
+    if not v["arsiv"]:
+        print("(boş)")
+
+
+def rehber_ipucu(n):
+    p = os.path.join(KOK, "ortaklar", "rehber", "ipuclari.md")
+    if not os.path.exists(p):
+        return ""
+    import re
+    for satir_ in open(p, encoding="utf-8"):
+        m = re.match(r"(\d+)\. (.*)", satir_)
+        if m and int(m.group(1)) == n:
+            return m.group(2).strip()
+    return ""
+
+
+def baslat(v, bicim="claude"):
+    ay = ayar_oku()
+    gemini = bicim == "antigravity"
+    akt = v["aktif"]
+    if akt:
+        govde = "\n".join(satir(i, c) for i, c in enumerate(akt, 1))
+    else:
+        govde = "(Aktif çalışma yok.)"
+    metin = (
+        "ÇALIŞMA SEÇİMİ (oturum başı, calismalar/calismalar.json):\n"
+        f"{govde}\n\n"
+        "Yönerge: Kullanıcının bu oturumdaki ilk mesajına yanıt verirken, mesaj hangi çalışmayla "
+        "ilgili olduğunu açıkça söylemiyorsa önce yukarıdaki aktif çalışmaları numaralı liste olarak "
+        "göster ve hangisiyle çalışılacağını sor; 'yeni çalışma' ve 'bir çalışmayı arşive al' "
+        "seçeneklerini de ekle. Mesaj bir çalışmayı açıkça adlandırıyorsa sormadan o çalışmayla başla "
+        "ve tek satırla hangi çalışmada olduğunu belirt. Bunu yalnızca ilk mesajda yap. Seçilen çalışmanın "
+        "türüne ve diline göre kuralları uygula (İngilizce metinlerde `ingilizce-makale` skill'i, "
+        "Türkçe makalede `akademik-editor`, çalışmaya özel skill varsa o). Ekleme/arşivleme/durum güncelleme "
+        "için `ortaklar/araclar/calisma` betiğini kullan.\n"
+        "Klasör ve kural yalıtımı: Çalışma seçilince önce o çalışmanın 'Özel kurallar' dosyasını (ve "
+        "varsa alanının ortak/ALAN-KURALLARI.md'sini) oku. O çalışmaya ait her yeni dosyayı yalnızca o "
+        "çalışmanın klasörüne, aynı alandaki çalışmaların ortak malzemesini calismalar/ALAN/ortak/'a, "
+        "her çalışmada kullanılacak araç/şablonu ortaklar/'a kaydet. Kural ayrımına kendin karar ver: "
+        "bir çalışmanın içeriğine özgü karar → `calisma kural KOD \"...\"`; iş akışı, araç, literatür "
+        "tarama vb. her çalışmaya yarayacak iyileştirme → doğrudan AGENTS.md/skill/ajana ekle ve "
+        "kullanıcıya tek satırla bildir. Bir çalışmanın özel kuralını başka çalışmaya asla uygulama.\n"
+        "Kaynaklar: " + ("NotebookLM açık (notebooklm-kaynak skill'i); yerel kütüphane `ortaklar/araclar/kaynak` da kullanılabilir."
+                         if ay["notebooklm"] else
+                         "NotebookLM KULLANILMIYOR — kaynak sorgusu için yalnızca yerel kütüphane: "
+                         "`ortaklar/araclar/kaynak ara/sayi/sayfa/kart` (PDF'i baştan sona okuma).") + "\n"
+        + (("Gemini–Claude ortak düzen AÇIK: sen (Gemini) bu klasörde analiz/kaynak tarafısın — çalışma metinlerini ve "
+            "ortaklar/araclar/ dosyalarını düzenlemezsin; işlerin ortaklar/handoff/<alan|kod>/claude-istek.md'de, "
+            "bulguların gemini-bulgular.md'ye (README orada)."
+            if ay["gemini_birlikte_calisma"] else
+            "Asistan: Gemini (Antigravity) — tek başına çalışıyorsun; AGENTS.md'deki tüm işleri sen yaparsın. "
+            "Beceriler .agents/skills.json ile .claude/skills/'ten gelir; bir beceri ya da AGENTS.md bir "
+            "'ajan'dan (akademik-editor, academic-editor-en, kaynak-arastirmaci) söz ederse .claude/agents/<ad>.md "
+            "dosyasını oku ve talimatını kendin uygula. claude -p çağırma.") if gemini else
+           ("Gemini: " + ("birlikte çalışma AÇIK — istek/bulgu dosyaları ortaklar/handoff/<alan|kod>/ (README orada)."
+                          if ay["gemini_birlikte_calisma"] else
+                          "KAPALI — handoff klasörünü kullanma, Gemini'den söz etme, claude -p çağırma.")))
+    )
+    ipucu = rehber_ipucu(ay.get("rehber_adim", 1))
+    if ipucu and ay["ilk_kurulum_tamam"]:
+        metin += ("\nGÜNÜN İPUCU (ilk yanıtının sonunda 1–2 cümleyle, kendi sözlerinle anlat; sonra "
+                  f"`ortaklar/araclar/calisma ayar rehber_adim {ay.get('rehber_adim', 1) + 1}` çalıştır; "
+                  "ayrıntı ortaklar/rehber/ipuclari.md): " + ipucu)
+    if ay.get("gelistirici_modu") and os.path.isfile(os.path.join(KOK, "gelistirici", "GELISTIRICI.md")):
+        metin += ("\nGELİŞTİRİCİ MODU AÇIK (yalnız bu bilgisayarda; pakete girmez): Çalışma listesine "
+                  "'Geliştirici modu — asistan klasörü ve araçları geliştirme' seçeneğini de ekle. Seçilirse "
+                  "çalışma kurallarını uygulama; gelistirici/GELISTIRICI.md'yi oku ve ona göre çalış.")
+    if not ay["ilk_kurulum_tamam"]:
+        metin = (
+            "İLK KULLANIM: Bu bilgisayarda asistan ilk kez açılıyor. Kullanıcı yapay zekâ bilmeyen bir hekim "
+            "olabilir; teknik terim kullanmadan, kısa adımlarla yönlendir:\n"
+            "1) Kendini tanıt: 'Ben makale asistanınızım; her şeyi sohbetle yaparız, komut bilmeniz gerekmez.' "
+            "Neler yapabildiğini 5 maddeyle say (çalışma klasörü açma, İngilizce/Türkçe makale ve vaka raporu "
+            "yazma-düzenleme, kaynak/PDF kütüphanesi ve literatür tarama, kaynakça ve uydurma kontrolü, yapay zekâ "
+            "dili ve intihal kontrolü).\n"
+            + ("2) Sor: adı (isteğe bağlı), Claude Code'u da kullanıyor mu (kullanıyorsa ikisi ortak düzende çalışır: "
+               "gemini_birlikte_calisma true), NotebookLM kullanıyor mu. "
+               if gemini else
+               "2) Sor: adı (isteğe bağlı), Gemini/Antigravity'yi de kullanıyor mu, NotebookLM kullanıyor mu. ")
+            + "Cevaplara göre `ortaklar/araclar/calisma ayar ...` ile ayarla (varsayılan ikisi de false).\n"
+            "3) `ortaklar/araclar/doktor --kur` çalıştır: işletim sistemini kendisi algılar, yalnız o sisteme gerekenleri kurar (ilk seferde birkaç dakika; kullanıcıya bekleyeceğini söyle); kalan eksik varsa ne yapacağını sade dille söyle. " + ("" if gemini else "Ardından token tasarrufu sağlayan RTK ve kullanım yüzdesini gösteren durum satırını kurmak isteyip istemediğini sor; evet derse `ortaklar/ide-araclari/kur` çalıştır. ") + "Zotero kullanıp kullanmadığını da sor; kullanıyorsa `ortaklar/ide-araclari/BENIOKU.md` Zotero adımlarıyla kur ve `calisma ayar zotero true` yap (kaynaklar otomatik eklenir).\n"
+            "4) İlk çalışmasını sor (ad, tür, dil, hedef dergi; aynı konuda birden çok makale varsa alan adı) ve "
+            "`calisma ekle` ile oluştur; PDF'lerini o klasörün kaynaklar/ altına koymasını söyle ve "
+            "`kaynak tara` ile kütüphaneye al.\n"
+            "5) Rehberi kullanıcıya okutma: 'Her yeni sohbette size bir küçük ipucu vereceğim' de "
+            "(ortaklar/rehber/ipuclari.md, rehber_adim=1'den başlar).\n"
+            "6) Sonunda `calisma ayar ilk_kurulum_tamam true` çalıştır ve 'Bundan sonra yeni sohbet açtığınızda "
+            "çalışmalarınızı listeleyeceğim' de.\n\n" + metin)
+    if gemini:  # Antigravity SessionStart sözleşmesi (.agents/hooks.json)
+        print(json.dumps({"injectSteps": [{"systemMessage": {"systemMessage": metin}}]}, ensure_ascii=False))
+    else:
+        print(json.dumps({"hookSpecificOutput": {"hookEventName": "SessionStart",
+                                                 "additionalContext": metin}}, ensure_ascii=False))
+
+
+def main():
+    p = argparse.ArgumentParser(prog="calisma")
+    s = p.add_subparsers(dest="komut", required=True)
+    s.add_parser("liste")
+    s.add_parser("baslat").add_argument("--bicim", choices=["claude", "antigravity"], default="claude",
+                                        help="oturum başı çıktısı: Claude Code ya da Antigravity (Gemini)")
+    e = s.add_parser("ekle")
+    e.add_argument("kod")
+    e.add_argument("ad")
+    e.add_argument("--tur", required=True, choices=TURLER)
+    e.add_argument("--dil", required=True)
+    e.add_argument("--hedef", default="")
+    e.add_argument("--klasor", default="", help="varsayılan: calismalar/KOD/")
+    e.add_argument("--durum", default="Yeni")
+    d = s.add_parser("durum")
+    d.add_argument("kod")
+    d.add_argument("metin")
+    a = s.add_parser("arsivle")
+    a.add_argument("kod")
+    a.add_argument("--not", dest="not_", default="")
+    g = s.add_parser("geri")
+    g.add_argument("kod")
+    k = s.add_parser("kural")
+    k.add_argument("kod")
+    k.add_argument("metin")
+    e.add_argument("--alan", default="", help="aynı konudaki çalışmaları gruplar: calismalar/ALAN/KOD/")
+    y = s.add_parser("ayar")
+    y.add_argument("anahtar", nargs="?")
+    y.add_argument("deger", nargs="?")
+    arg = p.parse_args()
+
+    if arg.komut == "ayar":
+        ay = ayar_oku()
+        if arg.anahtar and arg.deger is None:
+            if arg.anahtar not in VARSAYILAN:
+                sys.exit(f"Bilinmeyen ayar: {arg.anahtar} (geçerli: {', '.join(VARSAYILAN)})")
+            return print(json.dumps({arg.anahtar: ay.get(arg.anahtar)}, ensure_ascii=False))
+        if arg.anahtar:
+            if arg.anahtar not in VARSAYILAN:
+                sys.exit(f"Bilinmeyen ayar: {arg.anahtar} (geçerli: {', '.join(VARSAYILAN)})")
+            d = arg.deger or ""
+            t = VARSAYILAN[arg.anahtar]
+            ay[arg.anahtar] = (d.lower() in ("true", "evet", "1", "açık") if isinstance(t, bool)
+                               else int(d) if isinstance(t, int) else d)
+            ayar_yaz(ay)
+        return print(json.dumps(ay, ensure_ascii=False, indent=2))
+    if not os.path.exists(DOSYA):
+        os.makedirs(os.path.dirname(DOSYA), exist_ok=True)
+        yaz({"aktif": [], "arsiv": []})
+
+    v = oku()
+    if arg.komut == "liste":
+        return liste(v)
+    if arg.komut == "baslat":
+        return baslat(v, arg.bicim)
+    if arg.komut == "ekle":
+        import re
+        if not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,40}", arg.kod):
+            sys.exit("Çalışma kodu küçük harf, rakam ve tire içermeli; Türkçe karakter ve boşluk olmamalı (ör. vaka-migren-2027).")
+        if arg.alan and not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,40}", arg.alan):
+            sys.exit("Alan adı küçük harf, rakam ve tire içermeli (ör. kalp-yetmezligi).")
+        if bul(v["aktif"], arg.kod) is not None or bul(v["arsiv"], arg.kod) is not None:
+            sys.exit(f"Bu kod zaten var: {arg.kod}")
+        c = {"kod": arg.kod, "ad": arg.ad, "tur": arg.tur, "dil": arg.dil,
+             "hedef": arg.hedef,
+             "klasor": arg.klasor or (f"calismalar/{arg.alan}/{arg.kod}/" if arg.alan else f"calismalar/{arg.kod}/"),
+             "durum": arg.durum, "guncelleme": bugun()}
+        if arg.alan:
+            c["alan"] = arg.alan
+            os.makedirs(os.path.join(KOK, "calismalar", arg.alan, "ortak"), exist_ok=True)
+        klasor_kur(c)
+        os.makedirs(os.path.join(KOK, c["klasor"], "kaynaklar"), exist_ok=True)
+        h = handoff_kur(c)
+        v["aktif"].append(c)
+        yaz(v)
+        return print(f"Eklendi: {arg.ad} [{arg.kod}] · klasör {c['klasor']} · {kural_yolu(c)}"
+                     + (f" · Gemini handoff {h}" if h else ""))
+    if arg.komut == "kural":
+        i = bul(v["aktif"], arg.kod)
+        if i is None:
+            sys.exit(f"Aktif çalışma bulunamadı: {arg.kod}")
+        c = v["aktif"][i]
+        klasor_kur(c)
+        with open(os.path.join(KOK, kural_yolu(c)), "a", encoding="utf-8") as f:
+            f.write(f"- ({bugun()}) {arg.metin}\n")
+        return print(f"Kural eklendi → {kural_yolu(c)}")
+    if arg.komut == "durum":
+        i = bul(v["aktif"], arg.kod)
+        if i is None:
+            sys.exit(f"Aktif çalışma bulunamadı: {arg.kod}")
+        v["aktif"][i].update(durum=arg.metin, guncelleme=bugun())
+        yaz(v)
+        return print(f"Güncellendi: {arg.kod}")
+    if arg.komut == "arsivle":
+        i = bul(v["aktif"], arg.kod)
+        if i is None:
+            sys.exit(f"Aktif çalışma bulunamadı: {arg.kod}")
+        c = v["aktif"].pop(i)
+        c.update(arsiv_tarihi=bugun(), arsiv_notu=arg.not_)
+        v["arsiv"].append(c)
+        yaz(v)
+        return print(f"Arşive alındı: {c['ad']} [{c['kod']}] (dosyalara dokunulmadı)")
+    if arg.komut == "geri":
+        i = bul(v["arsiv"], arg.kod)
+        if i is None:
+            sys.exit(f"Arşivde bulunamadı: {arg.kod}")
+        c = v["arsiv"].pop(i)
+        c.pop("arsiv_tarihi", None)
+        c.pop("arsiv_notu", None)
+        c["guncelleme"] = bugun()
+        v["aktif"].append(c)
+        yaz(v)
+        return print(f"Aktife alındı: {c['ad']} [{c['kod']}]")
+
+
+if __name__ == "__main__":
+    main()

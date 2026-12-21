@@ -1,0 +1,11 @@
+{
+  "calisma-baslat": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ../ortaklar/araclar/arac.py calisma baslat --bicim antigravity || python ../ortaklar/araclar/arac.py calisma baslat --bicim antigravity",
+        "timeout": 15
+      }
+    ]
+  }
+}

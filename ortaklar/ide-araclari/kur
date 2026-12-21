@@ -1,0 +1,31 @@
+#!/bin/sh
+# IDE yardımcı araçlarını kurar (kullanıcı onayıyla; asistan çalıştırır).
+#   1) RTK — komut çıktısını kısaltıp token harcamasını azaltır (github.com/rtk-ai/rtk)
+#   2) Durum satırı — model adı + 5 saatlik / 7 günlük kullanım yüzdesi
+# Kullanım: ortaklar/ide-araclari/kur [--rtk] [--durum]   (ikisi birden: argümansız)
+set -e
+cd "$(dirname "$0")"
+H="$HOME/.claude"; mkdir -p "$H"
+hepsi=1; for a in "$@"; do hepsi=0; done
+ARGS="$*"
+if [ $hepsi = 1 ] || echo "$ARGS" | grep -q -- --rtk; then
+  if ! command -v rtk >/dev/null 2>&1; then
+    if command -v brew >/dev/null 2>&1; then brew install rtk
+    else curl -fsSL https://raw.githubusercontent.com/rtk-ai/rtk/master/install.sh | sh; fi
+  fi
+  rtk init -g >/dev/null 2>&1 || true
+  cp RTK.md "$H/RTK.md"
+  grep -q "@RTK.md" "$H/CLAUDE.md" 2>/dev/null || printf '\n@RTK.md\n' >> "$H/CLAUDE.md"
+  echo "✓ RTK kuruldu: $(rtk --version 2>/dev/null)"
+fi
+if [ $hepsi = 1 ] || echo "$ARGS" | grep -q -- --durum; then
+  cp statusline-limits.py "$H/statusline-limits.py"
+  "$(command -v python3 || command -v python)" - "$H/settings.json" <<'PY'
+import json, sys, os
+p = sys.argv[1]
+d = json.load(open(p)) if os.path.exists(p) else {}
+d["statusLine"] = {"type": "command", "command": f'"{sys.executable}" ~/.claude/statusline-limits.py'}
+json.dump(d, open(p, "w"), ensure_ascii=False, indent=2)
+PY
+  echo "✓ Durum satırı kuruldu (Claude Code yeniden başlatılınca görünür)"
+fi

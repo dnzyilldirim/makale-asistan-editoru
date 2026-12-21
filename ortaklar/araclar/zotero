@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""Zotero — az token harcayan kısa komutlar (zotero-cli'nin üstünde ince katman).
+
+Claude'a yalnızca tek satırlık sonuçlar döner; tam JSON hiçbir zaman ekrana basılmaz.
+
+  zotero durum                         Zotero açık mı, yerel bağlantı ve yazma izni var mı
+  zotero ara "sorgu" [--n 8]           KEY | Yazar Yıl | Başlık (tek satır)
+  zotero aktar DOSYA.md|DOI ... [--koleksiyon AD]
+                                       Kaynakçadaki DOI'leri Zotero'ya ekler (var olanı atlar); yalnızca sayıları yazar
+  zotero kaynakca [--koleksiyon AD] [--stil vancouver|apa|ama] [--cikti DOSYA]
+                                       Biçimlendirilmiş kaynakça; --cikti verilirse dosyaya yazar, ekrana yalnızca özet
+  zotero oku KEY [--sayfa 3-4]         PDF'ten yalnızca istenen sayfalar (bütün PDF'i okumaz)
+  zotero ekle DOI [--pdf DOSYA] [--koleksiyon AD]
+                                       Tek kaynağı ekler (varsa koleksiyon/PDF tamamlanır); fikir aracı bunu otomatik çağırır
+
+Koleksiyon verilmezse dosya yolundaki alan adı (calismalar/<alan>/...) kullanılır; yoksa oluşturulur.
+Otomatik ekleme `ortaklar/ayarlar.json` içindeki "zotero": true ile açılır.
+
+Zotero programı açık olmalı. Kurulum yoksa: ortaklar/ide-araclari/BENIOKU.md (Zotero bölümü).
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+STIL = {"vancouver": "vancouver", "apa": "apa", "ama": "american-medical-association"}
+
+
+def zc(*arg, sessiz=False) -> dict:
+    if not shutil.which("zotero-cli"):
+        sys.exit("Zotero bağlantı aracı kurulu değil. Asistana 'Zotero'yu kur' deyin.")
+    r = subprocess.run(["zotero-cli", "--json", *arg], capture_output=True, text=True)
+    try:
+        j = json.loads(r.stdout.strip().splitlines()[-1])
+    except Exception:
+        j = {"ok": False, "error": {"message": (r.stderr or r.stdout)[-300:]}}
+    if not j.get("ok") and not sessiz:
+        m = (j.get("error") or {}).get("message", "")
+        if "Connection refused" in m:
+            sys.exit("Zotero kapalı görünüyor. Zotero programını açıp tekrar deneyin.")
+        if "local-only mode" in m or "write" in m.lower():
+            sys.exit("Zotero'ya yazma izni yok. Asistana 'Zotero yazma iznini aç' deyin (Zotero'da 'Always Allow').")
+        sys.exit("Zotero hatası: " + m.splitlines()[0][:200])
+    return j.get("data") or {}
+
+
+def ogeler(d) -> list[dict]:
+    return d.get("items") or d.get("results") or (d if isinstance(d, list) else [])
+
+
+def satir(it: dict) -> str:
+    k = it.get("key") or it.get("item_key") or ""
+    t = it.get("title") or (it.get("data") or {}).get("title") or ""
+    y = str(it.get("year") or it.get("date") or "")[:4]
+    a = it.get("creators") or it.get("authors") or ""
+    if isinstance(a, list):
+        a = (a[0].get("last") or a[0].get("lastName") or a[0].get("name") or "") if a and isinstance(a[0], dict) else (a[0] if a else "")
+    a = str(a).split(",")[0].split(";")[0][:20]
+    t = re.sub(r"<[^>]+>", "", t)
+    return f"{k} | {a} {y} | {t[:85]}"
+
+
+def durum(a):
+    d = zc("search", "a", "--limit", "1")
+    print(f"Zotero açık, okuma bağlantısı çalışıyor.")
+    w = subprocess.run(["zotero-cli", "--json", "config"], capture_output=True, text=True).stdout
+    print("Yazma: " + ("hazır" if "authoriz" in w.lower() or "ZOTERO_API_KEY" in w else "izin gerekebilir (aktar komutu söyler)"))
+
+
+def ara(a):
+    d = zc("search", a.sorgu, "--limit", str(a.n), "--detail", "summary", "--qmode", "everything")
+    its = ogeler(d)
+    print("\n".join(satir(i) for i in its) if its else "Sonuç yok.")
+
+
+def doi_bul(kaynak: list[str]) -> list[str]:
+    out = []
+    for k in kaynak:
+        p = Path(k)
+        metin = p.read_text(encoding="utf-8") if p.exists() else k
+        out += re.findall(r"10\.\d{4,9}/[^\s\]\)>,;\"']+", metin)
+    return list(dict.fromkeys(x.rstrip(".").lower() for x in out))
+
+
+def mevcut_dois() -> set:
+    d = zc("search", "", "--limit", "2000", "--detail", "full", sessiz=True)
+    s = set()
+    for it in ogeler(d):
+        v = it.get("DOI") or it.get("doi") or (it.get("data") or {}).get("DOI") or ""
+        if v:
+            s.add(v.lower())
+    return s
+
+
+def alan_adi(yol: str) -> str | None:
+    m = re.search(r"calismalar/([^/]+)/", str(Path(yol).resolve()).replace("\\", "/"))
+    return m.group(1) if m else None
+
+
+def ekle_bir(doi: str, koleksiyon: str | None = None, pdf: str | None = None) -> str:
+    """'eklendi' | 'vardi' | 'hata'. Yazma izni yoksa çıkar."""
+    arg = ["add", "doi", doi, "--if-exists", "file"]
+    if koleksiyon:
+        arg += ["--collection", koleksiyon, "--create-collections"]
+    if pdf and Path(pdf).exists():
+        arg += ["--attach-file", str(pdf)]
+    r = subprocess.run(["zotero-cli", "--json", *arg], capture_output=True, text=True)
+    o = r.stdout
+    if "local-only" in o or "Connection refused" in o + r.stderr:
+        sys.exit("Zotero kapalı ya da yazma izni yok. Zotero'yu açın; sürerse asistana 'Zotero yazma iznini aç' deyin.")
+    if '"ok": true' not in o:
+        return "hata"
+    return "vardi" if re.search(r"exist|already|reus", o, re.I) else "eklendi"
+
+
+def ekle(a):
+    k = a.koleksiyon or (alan_adi(a.pdf) if a.pdf else None)
+    print(f"{a.doi}: {ekle_bir(a.doi.lower(), k, a.pdf)}" + (f" → {k}" if k else ""))
+
+
+def aktar(a):
+    dois = doi_bul(a.kaynak)
+    if not dois:
+        sys.exit("DOI bulunamadı.")
+    k = a.koleksiyon or next((alan_adi(x) for x in a.kaynak if Path(x).exists() and alan_adi(x)), None)
+    say = {"eklendi": 0, "vardi": 0, "hata": 0}
+    hata = []
+    for doi in dois:
+        r = ekle_bir(doi, k)
+        say[r] += 1
+        if r == "hata":
+            hata.append(doi)
+    print(f"{len(dois)} DOI · {say['eklendi']} eklendi · {say['vardi']} zaten vardı"
+          + (f" · koleksiyon: {k}" if k else "")
+          + (f" · {len(hata)} eklenemedi: {', '.join(hata[:5])}" if hata else ""))
+
+
+def kaynakca(a):
+    arg = ["export", "--style", STIL.get(a.stil, a.stil), "--format", "bib"]
+    if a.koleksiyon:
+        arg += ["--collection", a.koleksiyon]
+    d = zc(*arg)
+    metin = d.get("bibliography") or d.get("text") or d.get("output") or (d if isinstance(d, str) else json.dumps(d))
+    metin = re.sub(r"<[^>]+>", "", str(metin)).strip()
+    metin = re.sub(r"^# Bibliography.*\n+", "", metin)
+    metin = re.sub(r"(?m)^(\d+)\. \1\.", r"\1.", metin)
+    metin = re.sub(r"(?m)^(\d+)\.(?=\S)", r"\1. ", metin)
+    if a.cikti:
+        Path(a.cikti).write_text(metin + "\n", encoding="utf-8")
+        print(f"{len([l for l in metin.splitlines() if l.strip()])} kaynak → {a.cikti}")
+    else:
+        print(metin)
+
+
+def oku(a):
+    arg = ["read", a.key] + (["--pages", a.sayfa] if a.sayfa else [])
+    d = zc(*arg)
+    print(str(d.get("text") or d.get("content") or d)[:6000])
+
+
+def main():
+    p = argparse.ArgumentParser(prog="zotero", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    s = p.add_subparsers(dest="k", required=True)
+    s.add_parser("durum")
+    x = s.add_parser("ara"); x.add_argument("sorgu"); x.add_argument("--n", type=int, default=8)
+    x = s.add_parser("aktar"); x.add_argument("kaynak", nargs="+"); x.add_argument("--koleksiyon")
+    x = s.add_parser("kaynakca"); x.add_argument("--koleksiyon"); x.add_argument("--stil", default="vancouver"); x.add_argument("--cikti")
+    x = s.add_parser("oku"); x.add_argument("key"); x.add_argument("--sayfa")
+    x = s.add_parser("ekle"); x.add_argument("doi"); x.add_argument("--pdf"); x.add_argument("--koleksiyon")
+    a = p.parse_args()
+    {"durum": durum, "ara": ara, "aktar": aktar, "kaynakca": kaynakca, "oku": oku, "ekle": ekle}[a.k](a)
+
+
+if __name__ == "__main__":
+    main()

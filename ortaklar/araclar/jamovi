@@ -1,0 +1,4 @@
+#!/bin/sh
+# jamovi'nin R + jmv motoruyla R betiği çalıştırır (R sürümünü kendisi bulur). Kullanım: ortaklar/araclar/jamovi <betik.R>
+# Asıl iş: arac.py (macOS/Linux/Windows ortak).
+cd "$(dirname "$0")/../.." && exec "$(command -v python3 || command -v python)" ortaklar/araclar/arac.py jamovi "$@"

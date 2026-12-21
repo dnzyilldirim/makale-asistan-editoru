@@ -1,0 +1,4 @@
+#!/bin/sh
+# Türkçe kalıp denetimi + AI dedektörü + intihal. Kullanım: ortaklar/araclar/kontrol <dosya|klasör> [--hizli] [--web]
+# Asıl iş: arac.py (macOS/Linux/Windows ortak).
+cd "$(dirname "$0")/../.." && exec "$(command -v python3 || command -v python)" ortaklar/araclar/arac.py kontrol "$@"
