@@ -9,6 +9,7 @@ Kullanım:
   ortaklar/araclar/calisma arsivle KOD [--not "neden"]
   ortaklar/araclar/calisma geri KOD              arşivden aktife al
   ortaklar/araclar/calisma kural KOD "kural"     çalışmaya özel kural ekle (o çalışmanın klasörüne)
+  ortaklar/araclar/calisma proje-yolu            klasör yolunu panoya kopyala (Antigravity'de proje eklemek için)
   ortaklar/araclar/calisma ayar [ANAHTAR DEGER]  ortaklar/ayarlar.json'u göster/değiştir
                                                  (ilk_kurulum_tamam, gemini_birlikte_calisma, notebooklm: true/false)
   ekle ... --alan ALAN   aynı alanda birden çok çalışma varsa: calismalar/ALAN/KOD/ + calismalar/ALAN/ortak/
@@ -200,7 +201,9 @@ def baslat(v, bicim="claude"):
                if gemini else
                "2) Sor: adı (isteğe bağlı), Gemini/Antigravity'yi de kullanıyor mu, NotebookLM kullanıyor mu. ")
             + "Cevaplara göre `ortaklar/araclar/calisma ayar ...` ile ayarla (varsayılan ikisi de false).\n"
-            "3) `ortaklar/araclar/doktor --kur` çalıştır: işletim sistemini kendisi algılar, yalnız o sisteme gerekenleri kurar (ilk seferde birkaç dakika; kullanıcıya bekleyeceğini söyle); kalan eksik varsa ne yapacağını sade dille söyle. " + ("" if gemini else "Ardından token tasarrufu sağlayan RTK ve kullanım yüzdesini gösteren durum satırını kurmak isteyip istemediğini sor; evet derse `ortaklar/ide-araclari/kur` çalıştır. ") + "Zotero kullanıp kullanmadığını da sor; kullanıyorsa `ortaklar/ide-araclari/BENIOKU.md` Zotero adımlarıyla kur ve `calisma ayar zotero true` yap (kaynaklar otomatik eklenir).\n"
+            "3) `ortaklar/araclar/doktor --kur` çalıştır: işletim sistemini kendisi algılar, yalnız o sisteme gerekenleri kurar (ilk seferde birkaç dakika; kullanıcıya bekleyeceğini söyle); kalan eksik varsa ne yapacağını sade dille söyle. " + ("" if gemini else "Ardından token tasarrufu sağlayan RTK ve kullanım yüzdesini gösteren durum satırını kurmak isteyip istemediğini sor; evet derse `ortaklar/ide-araclari/kur` çalıştır. ") + ("Ardından sor: 'Bu klasörü Antigravity'de proje olarak kaydedeyim mi? Böylece sol menüden tek tıkla açılır.' Evet derse: "
+               "`ortaklar/araclar/calisma proje-yolu` çalıştır (yolu panoya kopyalar, her işletim sisteminde) ve çıktıdaki adımları tek tek söyle. Proje oluşunca bu sohbeti o projede yeniden başlatmasını söyle. "
+               "Projeyi kendin oluşturmaya çalışma (Antigravity ajana bunun için araç vermiyor). " if gemini else "") + "Zotero kullanıp kullanmadığını da sor; kullanıyorsa `ortaklar/ide-araclari/BENIOKU.md` Zotero adımlarıyla kur ve `calisma ayar zotero true` yap (kaynaklar otomatik eklenir).\n"
             "4) İlk çalışmasını sor (ad, tür, dil, hedef dergi; aynı konuda birden çok makale varsa alan adı) ve "
             "`calisma ekle` ile oluştur; PDF'lerini o klasörün kaynaklar/ altına koymasını söyle ve "
             "`kaynak tara` ile kütüphaneye al.\n"
@@ -215,10 +218,35 @@ def baslat(v, bicim="claude"):
                                                  "additionalContext": metin}}, ensure_ascii=False))
 
 
+def proje_yolu():
+    """Proje klasörünün yolunu panoya kopyalar (macOS/Windows/Linux); yolu ve yapılacakları yazar."""
+    import platform, subprocess
+    yol = KOK
+    sistem = platform.system()
+    try:
+        if sistem == "Darwin":
+            subprocess.run(["pbcopy"], input=yol.encode("utf-8"), check=True)
+        elif sistem == "Windows":  # clip.exe Türkçe karakteri bozar; PowerShell Set-Clipboard Unicode
+            subprocess.run(["powershell", "-NoProfile", "-NonInteractive", "-Command", "Set-Clipboard -Value $env:PROJE_YOLU"],
+                           env={**os.environ, "PROJE_YOLU": yol}, check=True, capture_output=True)
+        else:
+            subprocess.run(["xclip", "-selection", "clipboard"], input=yol.encode("utf-8"), check=True)
+        kopya = True
+    except Exception:
+        kopya = False
+    print(f"Klasör yolu: {yol}")
+    print("Panoya kopyalandı." if kopya else "Panoya kopyalanamadı; yolu yukarıdan elle kopyalayın.")
+    if sistem == "Windows":
+        print("Antigravity: sol menü Projects → + → açılan pencerede üstteki adres çubuğuna tıklayın, Ctrl+V, Enter → Klasör seç.")
+    else:
+        print("Antigravity: sol menü Projects → + → açılan pencerede Cmd+Shift+G, Cmd+V, Enter → Aç.")
+
+
 def main():
     p = argparse.ArgumentParser(prog="calisma")
     s = p.add_subparsers(dest="komut", required=True)
     s.add_parser("liste")
+    s.add_parser("proje-yolu")
     s.add_parser("baslat").add_argument("--bicim", choices=["claude", "antigravity"], default="claude",
                                         help="oturum başı çıktısı: Claude Code ya da Antigravity (Gemini)")
     e = s.add_parser("ekle")
@@ -266,6 +294,8 @@ def main():
         yaz({"aktif": [], "arsiv": []})
 
     v = oku()
+    if arg.komut == "proje-yolu":
+        return proje_yolu()
     if arg.komut == "liste":
         return liste(v)
     if arg.komut == "baslat":

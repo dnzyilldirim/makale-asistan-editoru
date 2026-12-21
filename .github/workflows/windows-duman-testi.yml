@@ -46,6 +46,7 @@ jobs:
           function K { param($ad) $r = & "ortaklar\araclar\$ad.cmd" @args 2>&1 | Out-String; $r; if ($LASTEXITCODE) { throw "$ad hata verdi ($LASTEXITCODE)" } }
           K calisma liste
           $b = K calisma baslat; if ($b -notmatch "hookSpecificOutput") { throw "baslat bağlamı yok" }
+          $y = K calisma proje-yolu; if ($y -notmatch "Panoya kopyalandı") { throw "proje-yolu panoya kopyalamadı: $y" }; if ((Get-Clipboard) -ne (Get-Location).Path) { throw "pano yanlış: $(Get-Clipboard)" }
           $g = K calisma baslat --bicim antigravity; if ($g -notmatch "injectSteps") { throw "antigravity bağlamı yok" }
           Push-Location .agents; $h = cmd /c "python ../ortaklar/araclar/arac.py calisma baslat --bicim antigravity"; Pop-Location; if ($h -notmatch "injectSteps") { throw "antigravity kancası çalışmıyor" }
           K calisma ekle deneme-test "Deneme çalışması" --tur "araştırma makalesi" --dil Türkçe
