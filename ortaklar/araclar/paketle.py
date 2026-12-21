@@ -4,7 +4,29 @@ from pathlib import Path
 
 KOK = Path(__file__).resolve().parent.parent.parent
 AD = "makale-asistan-editoru"
-hedef = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.home() / "Desktop" / f"{AD}-{datetime.date.today():%Y%m%d}.zip"
+import argparse
+_ap = argparse.ArgumentParser(description="Asistanı paketler. --calisma ile seçilen çalışmalar da (kendi bilgisayarına taşımak için) eklenir.")
+_ap.add_argument("hedef", nargs="?")
+_ap.add_argument("--calisma", nargs="+", default=[], metavar="KOD", help="pakete eklenecek çalışma kod(lar)ı (kişisel veri: yalnız kendi bilgisayarına)")
+_arg = _ap.parse_args()
+hedef = Path(_arg.hedef) if _arg.hedef else Path.home() / "Desktop" / f"{AD}-{datetime.date.today():%Y%m%d}.zip"
+_kayit = json.loads((KOK / "calismalar/calismalar.json").read_text(encoding="utf-8"))
+SECILEN = [c for c in _kayit["aktif"] + _kayit["arsiv"] if c["kod"] in _arg.calisma]
+if len(SECILEN) != len(_arg.calisma):
+    sys.exit(f"Bilinmeyen çalışma: {sorted(set(_arg.calisma) - {c['kod'] for c in SECILEN})}")
+
+def calisma_dosyalari():
+    """Seçilen çalışmaların klasörü (+ alandaysa alanın ortak/ klasörü)."""
+    klasorler = set()
+    for c in SECILEN:
+        k = KOK / c["klasor"]
+        klasorler.add(k)
+        if len(k.relative_to(KOK / "calismalar").parts) == 2:
+            klasorler.add(k.parent / "ortak")
+    for k in sorted(klasorler):
+        for f in sorted(k.rglob("*")):
+            if f.is_file() and not (set(f.relative_to(KOK).parts) & HARIC_KLASOR) and not HARIC_DOSYA.search(f.name):
+                yield f
 
 DAHIL = ["AGENTS.md", "pyproject.toml", "uv.lock", ".claude/agents", ".claude/skills", ".agents",
          "ortaklar/araclar", "ortaklar/rehber", "ortaklar/ide-araclari", "ortaklar/handoff/README.md"]
@@ -66,12 +88,18 @@ with zipfile.ZipFile(hedef, "w", zipfile.ZIP_DEFLATED) as z:
                 pass
     z.writestr(f"{AD}/ortaklar/ayarlar.json", json.dumps(ayar, ensure_ascii=False, indent=2) + "\n")
     z.writestr(f"{AD}/.claude/settings.json", json.dumps(ayarlar_claude, ensure_ascii=False, indent=2) + "\n")
-    z.writestr(f"{AD}/calismalar/calismalar.json", '{\n  "aktif": [],\n  "arsiv": []\n}\n')
+    for f in calisma_dosyalari():
+        z.write(f, f"{AD}/{f.relative_to(KOK).as_posix()}"); n += 1
+    z.writestr(f"{AD}/calismalar/calismalar.json", json.dumps(
+        {"aktif": [c for c in SECILEN if c in _kayit["aktif"]], "arsiv": [c for c in SECILEN if c in _kayit["arsiv"]]},
+        ensure_ascii=False, indent=2) + "\n")
     z.writestr(f"{AD}/KURULUM.md", kurulum)
     for d in ("ortaklar/raporlar/", "ortaklar/handoff/"):
         z.writestr(f"{AD}/{d}.gitkeep", "")
 print(f"Paket: {hedef} · {n + 5} dosya · {hedef.stat().st_size / 1e6:.1f} MB")
-print("Dahil edilmedi: çalışmalar, kaynak PDF'leri, .env/anahtarlar, .venv, NotebookLM/Canva bağlantıları, KDT skill'i, geliştirici modu.")
+if SECILEN:
+    print("Eklenen çalışmalar: " + ", ".join(c["kod"] for c in SECILEN) + " (kişisel veri — yalnız kendi bilgisayarına taşı, paylaşma)")
+print("Dahil edilmedi: " + ("diğer çalışmalar, " if SECILEN else "çalışmalar, kaynak PDF'leri, ") + ".env/anahtarlar, .venv, NotebookLM/Canva bağlantıları, KDT skill'i, geliştirici modu.")
 if uyarilar:
     print(f"\nKişisel/projeye özgü olabilecek {len(uyarilar)} satır (gözden geçir):")
     print("\n".join(uyarilar[:25]))

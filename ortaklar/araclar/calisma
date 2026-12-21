@@ -59,7 +59,7 @@ def handoff_kur(c):
             with open(fp, "w", encoding="utf-8") as fh:
                 fh.write(f"# {bas} — {ad}\n\nBiçim: ortaklar/handoff/README.md\n")
     return os.path.relpath(d, KOK)
-TURLER = ["araştırma makalesi", "vaka raporu", "derleme", "okul projesi", "bildiri", "diğer"]
+TURLER = ["araştırma makalesi", "vaka raporu", "derleme", "tez", "okul projesi", "bildiri", "diğer"]
 
 
 def oku():
