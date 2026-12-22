@@ -9,6 +9,7 @@ Kullanım:
   ortaklar/araclar/calisma arsivle KOD [--not "neden"]
   ortaklar/araclar/calisma geri KOD              arşivden aktife al
   ortaklar/araclar/calisma kural KOD "kural"     çalışmaya özel kural ekle (o çalışmanın klasörüne)
+  ortaklar/araclar/calisma ice-aktar PAKET.zip    başka bilgisayardan gelen çalışma paketini klasörle ve kaydet
   ortaklar/araclar/calisma proje-yolu            klasör yolunu panoya kopyala (Antigravity'de proje eklemek için)
   ortaklar/araclar/calisma ayar [ANAHTAR DEGER]  ortaklar/ayarlar.json'u göster/değiştir
                                                  (ilk_kurulum_tamam, gemini_birlikte_calisma, notebooklm: true/false)
@@ -301,6 +302,47 @@ def proje_yolu():
         print("Antigravity: sol menü Projects → + → açılan pencerede Cmd+Shift+G, Cmd+V, Enter → Aç.")
 
 
+def ice_aktar(v, paket):
+    """paketle --calisma KOD --yalniz ile yapılan zip'i calismalar/ altına açar ve kayda ekler."""
+    import zipfile
+    with zipfile.ZipFile(paket) as z:
+        try:
+            meta = json.loads(z.read("calisma-paketi.json").decode("utf-8"))
+        except KeyError:
+            sys.exit("Bu bir çalışma paketi değil (calisma-paketi.json yok).")
+        yeni = meta.get("aktif", []) + meta.get("arsiv", [])
+        var = [c["kod"] for c in yeni if bul(v["aktif"], c["kod"]) is not None or bul(v["arsiv"], c["kod"]) is not None]
+        if var:
+            sys.exit(f"Bu kod(lar) bu bilgisayarda zaten kayıtlı: {', '.join(var)} — üzerine yazılmadı.")
+        kok = os.path.realpath(os.path.join(KOK, "calismalar"))
+        uyeler = [m for m in z.infolist() if m.filename.startswith("calismalar/") and not m.is_dir()]
+        for m in uyeler:
+            h = os.path.realpath(os.path.join(KOK, m.filename))
+            if not h.startswith(kok + os.sep):
+                sys.exit(f"Güvensiz yol: {m.filename}")
+        cakisan = [m.filename for m in uyeler if os.path.exists(os.path.join(KOK, m.filename))
+                   and "/ortak/" not in m.filename]
+        if cakisan:
+            sys.exit(f"Klasörde aynı adlı dosyalar var ({len(cakisan)}; ör. {cakisan[0]}) — üzerine yazılmadı.")
+        n = 0
+        for m in uyeler:
+            h = os.path.join(KOK, m.filename)
+            if os.path.exists(h):  # alanın ortak/ dosyası zaten varsa korunur
+                continue
+            os.makedirs(os.path.dirname(h), exist_ok=True)
+            with z.open(m) as kaynak, open(h, "wb") as hedef:
+                hedef.write(kaynak.read())
+            n += 1
+    for c in meta.get("aktif", []):
+        v["aktif"].append(c)
+    for c in meta.get("arsiv", []):
+        v["arsiv"].append(c)
+    for c in yeni:
+        handoff_kur(c)
+    yaz(v)
+    print(f"İçe aktarıldı: {', '.join(c['ad'] + ' [' + c['kod'] + ']' for c in yeni)} · {n} dosya")
+
+
 def main():
     p = argparse.ArgumentParser(prog="calisma")
     s = p.add_subparsers(dest="komut", required=True)
@@ -328,6 +370,7 @@ def main():
     k.add_argument("kod")
     k.add_argument("metin")
     e.add_argument("--alan", default="", help="aynı konudaki çalışmaları gruplar: calismalar/ALAN/KOD/")
+    s.add_parser("ice-aktar").add_argument("paket")
     y = s.add_parser("ayar")
     y.add_argument("anahtar", nargs="?")
     y.add_argument("deger", nargs="?")
@@ -360,6 +403,8 @@ def main():
     v = oku()
     if arg.komut == "proje-yolu":
         return proje_yolu()
+    if arg.komut == "ice-aktar":
+        return ice_aktar(v, arg.paket)
     if arg.komut == "liste":
         return liste(v)
     if arg.komut == "baslat":

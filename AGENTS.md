@@ -51,4 +51,5 @@ Bu klasör hem **Claude Code** hem **Antigravity (Gemini)** ile çalışır; kur
 - Claude ↔ Gemini yazışması `ortaklar/handoff/<alan|KOD>/` altında; biçim `ortaklar/handoff/README.md`.
 - Gemini çalışma metinlerini ve `ortaklar/araclar/` dosyalarını kendisi düzenlemez; değişikliği Claude'a yaptırır ya da `gemini-istek.md`'ye yazar.
 - Ayar kapalıysa handoff klasörünü kullanma ve Gemini'den söz etme.
+- Tek çalışmayı editörü kurulu başka bilgisayara taşıma: `ortaklar/araclar/paketle --calisma KOD --yalniz` (masaüstüne zip). Kullanıcı böyle bir zip verirse (içinde `calisma-paketi.json`): `ortaklar/araclar/calisma ice-aktar <zip>` çalıştır, tek satır bildir.
 - Başka bilgisayara taşıma: `ortaklar/araclar/paketle` (kişisel çalışmalar, anahtarlar ve .venv girmez; ayarlar varsayılana döner).

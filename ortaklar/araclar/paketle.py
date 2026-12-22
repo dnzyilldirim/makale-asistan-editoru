@@ -8,8 +8,12 @@ import argparse
 _ap = argparse.ArgumentParser(description="Asistanı paketler. --calisma ile seçilen çalışmalar da (kendi bilgisayarına taşımak için) eklenir.")
 _ap.add_argument("hedef", nargs="?")
 _ap.add_argument("--calisma", nargs="+", default=[], metavar="KOD", help="pakete eklenecek çalışma kod(lar)ı (kişisel veri: yalnız kendi bilgisayarına)")
+_ap.add_argument("--yalniz", action="store_true", help="--calisma ile: asistan olmadan yalnız çalışma paketi (editörü kurulu bilgisayarda 'calisma ice-aktar' ile açılır)")
 _arg = _ap.parse_args()
-hedef = Path(_arg.hedef) if _arg.hedef else Path.home() / "Desktop" / f"{AD}-{datetime.date.today():%Y%m%d}.zip"
+if _arg.yalniz and not _arg.calisma:
+    sys.exit("--yalniz için --calisma KOD gerekli.")
+hedef = Path(_arg.hedef) if _arg.hedef else Path.home() / "Desktop" / (
+    f"calisma-{'-'.join(_arg.calisma)}-{datetime.date.today():%Y%m%d}.zip" if _arg.yalniz else f"{AD}-{datetime.date.today():%Y%m%d}.zip")
 _kp = KOK / "calismalar/calismalar.json"
 _kayit = json.loads(_kp.read_text(encoding="utf-8")) if _kp.exists() else {"aktif": [], "arsiv": []}
 SECILEN = [c for c in _kayit["aktif"] + _kayit["arsiv"] if c["kod"] in _arg.calisma]
@@ -75,6 +79,30 @@ Gerisini asistan sohbet ederek anlatır; bu dosyayı bir daha açmanız gerekmez
 """
 
 hedef.parent.mkdir(parents=True, exist_ok=True)
+if _arg.yalniz:  # editörü olan bilgisayara taşınacak tek çalışma paketi
+    ASISTANA = """# Çalışma paketi (Makale Asistan Editörü)
+
+Bu zip bir ya da birkaç çalışmanın tüm dosyalarını taşır. Kullanıcı bu dosyayı sohbete verdiyse asistan şunu yapar:
+
+1. Asistan klasöründe çalıştır: `python ortaklar/araclar/arac.py calisma ice-aktar <bu-zip-yolu>`
+   (Varsa üzerine yazmaz; aynı kod zaten kayıtlıysa durur.)
+2. Bu komut yoksa (eski sürüm) elle yap: zip'teki `calismalar/` klasörünü asistan klasöründeki `calismalar/` içine
+   aynı yollarla kopyala; `calisma-paketi.json` içindeki kayıtları `calismalar/calismalar.json`'daki
+   `aktif`/`arsiv` listelerine ekle (aynı kod varsa ekleme, kullanıcıya sor).
+3. Kullanıcıya tek satırla bildir; çalışmanın `CALISMAYA-OZEL-KURALLAR.md` dosyasını okuyup oradan devam et.
+   API anahtarları ve NotebookLM/Zotero bağlantıları pakete girmez; gerekiyorsa bu bilgisayarda ayrıca kurulur.
+"""
+    n = 0
+    with zipfile.ZipFile(hedef, "w", zipfile.ZIP_DEFLATED) as z:
+        for f in calisma_dosyalari():
+            z.write(f, f.relative_to(KOK).as_posix()); n += 1
+        z.writestr("calisma-paketi.json", json.dumps(
+            {"bicim": 1, "aktif": [c for c in SECILEN if c in _kayit["aktif"]], "arsiv": [c for c in SECILEN if c in _kayit["arsiv"]]},
+            ensure_ascii=False, indent=2) + "\n")
+        z.writestr("ASISTANA-OKU.md", ASISTANA)
+    print(f"Çalışma paketi: {hedef} · {n} dosya · {hedef.stat().st_size / 1e6:.1f} MB")
+    print("Diğer bilgisayarda zip'i asistana vermek yeterli (calisma ice-aktar). Kişisel veri — paylaşma.")
+    sys.exit(0)
 uyarilar, n = [], 0
 import hashlib
 _iz = {}  # güncelleme aracı için parmak izleri; kaynaktan hesaplanır (yazılan zip geri okunmaz — Windows/Python 3.15)
