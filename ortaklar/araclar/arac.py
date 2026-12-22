@@ -3,6 +3,7 @@
 
 Kabuk dosyaları (ortaklar/araclar/<komut> ve Windows'ta <komut>.cmd) yalnızca bunu çağırır:
   python ortaklar/araclar/arac.py doktor [--kur]     kurulum kontrolü; --kur: eksikleri bu işletim sistemine göre kurar
+  python ortaklar/araclar/arac.py doktor --jamovi    jamovi'yi onay beklemeden kurar (olmazsa indirme sayfasını açar)
   python ortaklar/araclar/arac.py kaynak ...          yerel kaynak kütüphanesi
   python ortaklar/araclar/arac.py fikir ...           fikir → literatür → PDF
   python ortaklar/araclar/arac.py kaynakca-kontrol DOSYA
@@ -100,7 +101,7 @@ def jamovi(args: list[str]) -> int:
         sys.exit("Kullanım: ortaklar/araclar/jamovi <betik.R>")
     komut, libs = r_bul()
     if not komut:
-        sys.exit("✗ jamovi (ya da R) bulunamadı. jamovi.org'dan jamovi'yi kurun.")
+        sys.exit("✗ jamovi (ya da R) bulunamadı. Kurmak için: ortaklar/araclar/doktor --jamovi")
     env = dict(os.environ)
     if libs:
         env["R_LIBS"] = libs
@@ -184,7 +185,41 @@ def _uv_kur() -> bool:
     return uv_yolu() is not None
 
 
+def jamovi_kur() -> int:
+    """jamovi'yi bu işletim sistemine göre, klavyeden onay beklemeden kurar; olmazsa indirme sayfasını açar."""
+    if r_bul()[0]:
+        _ok("jamovi zaten kurulu")
+        return 0
+    sayfa = "https://www.jamovi.org/download.html"
+    try:
+        if WIN and shutil.which("winget"):
+            print("… jamovi kuruluyor (≈300 MB, birkaç dakika). Windows yönetici izni sorarsa 'Evet' deyin.")
+            subprocess.run(["winget", "install", "--id", "Jamovi.Desktop.Solid", "-e", "--scope", "machine", "--silent",
+                            "--accept-package-agreements", "--accept-source-agreements", "--disable-interactivity"],
+                           stdin=subprocess.DEVNULL, timeout=1200)
+        elif MAC and shutil.which("brew"):
+            print("… jamovi kuruluyor (≈300 MB, birkaç dakika).")
+            subprocess.run(["brew", "install", "--cask", "jamovi"], stdin=subprocess.DEVNULL, timeout=1200,
+                           env={**os.environ, "HOMEBREW_NO_AUTO_UPDATE": "1", "NONINTERACTIVE": "1"})
+    except (subprocess.TimeoutExpired, OSError):
+        pass
+    if r_bul()[0]:
+        _ok("jamovi kuruldu")
+        return 0
+    print(f"• jamovi otomatik kurulamadı. İndirme sayfası açılıyor: {sayfa} — 'Desktop' sürümünü indirip kurun, sonra asistana 'jamovi kuruldu' deyin.")
+    try:
+        if WIN:
+            os.startfile(sayfa)  # type: ignore[attr-defined]
+        else:
+            subprocess.Popen(["open" if MAC else "xdg-open", sayfa], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    except Exception:
+        pass
+    return 1
+
+
 def doktor(args: list[str]) -> int:
+    if "--jamovi" in args:
+        return jamovi_kur()
     kur = "--kur" in args
     sistem = {"Darwin": "macOS", "Windows": "Windows"}.get(platform.system(), platform.system())
     print(f"Sistem: {sistem} {platform.machine()} · Python {platform.python_version()}")
@@ -221,7 +256,10 @@ def doktor(args: list[str]) -> int:
         _ok("İnternet/CrossRef erişimi var")
     except Exception:
         _eksik("CrossRef'e ulaşılamıyor", "Kaynakça kontrolü için internet gerekir.")
-    _ok("jamovi/R kurulu (istatistik)") if r_bul()[0] else print("• jamovi kurulu değil (yalnızca istatistik için; jamovi.org)")
+    _ok("jamovi/R kurulu (istatistik)") if r_bul()[0] else print(
+        "• jamovi kurulu değil (yalnız istatistik için). ASİSTAN: kullanıcıya istatistik yapıp yapmayacağını sor; "
+        "isterse `doktor --jamovi` çalıştır (kendi kendine kurar; Windows'ta yönetici izni penceresine 'Evet' denmeli). "
+        "winget/brew'i elle çağırma — onay beklerken takılır.")
     _ok("Zotero bağlantısı kurulu") if shutil.which("zotero-cli") else print("• Zotero bağlantısı yok (isteğe bağlı)")
     _g = Path.home() / ".env"
     _ok("Google Docs bağlantısı anahtarları var (ayrıntı: google durum)") if _g.exists() and "GOOGLE_OAUTH_CLIENT_ID=" in _g.read_text(encoding="utf-8", errors="ignore") \

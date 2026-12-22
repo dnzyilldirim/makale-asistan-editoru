@@ -44,7 +44,7 @@ Bu klasör hem **Claude Code** hem **Antigravity (Gemini)** ile çalışır; kur
 - Literatür genişletme: `ortaklar/araclar/literatur_tarama.py --tohum <çalışma>/literatur/literatur_tohum.json`.
 - Kaynakça (uydurma/künye) kontrolü her teslim öncesi: `ortaklar/araclar/kaynakca-kontrol <dosya>`.
 - Metin kontrolü (Türkçe kalıp + yapay zekâ dedektörü + intihal): `ortaklar/araclar/kontrol <dosya>`; hızlı: `--hizli`.
-- İstatistik (jamovi/R): `ortaklar/araclar/jamovi <betik.R>`.
+- İstatistik (jamovi/R): `ortaklar/araclar/jamovi <betik.R>`. jamovi yoksa `ortaklar/araclar/doktor --jamovi` (onay beklemeden kurar; winget/brew'i elle çağırma).
 - Kaynakta olmayan bilgi uydurulmaz; "kaynakta yok" denir. Makaleye giren her sayı için kaynak + sayfa not edilir.
 
 ## Gemini ile birlikte çalışma (yalnızca `gemini_birlikte_calisma: true` ise — kullanıcı iki asistanı birlikte kullanıyorsa)

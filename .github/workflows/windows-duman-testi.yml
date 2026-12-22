@@ -78,3 +78,19 @@ jobs:
         shell: pwsh
         run: |
           & "$env:USERPROFILE\.local\bin\uv.exe" run -q --no-sync python -c "import torch, transformers, sentence_transformers; print('torch', torch.__version__)"
+
+      - name: jamovi onay beklemeden kuruluyor mu (takılmamalı)
+        shell: pwsh
+        timeout-minutes: 25
+        run: |
+          $d = ortaklar\araclar\doktor.cmd 2>&1 | Out-String
+          if ($d -notmatch "doktor --jamovi") { throw "doktor jamovi önerisini göstermiyor" }
+          if (-not (Get-Command winget -ErrorAction SilentlyContinue)) { Write-Host "Bu makinede winget yok; kurulum yerine indirme sayfası açılır."; ortaklar\araclar\doktor.cmd --jamovi; exit 0 }
+          ortaklar\araclar\doktor.cmd --jamovi
+          if ($LASTEXITCODE) { throw "jamovi kurulamadı" }
+          $r = python -c "import sys; sys.path.insert(0,'ortaklar/araclar'); import arac; print(arac.r_bul()[0])"
+          Write-Host "R: $r"
+          if ($r -notmatch "R.exe") { throw "jamovi kuruldu ama R bulunamadı" }
+          Set-Content -Encoding utf8NoBOM "$env:RUNNER_TEMP\deneme.R" 'cat("toplam:", 1 + 1, "\n")'
+          $o = ortaklar\araclar\jamovi.cmd "$env:RUNNER_TEMP\deneme.R" 2>&1 | Out-String; Write-Host $o
+          if ($o -notmatch "toplam: 2") { throw "jamovi R betiği çalışmadı" }
