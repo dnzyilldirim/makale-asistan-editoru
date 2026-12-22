@@ -10,6 +10,7 @@ Kabuk dosyaları (ortaklar/araclar/<komut> ve Windows'ta <komut>.cmd) yalnızca 
   python ortaklar/araclar/arac.py jamovi BETIK.R
   python ortaklar/araclar/arac.py paketle [hedef.zip]
   python ortaklar/araclar/arac.py calisma ... | zotero ... | google durum|kur|kaldir
+  python ortaklar/araclar/arac.py guncelle [--kontrol]      GitHub'daki son sürüme günceller (çalışmalara dokunmaz)
 Yalnız standart kütüphane kullanır; bağımlılık isteyen araçlar uv ile çalıştırılır.
 """
 from __future__ import annotations
@@ -239,6 +240,7 @@ KOMUT = {
     "calisma": lambda a: py("calisma", a),
     "zotero": lambda a: py("zotero", a),
     "google": lambda a: py("google", a),
+    "guncelle": lambda a: py("guncelle.py", a),
 }
 
 if __name__ == "__main__":

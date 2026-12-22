@@ -28,7 +28,8 @@ DOSYA = os.path.join(KOK, "calismalar", "calismalar.json")
 KURAL_DOSYASI = "CALISMAYA-OZEL-KURALLAR.md"
 AYAR = os.path.join(KOK, "ortaklar", "ayarlar.json")
 VARSAYILAN = {"ilk_kurulum_tamam": False, "gemini_birlikte_calisma": False, "notebooklm": False,
-              "kullanici_adi": "", "rehber_adim": 1, "zotero": False, "gelistirici_modu": False, "eposta": ""}
+              "kullanici_adi": "", "rehber_adim": 1, "zotero": False, "gelistirici_modu": False, "eposta": "",
+              "fakulte": "", "rol": "", "universite": ""}
 
 
 def ayar_oku():
@@ -59,7 +60,7 @@ def handoff_kur(c):
             with open(fp, "w", encoding="utf-8") as fh:
                 fh.write(f"# {bas} — {ad}\n\nBiçim: ortaklar/handoff/README.md\n")
     return os.path.relpath(d, KOK)
-TURLER = ["araştırma makalesi", "vaka raporu", "derleme", "tez", "okul projesi", "bildiri", "diğer"]
+TURLER = ["araştırma makalesi", "vaka raporu", "derleme", "tez", "okul projesi", "bildiri", "dilekçe/hukuki belge", "karar incelemesi", "diğer"]
 
 
 def oku():
@@ -137,6 +138,51 @@ def rehber_ipucu(n):
     return ""
 
 
+def fakulte_profili(ay) -> str:
+    """Seçilen fakültenin yazım profili (ortaklar/araclar/fakulteler.json); oturum başı bağlamına eklenir."""
+    try:
+        with open(os.path.join(KOK, "ortaklar", "araclar", "fakulteler.json"), encoding="utf-8") as f:
+            pr = json.load(f).get(ay.get("fakulte") or "")
+    except Exception:
+        pr = None
+    if not pr:
+        return ""
+    kim = ", ".join(x for x in (ay.get("universite"), pr["ad"], ay.get("rol")) if x)
+    return ("\nKULLANICI PROFİLİ: " + kim + ". Buna göre ayarlan: tipik çalışmalar — " + pr["calismalar"]
+            + "; kaynak stili — " + pr["kaynak_stili"] + "; raporlama kılavuzları — " + pr["raporlama"]
+            + "; öncelikli veritabanları — " + pr["veritabani"] + ". " + pr["not"]
+            + " Çalışmanın kendi kural dosyası (dergi/yönerge) bu profilden önce gelir. Öğrenciyse açıklamaları "
+            "biraz daha öğretici yap ve kurumunun tez/proje yazım yönergesi PDF'ini iste.")
+
+
+def guncelleme_notu() -> str:
+    """Günde en fazla bir kez GitHub'da yeni sürüm var mı bakar (2 sn sınır, önbellekli); geliştirici kopyasında bakmaz."""
+    if os.path.isdir(os.path.join(KOK, ".git")):
+        return ""
+    onb = os.path.join(KOK, "ortaklar", ".onbellek", "surum.json")
+    try:
+        with open(onb, encoding="utf-8") as f:
+            c = json.load(f)
+    except Exception:
+        c = {}
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import guncelle as g
+        if c.get("tarih") != bugun():
+            s = g.son_surum(zaman=2)
+            c = {"tarih": bugun(), "son": s[0] if s else c.get("son", "")}
+            os.makedirs(os.path.dirname(onb), exist_ok=True)
+            with open(onb, "w", encoding="utf-8") as f:
+                json.dump(c, f)
+        if c.get("son") and g._sayi(c["son"]) > g._sayi(g.yerel_surum()):
+            return (f"\nGÜNCELLEME: Yeni sürüm var ({g.yerel_surum()} → {c['son']}). İlk yanıtının sonunda tek cümleyle söyle; "
+                    "kullanıcı 'güncelle' derse `ortaklar/araclar/guncelle` çalıştır, çıktıda '.yeni' dosyası varsa yerel "
+                    "eklemeleri koruyarak birleştir ve .yeni'yi sil; kütüphane değiştiyse `doktor --kur`.")
+    except Exception:
+        pass
+    return ""
+
+
 def baslat(v, bicim="claude"):
     ay = ayar_oku()
     gemini = bicim == "antigravity"
@@ -179,6 +225,8 @@ def baslat(v, bicim="claude"):
                           if ay["gemini_birlikte_calisma"] else
                           "KAPALI — handoff klasörünü kullanma, Gemini'den söz etme, claude -p çağırma.")))
     )
+    metin += fakulte_profili(ay)
+    metin += guncelleme_notu()
     ipucu = rehber_ipucu(ay.get("rehber_adim", 1))
     if ipucu and ay["ilk_kurulum_tamam"]:
         metin += ("\nGÜNÜN İPUCU (ilk yanıtının sonunda 1–2 cümleyle, kendi sözlerinle anlat; sonra "
@@ -190,8 +238,8 @@ def baslat(v, bicim="claude"):
                   "çalışma kurallarını uygulama; gelistirici/GELISTIRICI.md'yi oku ve ona göre çalış.")
     if not ay["ilk_kurulum_tamam"]:
         metin = (
-            "İLK KULLANIM: Bu bilgisayarda asistan ilk kez açılıyor. Kullanıcı yapay zekâ bilmeyen bir hekim "
-            "olabilir; teknik terim kullanmadan, kısa adımlarla yönlendir:\n"
+            "İLK KULLANIM: Bu bilgisayarda asistan ilk kez açılıyor. Kullanıcı yapay zekâ bilmeyen bir öğrenci, "
+            "hekim ya da araştırmacı (sağlık ya da hukuk) olabilir; teknik terim kullanmadan, kısa adımlarla yönlendir:\n"
             "1) Kendini tanıt: 'Ben makale asistanınızım; her şeyi sohbetle yaparız, komut bilmeniz gerekmez.' "
             "Neler yapabildiğini 5 maddeyle say (çalışma klasörü açma, İngilizce/Türkçe makale ve vaka raporu "
             "yazma-düzenleme, kaynak/PDF kütüphanesi ve literatür tarama, kaynakça ve uydurma kontrolü, yapay zekâ "
@@ -200,15 +248,25 @@ def baslat(v, bicim="claude"):
                "gemini_birlikte_calisma true), NotebookLM kullanıyor mu. "
                if gemini else
                "2) Sor: adı (isteğe bağlı), Gemini/Antigravity'yi de kullanıyor mu, NotebookLM kullanıyor mu. ")
-            + "Cevaplara göre `ortaklar/araclar/calisma ayar ...` ile ayarla (varsayılan ikisi de false).\n"
+            + "Cevaplara göre `ortaklar/araclar/calisma ayar ...` ile ayarla (varsayılan ikisi de false). "
+            "Ayrıca sor: hangi fakültede okuyor/çalışıyor (Tıp, Diş Hekimliği, Eczacılık, Hemşirelik, Sağlık Bilimleri, "
+            "Veteriner, Hukuk, diğer), öğrenci mi (kaçıncı sınıf/dönem) yoksa mezun/asistan/uzman mı, üniversitesi (isteğe bağlı). "
+            "`calisma ayar fakulte tip|dis|eczacilik|hemsirelik|saglik-bilimleri|veteriner|hukuk|diger`, `calisma ayar rol \"...\"`, "
+            "`calisma ayar universite \"...\"` ile kaydet ve tek cümleyle neye göre ayarlandığını söyle (ör. kaynak stili, "
+            "raporlama kılavuzu). Öğrenciyse kurumunun tez/proje yazım yönergesi varsa PDF olarak istemeyi not et.\n"
             "3) `ortaklar/araclar/doktor --kur` çalıştır: işletim sistemini kendisi algılar, yalnız o sisteme gerekenleri kurar (ilk seferde birkaç dakika; kullanıcıya bekleyeceğini söyle); kalan eksik varsa ne yapacağını sade dille söyle. " + ("" if gemini else "Ardından token tasarrufu sağlayan RTK ve kullanım yüzdesini gösteren durum satırını kurmak isteyip istemediğini sor; evet derse `ortaklar/ide-araclari/kur` çalıştır. ") + ("Ardından sor: 'Bu klasörü Antigravity'de proje olarak kaydedeyim mi? Böylece sol menüden tek tıkla açılır.' Evet derse: "
                "`ortaklar/araclar/calisma proje-yolu` çalıştır (yolu panoya kopyalar, her işletim sisteminde) ve çıktıdaki adımları tek tek söyle. Proje oluşunca bu sohbeti o projede yeniden başlatmasını söyle. "
                "Projeyi kendin oluşturmaya çalışma (Antigravity ajana bunun için araç vermiyor). " if gemini else "") + "Zotero kullanıp kullanmadığını da sor; kullanıyorsa `ortaklar/ide-araclari/BENIOKU.md` Zotero adımlarıyla kur ve `calisma ayar zotero true` yap (kaynaklar otomatik eklenir).\n"
             "4) İlk çalışmasını sor (ad, tür, dil, hedef dergi; aynı konuda birden çok makale varsa alan adı) ve "
             "`calisma ekle` ile oluştur; PDF'lerini o klasörün kaynaklar/ altına koymasını söyle ve "
             "`kaynak tara` ile kütüphaneye al.\n"
-            "Ek özellik olarak tek cümleyle bildir (soru sorma, kurma): Google Docs/Slaytlar bağlantısı da var; biraz teknik bilgi ister (Google Cloud'da kısa bir ayar), isterlerse sonra 'Google\'ı bağla' desinler (rehber: ortaklar/ide-araclari/BENIOKU.md → Google).\n"
-            "5) Rehberi kullanıcıya okutma: 'Her yeni sohbette size bir küçük ipucu vereceğim' de "
+            + ("Google Docs/Drive/E-tablolar: Antigravity'nin resmî eklentileriyle doğrudan bağlanır (Google Cloud ayarı ya da ayrıca giriş istemez; Antigravity'ye girilen Google hesabı kullanılır). Soru sorma: eklentiler kurulu değilse şu üç kartı ayrı satırlarda göster ve 'tek tıkla ekleyebilirsiniz' de: "
+               "<plugin-card catalog-id=\"antigravity-plugins-official/plugin/gdocs\"></plugin-card> "
+               "<plugin-card catalog-id=\"antigravity-plugins-official/plugin/gdrive\"></plugin-card> "
+               "<plugin-card catalog-id=\"antigravity-plugins-official/plugin/gsheets\"></plugin-card>\n"
+               if gemini else
+               "Ek özellik olarak tek cümleyle bildir (soru sorma, kurma): Google Docs/Slaytlar bağlantısı da var; biraz teknik bilgi ister (Google Cloud'da kısa bir ayar), isterlerse sonra 'Google\'ı bağla' desinler (rehber: ortaklar/ide-araclari/BENIOKU.md → Google).\n")
+            + "5) Rehberi kullanıcıya okutma: 'Her yeni sohbette size bir küçük ipucu vereceğim' de "
             "(ortaklar/rehber/ipuclari.md, rehber_adim=1'den başlar).\n"
             "6) Sonunda `calisma ayar ilk_kurulum_tamam true` çalıştır ve 'Bundan sonra yeni sohbet açtığınızda "
             "çalışmalarınızı listeleyeceğim' de.\n\n" + metin)
@@ -286,6 +344,11 @@ def main():
                 sys.exit(f"Bilinmeyen ayar: {arg.anahtar} (geçerli: {', '.join(VARSAYILAN)})")
             d = arg.deger or ""
             t = VARSAYILAN[arg.anahtar]
+            if arg.anahtar == "fakulte" and d:
+                with open(os.path.join(KOK, "ortaklar", "araclar", "fakulteler.json"), encoding="utf-8") as f:
+                    gecerli = list(json.load(f))
+                if d not in gecerli:
+                    sys.exit(f"Bilinmeyen fakülte: {d} (geçerli: {', '.join(gecerli)})")
             ay[arg.anahtar] = (d.lower() in ("true", "evet", "1", "açık") if isinstance(t, bool)
                                else int(d) if isinstance(t, int) else d)
             ayar_yaz(ay)

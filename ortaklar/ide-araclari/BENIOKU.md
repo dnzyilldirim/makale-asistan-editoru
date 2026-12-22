@@ -15,6 +15,8 @@ Bilgisayara (proje dışına) yazdığı için kurulum her zaman kullanıcıya s
 - Tam MCP sunucusu **kurulmaz**: her mesajda ~8.000 token harcar. Bunun yerine `.claude/skills/zotero-cli` (yalnız gerektiğinde yüklenir) ve kısa çıktılı `ortaklar/araclar/zotero` kullanılır.
 
 ## Google Docs / Drive / Slaytlar (isteğe bağlı ek özellik — biraz teknik bilgi ister)
+**Antigravity (Gemini) kullanıyorsanız bu adımlara gerek yok:** Antigravity'nin resmî Google Docs, Google Drive ve Google Sheets eklentileri, Antigravity'ye girdiğiniz Google hesabıyla çalışır; asistan ilk açılışta tek tıkla ekleme kartlarını gösterir. Aşağıdaki adımlar **Claude Code** içindir.
+
 Bağlanınca asistan Google Docs, Slaytlar ve E-tablolardaki belgelerinizi doğrudan okuyup yalnız değişen kısmı düzenleyebilir. Kurulum yaklaşık 10 dakika; Google Cloud'da birkaç ayar gerekir. Asistan adım adım eşlik eder.
 1. https://console.cloud.google.com → üstteki proje menüsü → **New project** (ad örn. "makale-asistani") → Create.
 2. **APIs & Services → Library**: sırayla *Google Docs API*, *Google Drive API*, *Google Slides API*, *Google Sheets API* → her birinde **Enable**.

@@ -1,0 +1,4 @@
+#!/bin/sh
+# Asistanı GitHub’daki son sürüme günceller (çalışmalara dokunmaz); --kontrol: yalnız bakar.
+# Asıl iş: arac.py (macOS/Linux/Windows ortak).
+cd "$(dirname "$0")/../.." && exec "$(command -v python3 || command -v python)" ortaklar/araclar/arac.py guncelle "$@"

@@ -10,7 +10,8 @@ _ap.add_argument("hedef", nargs="?")
 _ap.add_argument("--calisma", nargs="+", default=[], metavar="KOD", help="pakete eklenecek çalışma kod(lar)ı (kişisel veri: yalnız kendi bilgisayarına)")
 _arg = _ap.parse_args()
 hedef = Path(_arg.hedef) if _arg.hedef else Path.home() / "Desktop" / f"{AD}-{datetime.date.today():%Y%m%d}.zip"
-_kayit = json.loads((KOK / "calismalar/calismalar.json").read_text(encoding="utf-8"))
+_kp = KOK / "calismalar/calismalar.json"
+_kayit = json.loads(_kp.read_text(encoding="utf-8")) if _kp.exists() else {"aktif": [], "arsiv": []}
 SECILEN = [c for c in _kayit["aktif"] + _kayit["arsiv"] if c["kod"] in _arg.calisma]
 if len(SECILEN) != len(_arg.calisma):
     sys.exit(f"Bilinmeyen çalışma: {sorted(set(_arg.calisma) - {c['kod'] for c in SECILEN})}")
@@ -88,6 +89,17 @@ with zipfile.ZipFile(hedef, "w", zipfile.ZIP_DEFLATED) as z:
                 pass
     z.writestr(f"{AD}/ortaklar/ayarlar.json", json.dumps(ayar, ensure_ascii=False, indent=2) + "\n")
     z.writestr(f"{AD}/.claude/settings.json", json.dumps(ayarlar_claude, ensure_ascii=False, indent=2) + "\n")
+    import hashlib  # güncelleme aracı için parmak izleri (yerelde değiştirilen dosya ezilmesin)
+    _iz = {}
+    for _ic in z.namelist():
+        _rel = _ic[len(AD) + 1:]
+        if _rel and not _ic.endswith("/"):
+            _iz[_rel] = hashlib.sha256(z.read(_ic).replace(b"\r\n", b"\n")).hexdigest()
+    for _rel, _veri in ((("KURULUM.md"), kurulum.encode("utf-8")),):
+        _iz[_rel] = hashlib.sha256(_veri).hexdigest()
+    z.writestr(f"{AD}/ortaklar/araclar/dosyalar.json", json.dumps(_iz, ensure_ascii=False, indent=0, sort_keys=True) + "\n")
+    if not SECILEN:  # sürüm yayımlarken zip ile birlikte yüklenir (güncelleme yalnız bunu okur)
+        hedef.with_name("dosyalar.json").write_text(json.dumps(_iz, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
     for f in calisma_dosyalari():
         z.write(f, f"{AD}/{f.relative_to(KOK).as_posix()}"); n += 1
     z.writestr(f"{AD}/calismalar/calismalar.json", json.dumps(

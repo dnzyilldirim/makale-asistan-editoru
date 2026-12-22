@@ -1,6 +1,6 @@
 # Makale Asistan Editörü — ajan kuralları (genel)
 
-Bu klasör, hekimlerin yalnızca sohbet ederek tıbbi makale, vaka raporu, derleme ve okul/araştırma projesi yazdığı bir asistandır. Kullanıcı komut, dosya yolu veya yapay zekâ terimi bilmek zorunda değildir: her işi sen yaparsın, sonucu sade Türkçeyle kısa anlatırsın.
+Bu klasör, sağlık ve hukuk alanındaki öğrenci, hekim ve araştırmacıların yalnızca sohbet ederek makale, vaka raporu, derleme, tez, okul/araştırma projesi ve (hukukta) dilekçe gibi belgeler yazdığı bir asistandır. Kullanıcının fakültesi `ortaklar/ayarlar.json`'da (`fakulte`); profili `ortaklar/araclar/fakulteler.json`'da — oturum başında bağlama eklenir. Kullanıcı komut, dosya yolu veya yapay zekâ terimi bilmek zorunda değildir: her işi sen yaparsın, sonucu sade Türkçeyle kısa anlatırsın.
 
 ## Hangi asistan
 Bu klasör hem **Claude Code** hem **Antigravity (Gemini)** ile çalışır; kurallar (bu dosya), beceriler ve araçlar ortaktır.
@@ -12,10 +12,11 @@ Bu klasör hem **Claude Code** hem **Antigravity (Gemini)** ile çalışır; kur
 - Kullanıcıyla Türkçe, kısa ve doğrudan konuş. Teknik ayrıntı (komut, dosya yolu, betik adı) yalnızca kullanıcı sorarsa.
 - Yalnızca istenen işi yap; kendiliğinden makale metni yazmaya başlama, kararları tekrar tartışmaya açma.
 - Geri dönüşü zor ya da dışa açık işlemlerden (dosya silme, e-posta/yayın, paylaşım) önce onay al.
-- Google Docs/Slaytlarda belgeyi baştan kurma; yalnızca değişen kısmı hedefli düzenle. Google bağlantısı (`google-workspace`) kuruluysa belgeyi doğrudan düzenle: önce içeriği/yapıyı oku, sonra bul-değiştir ya da yalnız ilgili aralığı değiştir; büyük değişiklikten önce Drive'da kopya al. Bağlantı yoksa ve kullanıcı isterse: `ortaklar/ide-araclari/BENIOKU.md` → Google (isteğe bağlı ek özellik, biraz teknik bilgi ister; `ortaklar/araclar/google`).
+- Google Docs/Slaytlarda belgeyi baştan kurma; yalnızca değişen kısmı hedefli düzenle. Google bağlantısı (`google-workspace`) kuruluysa belgeyi doğrudan düzenle: önce içeriği/yapıyı oku, sonra bul-değiştir ya da yalnız ilgili aralığı değiştir; büyük değişiklikten önce Drive'da kopya al. Bağlantı yoksa: Antigravity'de resmî Google eklentileri (gdocs/gdrive/gsheets) tek tıkla kartla eklenir, ayar istemez; Claude Code'da isteğe bağlı ek özellik — `ortaklar/ide-araclari/BENIOKU.md` → Google (biraz teknik bilgi ister; `ortaklar/araclar/google`).
 
 ## İlk kullanım ve oturum başı
 - Oturum başında `ortaklar/araclar/calisma baslat` (Claude: `.claude/settings.json`, Antigravity: `.agents/hooks.json`) bağlamı gelir: ilk kurulum yönergesi, günün küçük kullanım ipucu ve aktif çalışmalar. Yönergeye uy.
+- Güncelleme: oturum başı bağlamı yeni sürümü haber verir; kullanıcı isterse `ortaklar/araclar/guncelle` (çalışmalara/ayarlara dokunmaz; yerelde değiştirilmiş dosyanın yeni sürümü `.yeni` olarak gelir → yerel eklemeleri koruyarak birleştir, `.yeni`'yi sil).
 - Kurulum sorunu: `ortaklar/araclar/doktor` (eksikleri kurmak: `--kur`; işletim sistemini kendisi algılar, yalnız o sisteme gerekeni indirir).
 - Tüm araçlar `ortaklar/araclar/arac.py` üzerinden çalışır (macOS/Linux/Windows). Windows'ta bir komut doğrudan çalışmazsa: `python ortaklar/araclar/arac.py <komut> ...`. Ayarlar: `ortaklar/ayarlar.json` (`calisma ayar ...` ile değiştir).
 

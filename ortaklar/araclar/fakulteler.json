@@ -1,0 +1,66 @@
+{
+  "tip": {
+    "ad": "Tıp Fakültesi",
+    "calismalar": "vaka raporu, özgün araştırma, derleme, okul araştırma projesi (KDT vb.), uzmanlık tezi",
+    "kaynak_stili": "Vancouver (ICMJE) varsayılan; dergi AMA istiyorsa AMA",
+    "raporlama": "CARE (vaka raporu), STROBE (gözlemsel), CONSORT (randomize), PRISMA (sistematik derleme), STARD (tanı testi), COSMIN (ölçek geliştirme)",
+    "veritabani": "PubMed/MEDLINE, Scopus, Cochrane, TR Dizin",
+    "not": "İlaçlarda jenerik ad; Türkçe metinde Türkçe tıp terimleri (yerleşik Latince terimler korunur); etik kurul ve aydınlatılmış onam cümlesi her klinik çalışmada."
+  },
+  "dis": {
+    "ad": "Diş Hekimliği Fakültesi",
+    "calismalar": "vaka raporu, klinik araştırma, in vitro çalışma, derleme, bitirme tezi",
+    "kaynak_stili": "Vancouver varsayılan; dergiye göre",
+    "raporlama": "CARE (vaka), CONSORT (klinik deneme), STROBE (gözlemsel), CRIS (in vitro diş hekimliği), ARRIVE (hayvan), PRISMA (sistematik derleme)",
+    "veritabani": "PubMed, Scopus, Cochrane Oral Health, TR Dizin",
+    "not": "Diş numaralamada FDI sistemi; materyal ve cihazlarda üretici, şehir, ülke; in vitro çalışmada örneklem büyüklüğü ve körleme açıkça yazılır."
+  },
+  "eczacilik": {
+    "ad": "Eczacılık Fakültesi",
+    "calismalar": "bitirme/araştırma projesi (tez), deneysel çalışma (formülasyon, analiz, sentez), derleme, farmakoepidemiyoloji",
+    "kaynak_stili": "Fakültenin tez yazım yönergesi neyse o; dergide ACS, Vancouver ya da APA (dergiye göre)",
+    "raporlama": "Deneysel yöntemde materyal (üretici, saflık), cihaz, koşullar ve istatistik ayrıntısı; ARRIVE (hayvan), STROBE (gözlemsel), PRISMA (sistematik derleme)",
+    "veritabani": "PubMed, Scopus, Web of Science, ScienceDirect",
+    "not": "INN ilaç adları; kimyasal adlandırma IUPAC; birimler SI; tez biçimi (kenar boşluğu, yazı tipi, başlıklar) fakülte yönergesine göre — yönerge PDF'i istenir."
+  },
+  "hemsirelik": {
+    "ad": "Hemşirelik Fakültesi",
+    "calismalar": "tanımlayıcı/kesitsel araştırma, ölçek uyarlama, girişimsel çalışma, nitel araştırma, sistematik derleme, bitirme projesi",
+    "kaynak_stili": "APA 7 varsayılan; dergi Vancouver istiyorsa Vancouver",
+    "raporlama": "STROBE (kesitsel), COREQ/SRQR (nitel), CONSORT (girişimsel), PRISMA (sistematik derleme), COSMIN (ölçek)",
+    "veritabani": "CINAHL, PubMed, Scopus, TR Dizin",
+    "not": "Ölçek kullanımında yazardan izin ve geçerlik-güvenirlik çalışmasına atıf; etik kurul ve kurum izni cümleleri."
+  },
+  "saglik-bilimleri": {
+    "ad": "Sağlık Bilimleri Fakültesi (fizyoterapi, beslenme ve diyetetik, ebelik, odyoloji, sağlık yönetimi vb.)",
+    "calismalar": "kesitsel araştırma, randomize çalışma, ölçek uyarlama, nitel araştırma, derleme, bitirme projesi",
+    "kaynak_stili": "APA 7 ya da Vancouver (bölüme ve dergiye göre)",
+    "raporlama": "STROBE, CONSORT, COREQ/SRQR, PRISMA, COSMIN; fizyoterapide TIDieR (girişim tanımı)",
+    "veritabani": "PubMed, CINAHL, Scopus, PEDro (fizyoterapi), TR Dizin",
+    "not": "Girişimler tekrarlanabilir ayrıntıda (süre, sıklık, yoğunluk) yazılır; beslenme çalışmalarında besin tüketim yöntemi ve analiz programı belirtilir."
+  },
+  "veteriner": {
+    "ad": "Veteriner Fakültesi",
+    "calismalar": "vaka raporu, deneysel çalışma, saha araştırması, derleme, bitirme tezi",
+    "kaynak_stili": "Vancouver ya da CSE (dergiye göre)",
+    "raporlama": "ARRIVE (hayvan çalışmaları), CARE uyarlaması (vaka), STROBE-Vet (gözlemsel)",
+    "veritabani": "PubMed, CAB Abstracts, Scopus, TR Dizin",
+    "not": "Hayvan deneyleri etik kurul (HADYEK) onayı; tür, ırk, yaş, cinsiyet ve barınma koşulları yazılır."
+  },
+  "hukuk": {
+    "ad": "Hukuk Fakültesi",
+    "calismalar": "seminer/dönem ödevi, makale, karar incelemesi (karar tahlili), kanun/madde şerhi, tez; uygulama belgeleri: dava dilekçesi, cevap/cevaba cevap dilekçesi, istinaf ve temyiz dilekçesi, itiraz/şikâyet dilekçesi, ihtarname, sözleşme taslağı, hukuki mütalaa, kurgusal dava (moot court) dosyası",
+    "kaynak_stili": "Dipnotlu atıf: ilk atıfta tam künye (yazar SOYADI Adı, Eser Adı, Baskı, Yayınevi, Yer Yıl, s. X), sonrakilerde kısa atıf (SOYADI, Kısa Ad, s. X); sonda alfabetik kaynakça. İngilizce metinde OSCOLA ya da Bluebook (dergiye göre)",
+    "raporlama": "Mevzuat: kanunun adı, numarası ve maddesi (ör. 6098 sayılı TBK m. 49/1); içtihat: mahkeme ve daire, esas, karar, tarih (ör. Yargıtay 3. HD, E. 2020/1234, K. 2021/5678, T. 01.03.2021); AYM ve AİHM kararlarında başvuru numarası",
+    "veritabani": "mevzuat.gov.tr, Resmî Gazete, Yargıtay/Danıştay karar arama, AYM kararlar bilgi bankası, HUDOC (AİHM), Lexpera, Kazancı, DergiPark, HeinOnline",
+    "not": "Emsal karar araştırması ve dilekçede içtihada atıf: `hukuk-emsal` skill'i (karar yalnız resmî kaynakta görülüp metni kaydedildiyse kullanılır). Dilekçede usul kanununun saydığı zorunlu unsurlar eksiksiz olur (hukuk davasında HMK m. 119: mahkeme, taraflar ve kimlik/adres bilgileri, varsa vekil, dava konusu ve değeri, olaylar ve her olayın delili, hukuki sebepler, açık talep sonucu, imza); süreler (istinaf/temyiz/itiraz) ilgili kanundan kontrol edilip metinde belirtilir; kişisel veriler örnekte gerçek kişiden alınmaz, yer tutucuyla yazılır. Gerçek bir uyuşmazlıkta kullanılacak belge avukat/öğretim elemanı denetiminden geçmelidir; asistan bunu bir kez hatırlatır. Karar künyesi, mevzuat maddesi ve doktrin görüşü asla uydurulmaz: her biri resmî kaynaktan doğrulanmadan metne girmez, doğrulanamayan 'doğrulanamadı' diye işaretlenir. Mevzuatın güncel ve atıf tarihindeki hâli ayrılır (değişiklik/mülga). Kaynakça kontrol aracı DOI'siz Türkçe hukuk kaynaklarında sınırlıdır; dipnotlar elle/resmî veritabanından denetlenir. Sağlıkla ilgili raporlama kılavuzları uygulanmaz."
+  },
+  "diger": {
+    "ad": "Diğer / belirtilmedi",
+    "calismalar": "araştırma makalesi, derleme, proje",
+    "kaynak_stili": "Dergi ya da kurum yönergesine göre (sorulur)",
+    "raporlama": "Çalışma tasarımına uygun EQUATOR kılavuzu",
+    "veritabani": "PubMed, Scopus, Google Scholar, TR Dizin",
+    "not": "Kurumun yazım yönergesi varsa istenir."
+  }
+}

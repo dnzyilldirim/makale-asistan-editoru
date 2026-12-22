@@ -4,7 +4,8 @@
   google durum                      bağlantı kurulu mu (Claude Code / Antigravity), anahtarlar var mı
   google kur --json DOSYA.json [--eposta ADRES]
                                     Google Cloud'dan indirilen OAuth istemci dosyasını okur, anahtarları ~/.env'e yazar,
-                                    bağlantıyı (workspace-mcp) bu bilgisayardaki Claude Code'a ve/veya Antigravity'ye kaydeder
+                                    bağlantıyı (workspace-mcp) Claude Code'a kaydeder (--antigravity: Antigravity'ye de;
+                                    Antigravity'de normalde resmî Google eklentileri kullanılır, ayar istemez)
   google kaldir                     bağlantı kaydını siler (~/.env'e dokunmaz)
 
 Gizli değerler hiçbir zaman ekrana yazılmaz. Google Cloud adımları: ortaklar/ide-araclari/BENIOKU.md → "Google".
@@ -114,7 +115,7 @@ def kur(a) -> int:
             r = subprocess.run(komut + ["--", s["command"], *s["args"]], capture_output=True, text=True)
             print("Claude Code: kaydedildi." if r.returncode == 0 else "Claude Code: kaydedilemedi (" + (r.stderr or r.stdout).strip()[:120] + ")")
         kayit += 1
-    if (Path.home() / ".gemini").exists() or not c:
+    if a.antigravity:  # Antigravity'de resmî Google eklentileri (gdocs/gdrive/gsheets) önerilir; bu yalnız istenirse
         d = agy_oku()
         d.setdefault("mcpServers", {})[AD] = s
         AGY.parent.mkdir(parents=True, exist_ok=True)
@@ -123,6 +124,8 @@ def kur(a) -> int:
         kayit += 1
     print("İlk kullanımda tarayıcıda Google girişi açılır; hesabı seçip izin verin. "
           "Uygulama 'Testing' modundaysa izin 7 günde bir yenilenir (rehberdeki 'Publish app' adımı bunu kaldırır).")
+    if not c and not a.antigravity:
+        print("Claude Code bulunamadı. Antigravity kullanıyorsanız Google için resmî eklentileri (Google Docs, Drive, Sheets) kullanın; ayar gerekmez.")
     return 0 if kayit else 1
 
 
@@ -146,6 +149,7 @@ def main() -> int:
     k = s.add_parser("kur")
     k.add_argument("--json")
     k.add_argument("--eposta")
+    k.add_argument("--antigravity", action="store_true", help="Antigravity'ye de MCP olarak kaydet (normalde resmî eklentiler yeterli)")
     k.set_defaults(f=kur)
     s.add_parser("kaldir").set_defaults(f=kaldir)
     a = p.parse_args()

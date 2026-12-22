@@ -1,0 +1,28 @@
+{
+  "ozellikler": [
+    {
+      "ad": "Fakülte profili",
+      "surum": "0.2.0",
+      "aciklama": "Asistan fakültenize (tıp, diş, eczacılık, hemşirelik, sağlık bilimleri, veteriner, hukuk) göre kaynak stili ve raporlama kılavuzlarını ayarlar.",
+      "kurulum": "fakülteyi sor → calisma ayar fakulte ..."
+    },
+    {
+      "ad": "Hukuk: dilekçe ve emsal karar",
+      "surum": "0.2.0",
+      "aciklama": "Dilekçe, karar incelemesi ve resmî kaynaktan doğrulanmış emsal karar araştırması (hukuk-emsal).",
+      "kurulum": ""
+    },
+    {
+      "ad": "Google Docs bağlantısı",
+      "surum": "0.2.0",
+      "aciklama": "Google Docs/Drive/E-tablolar doğrudan düzenlenir. Antigravity'de resmî eklentilerle tek tık; Claude Code'da isteğe bağlı (biraz teknik bilgi ister).",
+      "kurulum": "Antigravity: eklenti kartları (gdocs, gdrive, gsheets) · Claude Code: BENIOKU.md → Google, google kur --json DOSYA"
+    },
+    {
+      "ad": "Güncelleme",
+      "surum": "0.2.0",
+      "aciklama": "Yeni sürümde yalnız eksik ve değişen dosyalar iner; yeni özellikler sorulur.",
+      "kurulum": ""
+    }
+  ]
+}
