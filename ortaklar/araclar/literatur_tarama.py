@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["requests", "python-dotenv"]
+# dependencies = ["requests"]
 # ///
 """Literatür genişletme: atıf zinciri (OpenAlex) + konu taraması (OpenAlex, Scopus, PubMed).
 
@@ -21,7 +21,6 @@ import time
 from collections import defaultdict
 from pathlib import Path
 
-import dotenv
 import requests
 
 KOK = Path(__file__).resolve().parent.parent.parent
@@ -29,10 +28,15 @@ OUT = None  # tohum dosyasının klasörü
 OA = "https://api.openalex.org"
 S = requests.Session()
 S.headers["User-Agent"] = "literatur-tarama/0.1"
-dotenv.load_dotenv(Path(__file__).resolve().parent.parent.parent / ".env")
-dotenv.load_dotenv(os.path.expanduser("~/.env"))
+for _f in (Path(__file__).resolve().parent.parent.parent / ".env", Path.home() / ".env"):  # python-dotenv gerektirmez
+    if _f.exists():
+        for _s in _f.read_text(encoding="utf-8", errors="ignore").splitlines():
+            _m = re.match(r"\s*(?:export\s+)?([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*)", _s)
+            if _m and not _s.lstrip().startswith("#"):
+                os.environ.setdefault(_m.group(1), _m.group(2).strip().strip("'\""))
 ELS = os.environ.get("ELSEVIER_API_KEY")
 NCBI = os.environ.get("NCBI_API_KEY")
+OAKEY = os.environ.get("OPENALEX_API_KEY")  # varsa daha yüksek kota; yalnız OpenAlex isteklerine gider
 ALAN = ("id,doi,display_name,publication_year,cited_by_count,type,primary_location,referenced_works,authorships,"
         "abstract_inverted_index,open_access,best_oa_location")
 BU_YIL = time.localtime().tm_year
@@ -40,7 +44,7 @@ BU_YIL = time.localtime().tm_year
 
 def oa(path, **params):
     for i in range(4):
-        r = S.get(f"{OA}/{path}", params=params, timeout=40)
+        r = S.get(f"{OA}/{path}", params={**params, **({"api_key": OAKEY} if OAKEY else {})}, timeout=40)
         if r.status_code == 429:
             time.sleep(2 * (i + 1)); continue
         if r.status_code == 404:

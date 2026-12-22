@@ -28,13 +28,28 @@ import subprocess
 import sys
 from pathlib import Path
 
+def _ortam() -> dict:
+    """zotero-cli'ye ~/.env'deki ZOTERO_* değerlerini geçirir (web API yazma: ZOTERO_API_KEY + ZOTERO_LIBRARY_ID).
+    Ortamda zaten varsa o kullanılır; değerler hiçbir zaman ekrana basılmaz."""
+    import os
+    ortam = dict(os.environ)
+    f = Path.home() / ".env"
+    if f.exists():
+        for sat in f.read_text(encoding="utf-8", errors="ignore").splitlines():
+            m = re.match(r"\s*(?:export\s+)?(ZOTERO_[A-Z_]+)\s*=\s*(.*)", sat)
+            if m and m.group(1) not in ortam:
+                ortam[m.group(1)] = m.group(2).strip().strip("'\"")
+    return ortam
+
+
+ORTAM = _ortam()
 STIL = {"vancouver": "vancouver", "apa": "apa", "ama": "american-medical-association"}
 
 
 def zc(*arg, sessiz=False) -> dict:
     if not shutil.which("zotero-cli"):
         sys.exit("Zotero bağlantı aracı kurulu değil. Asistana 'Zotero'yu kur' deyin.")
-    r = subprocess.run(["zotero-cli", "--json", *arg], capture_output=True, text=True)
+    r = subprocess.run(["zotero-cli", "--json", *arg], capture_output=True, text=True, env=ORTAM)
     try:
         j = json.loads(r.stdout.strip().splitlines()[-1])
     except Exception:
@@ -68,7 +83,7 @@ def satir(it: dict) -> str:
 def durum(a):
     d = zc("search", "a", "--limit", "1")
     print(f"Zotero açık, okuma bağlantısı çalışıyor.")
-    w = subprocess.run(["zotero-cli", "--json", "config"], capture_output=True, text=True).stdout
+    w = subprocess.run(["zotero-cli", "--json", "config"], capture_output=True, text=True, env=ORTAM).stdout
     print("Yazma: " + ("hazır" if "authoriz" in w.lower() or "ZOTERO_API_KEY" in w else "izin gerekebilir (aktar komutu söyler)"))
 
 
@@ -109,7 +124,7 @@ def ekle_bir(doi: str, koleksiyon: str | None = None, pdf: str | None = None) ->
         arg += ["--collection", koleksiyon, "--create-collections"]
     if pdf and Path(pdf).exists():
         arg += ["--attach-file", str(pdf)]
-    r = subprocess.run(["zotero-cli", "--json", *arg], capture_output=True, text=True)
+    r = subprocess.run(["zotero-cli", "--json", *arg], capture_output=True, text=True, env=ORTAM)
     o = r.stdout
     if "local-only" in o or "Connection refused" in o + r.stderr:
         sys.exit("Zotero kapalı ya da yazma izni yok. Zotero'yu açın; sürerse asistana 'Zotero yazma iznini aç' deyin.")

@@ -52,6 +52,7 @@ jobs:
           K calisma ekle deneme-test "Deneme çalışması" --tur "araştırma makalesi" --dil Türkçe
           K kaynak -h
           K kaynak liste
+          $gd = K google durum; if ($gd -notmatch "Anahtarlar") { throw "google durum çıktısı yok" }
           & "$env:USERPROFILE\.local\bin\uv.exe" run -q python -c "import snowballstemmer, pdfplumber; print('kök/tablo ok')"
           K fikir -h
           "Bu çalışmada önemli bir rol oynamaktadır ve kapsamlı bir şekilde ele alınmaktadır. Sonuç olarak bu konu son derece önemlidir." |

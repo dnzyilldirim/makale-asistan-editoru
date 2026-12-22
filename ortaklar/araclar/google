@@ -1,0 +1,156 @@
+#!/usr/bin/env python3
+"""Google Docs/Drive/Slaytlar/E-tablolar bağlantısı (isteğe bağlı ek özellik; biraz teknik bilgi ister).
+
+  google durum                      bağlantı kurulu mu (Claude Code / Antigravity), anahtarlar var mı
+  google kur --json DOSYA.json [--eposta ADRES]
+                                    Google Cloud'dan indirilen OAuth istemci dosyasını okur, anahtarları ~/.env'e yazar,
+                                    bağlantıyı (workspace-mcp) bu bilgisayardaki Claude Code'a ve/veya Antigravity'ye kaydeder
+  google kaldir                     bağlantı kaydını siler (~/.env'e dokunmaz)
+
+Gizli değerler hiçbir zaman ekrana yazılmaz. Google Cloud adımları: ortaklar/ide-araclari/BENIOKU.md → "Google".
+Yalnız makale işine yeten araçlar açılır (docs, drive, sheets, slides); e-posta/takvim açılmaz.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+AD = "google-workspace"
+ARACLAR = ["docs", "drive", "sheets", "slides"]
+ENV = Path.home() / ".env"
+AGY = Path.home() / ".gemini" / "config" / "mcp_config.json"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from arac import uv_yolu  # noqa: E402
+
+
+def env_oku() -> dict:
+    d = {}
+    if ENV.exists():
+        for s in ENV.read_text(encoding="utf-8", errors="ignore").splitlines():
+            m = re.match(r"\s*(?:export\s+)?([A-Z_][A-Z0-9_]*)\s*=\s*(.*)", s)
+            if m:
+                d[m.group(1)] = m.group(2).strip().strip("'\"")
+    return d
+
+
+def env_yaz(yeni: dict) -> None:
+    satirlar = ENV.read_text(encoding="utf-8").splitlines() if ENV.exists() else []
+    for k, v in yeni.items():
+        satirlar = [s for s in satirlar if not re.match(rf"\s*(?:export\s+)?{k}\s*=", s)] + [f"{k}={v}"]
+    ENV.write_text("\n".join(satirlar) + "\n", encoding="utf-8")
+    try:
+        os.chmod(ENV, 0o600)
+    except OSError:
+        pass
+
+
+def sunucu(e: dict) -> dict:
+    uv = uv_yolu() or "uvx"
+    args = (["tool", "run"] if uv != "uvx" else []) + ["workspace-mcp", "--single-user", "--tools", *ARACLAR]
+    ortam = {"GOOGLE_OAUTH_CLIENT_ID": e["GOOGLE_OAUTH_CLIENT_ID"], "GOOGLE_OAUTH_CLIENT_SECRET": e["GOOGLE_OAUTH_CLIENT_SECRET"],
+             "OAUTHLIB_INSECURE_TRANSPORT": "1"}  # yerel (localhost) giriş dönüşü için gerekir
+    if e.get("USER_GOOGLE_EMAIL"):
+        ortam["USER_GOOGLE_EMAIL"] = e["USER_GOOGLE_EMAIL"]
+    return {"command": uv, "args": args, "env": ortam}
+
+
+def claude_var() -> str | None:
+    c = shutil.which("claude") or str(Path.home() / ".local/bin/claude")
+    return c if Path(c).exists() else None
+
+
+def claude_kayitli(c: str) -> bool:
+    return subprocess.run([c, "mcp", "get", AD], capture_output=True, text=True).returncode == 0
+
+
+def agy_oku() -> dict:
+    try:
+        return json.loads(AGY.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def durum(_a) -> int:
+    e = env_oku()
+    print("Anahtarlar (~/.env): " + ("var" if e.get("GOOGLE_OAUTH_CLIENT_ID") and e.get("GOOGLE_OAUTH_CLIENT_SECRET") else "yok"))
+    c = claude_var()
+    print("Claude Code: " + ("kayıtlı" if c and claude_kayitli(c) else "kayıtlı değil" if c else "kurulu değil"))
+    print("Antigravity: " + ("kayıtlı" if AD in agy_oku().get("mcpServers", {}) else "kayıtlı değil"))
+    return 0
+
+
+def kur(a) -> int:
+    e = env_oku()
+    if a.json:
+        try:
+            j = json.loads(Path(a.json).expanduser().read_text(encoding="utf-8"))
+            ic = j.get("installed") or j.get("web") or {}
+            e["GOOGLE_OAUTH_CLIENT_ID"], e["GOOGLE_OAUTH_CLIENT_SECRET"] = ic["client_id"], ic["client_secret"]
+        except Exception:
+            sys.exit("Dosya okunamadı: Google Cloud → Credentials → OAuth istemcisi (Desktop app) → JSON'u indirin ve yolunu verin.")
+        env_yaz({k: e[k] for k in ("GOOGLE_OAUTH_CLIENT_ID", "GOOGLE_OAUTH_CLIENT_SECRET")})
+        print("Anahtarlar ~/.env'e yazıldı (ekrana basılmadı).")
+    if a.eposta:
+        e["USER_GOOGLE_EMAIL"] = a.eposta
+        env_yaz({"USER_GOOGLE_EMAIL": a.eposta})
+    if not (e.get("GOOGLE_OAUTH_CLIENT_ID") and e.get("GOOGLE_OAUTH_CLIENT_SECRET")):
+        sys.exit("Anahtar yok. Önce Google Cloud'dan OAuth istemci JSON'unu indirin: google kur --json DOSYA.json")
+    s = sunucu(e)
+    kayit = 0
+    c = claude_var()
+    if c:
+        if claude_kayitli(c):
+            print("Claude Code: zaten kayıtlı (yenilemek için önce: google kaldir).")
+        else:
+            komut = [c, "mcp", "add", "--scope", "user", AD]
+            for k, v in s["env"].items():
+                komut += ["-e", f"{k}={v}"]
+            r = subprocess.run(komut + ["--", s["command"], *s["args"]], capture_output=True, text=True)
+            print("Claude Code: kaydedildi." if r.returncode == 0 else "Claude Code: kaydedilemedi (" + (r.stderr or r.stdout).strip()[:120] + ")")
+        kayit += 1
+    if (Path.home() / ".gemini").exists() or not c:
+        d = agy_oku()
+        d.setdefault("mcpServers", {})[AD] = s
+        AGY.parent.mkdir(parents=True, exist_ok=True)
+        AGY.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print("Antigravity: kaydedildi (uygulamayı yeniden başlatın).")
+        kayit += 1
+    print("İlk kullanımda tarayıcıda Google girişi açılır; hesabı seçip izin verin. "
+          "Uygulama 'Testing' modundaysa izin 7 günde bir yenilenir (rehberdeki 'Publish app' adımı bunu kaldırır).")
+    return 0 if kayit else 1
+
+
+def kaldir(_a) -> int:
+    c = claude_var()
+    if c and claude_kayitli(c):
+        subprocess.run([c, "mcp", "remove", AD, "-s", "user"], capture_output=True)
+        print("Claude Code: kayıt silindi.")
+    d = agy_oku()
+    if AD in d.get("mcpServers", {}):
+        del d["mcpServers"][AD]
+        AGY.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print("Antigravity: kayıt silindi.")
+    return 0
+
+
+def main() -> int:
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    s = p.add_subparsers(dest="komut", required=True)
+    s.add_parser("durum").set_defaults(f=durum)
+    k = s.add_parser("kur")
+    k.add_argument("--json")
+    k.add_argument("--eposta")
+    k.set_defaults(f=kur)
+    s.add_parser("kaldir").set_defaults(f=kaldir)
+    a = p.parse_args()
+    return a.f(a)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

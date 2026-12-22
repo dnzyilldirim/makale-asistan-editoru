@@ -9,7 +9,7 @@ Kabuk dosyaları (ortaklar/araclar/<komut> ve Windows'ta <komut>.cmd) yalnızca 
   python ortaklar/araclar/arac.py kontrol DOSYA|KLASÖR [--hizli] [--web]
   python ortaklar/araclar/arac.py jamovi BETIK.R
   python ortaklar/araclar/arac.py paketle [hedef.zip]
-  python ortaklar/araclar/arac.py calisma ... | zotero ...
+  python ortaklar/araclar/arac.py calisma ... | zotero ... | google durum|kur|kaldir
 Yalnız standart kütüphane kullanır; bağımlılık isteyen araçlar uv ile çalıştırılır.
 """
 from __future__ import annotations
@@ -222,6 +222,9 @@ def doktor(args: list[str]) -> int:
         _eksik("CrossRef'e ulaşılamıyor", "Kaynakça kontrolü için internet gerekir.")
     _ok("jamovi/R kurulu (istatistik)") if r_bul()[0] else print("• jamovi kurulu değil (yalnızca istatistik için; jamovi.org)")
     _ok("Zotero bağlantısı kurulu") if shutil.which("zotero-cli") else print("• Zotero bağlantısı yok (isteğe bağlı)")
+    _g = Path.home() / ".env"
+    _ok("Google Docs bağlantısı anahtarları var (ayrıntı: google durum)") if _g.exists() and "GOOGLE_OAUTH_CLIENT_ID=" in _g.read_text(encoding="utf-8", errors="ignore") \
+        else print("• Google Docs bağlantısı yok (isteğe bağlı ek özellik; biraz teknik bilgi ister — asistana 'Google'ı bağla' deyin)")
     return 0
 
 
@@ -235,6 +238,7 @@ KOMUT = {
     "paketle": lambda a: py("paketle.py", a, "-I"),
     "calisma": lambda a: py("calisma", a),
     "zotero": lambda a: py("zotero", a),
+    "google": lambda a: py("google", a),
 }
 
 if __name__ == "__main__":

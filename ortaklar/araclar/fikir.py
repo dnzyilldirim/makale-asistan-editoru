@@ -41,6 +41,19 @@ OA = "https://api.openalex.org"
 UA = {"User-Agent": "makale-asistan-editoru/1.0"}
 
 
+def _oakey() -> dict:
+    """OPENALEX_API_KEY (ortam ya da ~/.env) varsa OpenAlex isteğine eklenecek parametre; yalnız OpenAlex'e gider."""
+    k = os.environ.get("OPENALEX_API_KEY")
+    f = Path.home() / ".env"
+    if not k and f.exists():
+        m = re.search(r"^\s*(?:export\s+)?OPENALEX_API_KEY\s*=\s*(.+)$", f.read_text(encoding="utf-8", errors="ignore"), re.M)
+        k = m.group(1).strip().strip("'\"") if m else None
+    return {"api_key": k} if k else {}
+
+
+OAKEY = _oakey()
+
+
 def klasor(a) -> Path:
     if a.alan:
         return KOK / "calismalar" / a.alan / "ortak"
@@ -100,7 +113,7 @@ def baslangic(a):
                    f"publication_year:>{a.yil - 1},type:article|review"):
         try:
             r = requests.get(f"{OA}/works", headers=UA, timeout=30, params={
-                "search": q, "filter": filtre, "sort": "relevance_score:desc", "per-page": 50}).json()
+                "search": q, "filter": filtre, "sort": "relevance_score:desc", "per-page": 50, **OAKEY}).json()
         except Exception:
             continue
         for w in r.get("results", []):
@@ -186,7 +199,7 @@ def oa_bilgi(e: dict) -> dict:
     if "oa_pdfler" in e:
         return e
     try:
-        w = requests.get(f"{OA}/works/doi:{e['doi']}", headers=UA, timeout=20).json()
+        w = requests.get(f"{OA}/works/doi:{e['doi']}", headers=UA, params=OAKEY, timeout=20).json()
         e.update({k: v for k, v in eser(w).items() if k in ("oa_pdf", "oa", "oa_pdfler") or not e.get(k)})
     except Exception:
         e.setdefault("oa_pdf", ""); e.setdefault("oa_pdfler", [])

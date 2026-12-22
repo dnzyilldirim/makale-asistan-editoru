@@ -207,6 +207,7 @@ def baslat(v, bicim="claude"):
             "4) İlk çalışmasını sor (ad, tür, dil, hedef dergi; aynı konuda birden çok makale varsa alan adı) ve "
             "`calisma ekle` ile oluştur; PDF'lerini o klasörün kaynaklar/ altına koymasını söyle ve "
             "`kaynak tara` ile kütüphaneye al.\n"
+            "Ek özellik olarak tek cümleyle bildir (soru sorma, kurma): Google Docs/Slaytlar bağlantısı da var; biraz teknik bilgi ister (Google Cloud'da kısa bir ayar), isterlerse sonra 'Google\'ı bağla' desinler (rehber: ortaklar/ide-araclari/BENIOKU.md → Google).\n"
             "5) Rehberi kullanıcıya okutma: 'Her yeni sohbette size bir küçük ipucu vereceğim' de "
             "(ortaklar/rehber/ipuclari.md, rehber_adim=1'den başlar).\n"
             "6) Sonunda `calisma ayar ilk_kurulum_tamam true` çalıştır ve 'Bundan sonra yeni sohbet açtığınızda "

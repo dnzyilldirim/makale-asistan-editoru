@@ -12,7 +12,7 @@ Bu klasör hem **Claude Code** hem **Antigravity (Gemini)** ile çalışır; kur
 - Kullanıcıyla Türkçe, kısa ve doğrudan konuş. Teknik ayrıntı (komut, dosya yolu, betik adı) yalnızca kullanıcı sorarsa.
 - Yalnızca istenen işi yap; kendiliğinden makale metni yazmaya başlama, kararları tekrar tartışmaya açma.
 - Geri dönüşü zor ya da dışa açık işlemlerden (dosya silme, e-posta/yayın, paylaşım) önce onay al.
-- Google Docs/Slaytlarda belgeyi baştan kurma; yalnızca değişen kısmı hedefli düzenle.
+- Google Docs/Slaytlarda belgeyi baştan kurma; yalnızca değişen kısmı hedefli düzenle. Google bağlantısı (`google-workspace`) kuruluysa belgeyi doğrudan düzenle: önce içeriği/yapıyı oku, sonra bul-değiştir ya da yalnız ilgili aralığı değiştir; büyük değişiklikten önce Drive'da kopya al. Bağlantı yoksa ve kullanıcı isterse: `ortaklar/ide-araclari/BENIOKU.md` → Google (isteğe bağlı ek özellik, biraz teknik bilgi ister; `ortaklar/araclar/google`).
 
 ## İlk kullanım ve oturum başı
 - Oturum başında `ortaklar/araclar/calisma baslat` (Claude: `.claude/settings.json`, Antigravity: `.agents/hooks.json`) bağlamı gelir: ilk kurulum yönergesi, günün küçük kullanım ipucu ve aktif çalışmalar. Yönergeye uy.
