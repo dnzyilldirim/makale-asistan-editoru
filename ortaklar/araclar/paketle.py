@@ -76,10 +76,17 @@ Gerisini asistan sohbet ederek anlatır; bu dosyayı bir daha açmanız gerekmez
 
 hedef.parent.mkdir(parents=True, exist_ok=True)
 uyarilar, n = [], 0
+import hashlib
+_iz = {}  # güncelleme aracı için parmak izleri; kaynaktan hesaplanır (yazılan zip geri okunmaz — Windows/Python 3.15)
+
+def _parmak(rel, veri: bytes):
+    _iz[rel] = hashlib.sha256(veri.replace(b"\r\n", b"\n")).hexdigest()
+
 with zipfile.ZipFile(hedef, "w", zipfile.ZIP_DEFLATED) as z:
     for f in dosyalar():
         rel = f.relative_to(KOK).as_posix()
         z.write(f, f"{AD}/{rel}"); n += 1
+        _parmak(rel, f.read_bytes())
         if f.suffix in (".md", ".py", ".json", "") and f.stat().st_size < 2_000_000:
             try:
                 for i, sat in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
@@ -89,14 +96,9 @@ with zipfile.ZipFile(hedef, "w", zipfile.ZIP_DEFLATED) as z:
                 pass
     z.writestr(f"{AD}/ortaklar/ayarlar.json", json.dumps(ayar, ensure_ascii=False, indent=2) + "\n")
     z.writestr(f"{AD}/.claude/settings.json", json.dumps(ayarlar_claude, ensure_ascii=False, indent=2) + "\n")
-    import hashlib  # güncelleme aracı için parmak izleri (yerelde değiştirilen dosya ezilmesin)
-    _iz = {}
-    for _ic in z.namelist():
-        _rel = _ic[len(AD) + 1:]
-        if _rel and not _ic.endswith("/"):
-            _iz[_rel] = hashlib.sha256(z.read(_ic).replace(b"\r\n", b"\n")).hexdigest()
-    for _rel, _veri in ((("KURULUM.md"), kurulum.encode("utf-8")),):
-        _iz[_rel] = hashlib.sha256(_veri).hexdigest()
+    _parmak("KURULUM.md", kurulum.encode("utf-8"))
+    for d in ("ortaklar/raporlar/", "ortaklar/handoff/"):
+        _parmak(d + ".gitkeep", b"")
     z.writestr(f"{AD}/ortaklar/araclar/dosyalar.json", json.dumps(_iz, ensure_ascii=False, indent=0, sort_keys=True) + "\n")
     if not SECILEN:  # sürüm yayımlarken zip ile birlikte yüklenir (güncelleme yalnız bunu okur)
         hedef.with_name("dosyalar.json").write_text(json.dumps(_iz, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
