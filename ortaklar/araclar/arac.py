@@ -187,7 +187,7 @@ def _uv_kur() -> bool:
 
 def jamovi_kur() -> int:
     """jamovi'yi bu işletim sistemine göre, klavyeden onay beklemeden kurar; olmazsa indirme sayfasını açar."""
-    if r_bul()[0]:
+    if r_bul()[1]:
         _ok("jamovi zaten kurulu")
         return 0
     sayfa = "https://www.jamovi.org/download.html"
@@ -256,8 +256,10 @@ def doktor(args: list[str]) -> int:
         _ok("İnternet/CrossRef erişimi var")
     except Exception:
         _eksik("CrossRef'e ulaşılamıyor", "Kaynakça kontrolü için internet gerekir.")
-    _ok("jamovi/R kurulu (istatistik)") if r_bul()[0] else print(
-        "• jamovi kurulu değil (yalnız istatistik için). ASİSTAN: kullanıcıya istatistik yapıp yapmayacağını sor; "
+    _r, _jmv = r_bul()
+    _ok("jamovi kurulu (istatistik)") if _jmv else print(
+        ("• Sistem R'ı var ama jamovi yok (jmv analizleri için gerekir). " if _r else "• jamovi kurulu değil (yalnız istatistik için). ")
+        + "ASİSTAN: kullanıcıya istatistik yapıp yapmayacağını sor; "
         "isterse `doktor --jamovi` çalıştır (kendi kendine kurar; Windows'ta yönetici izni penceresine 'Evet' denmeli). "
         "winget/brew'i elle çağırma — onay beklerken takılır.")
     _ok("Zotero bağlantısı kurulu") if shutil.which("zotero-cli") else print("• Zotero bağlantısı yok (isteğe bağlı)")
