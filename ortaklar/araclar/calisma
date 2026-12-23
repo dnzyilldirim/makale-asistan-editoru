@@ -118,7 +118,7 @@ def klasor_kur(c):
 
 def satir(n, c):
     hedef = f" → {c['hedef']}" if c.get("hedef") else ""
-    return (f"{n}. {c['ad']} [{c['kod']}] — {c['tur']}, {c['dil']}{hedef}\n"
+    return (f"{n}. {c['ad']} [{c['kod']}] — {c.get('tur', '')}, {c.get('dil', '')}{hedef}\n"
             f"   Klasör: {c.get('klasor') or '—'} · Özel kurallar: {kural_yolu(c)}\n"
             f"   Durum: {c.get('durum') or '—'} (güncelleme {c.get('guncelleme', '—')})")
 
@@ -220,6 +220,46 @@ def eski_ajan_goc():
             "ya da asistanın eklediği kural varsa yenisine işle, kullanıcıya tek satırla bildir:\n"
             + "\n".join(f"  {e} → {y}" for e, y in tasinan) + "\n")
 
+def uyarla(v, kod):
+    """Eski sürümde açılmış çalışmayı yeni düzene getirir (ilk girişte bir kez). İçeriğe dokunmaz; yalnız eksikleri ekler."""
+    i = bul(v["aktif"], kod)
+    if i is None:
+        sys.exit(f"Aktif çalışma bulunamadı: {kod}")
+    c = v["aktif"][i]
+    kl = os.path.join(KOK, c["klasor"])
+    yapilan = []
+    for alt in ("kaynaklar", "raporlar"):
+        if not os.path.isdir(os.path.join(kl, alt)):
+            os.makedirs(os.path.join(kl, alt)); yapilan.append(alt + "/ klasörü")
+    kf = os.path.join(kl, KURAL_DOSYASI)
+    if not os.path.exists(kf):
+        adaylar = [f for f in sorted(os.listdir(kl)) if f.upper().endswith("KURALLAR.MD")]
+        with open(kf, "w", encoding="utf-8") as f:
+            f.write(f"# {c['ad']} — çalışmaya özel kurallar\n\n"
+                    + (f"Asıl kurallar: `{adaylar[0]}` (bu klasörde); önce onu oku.\n" if adaylar else ""))
+        yapilan.append("özel kurallar dosyası" + (f" ({adaylar[0]} dosyasına yönlendirir)" if adaylar else ""))
+    parca = c["klasor"].strip("/").split("/")
+    if len(parca) == 3 and not c.get("konu"):
+        c["konu"] = parca[1]; yapilan.append("konu kaydı")
+    ic = os.path.join(kl, ".ic")
+    os.makedirs(ic, exist_ok=True)
+    dj = os.path.join(ic, "durum.json")
+    if not os.path.exists(dj):
+        with open(dj, "w", encoding="utf-8") as f:
+            json.dump({"tur": c.get("tur", ""), "tur_kaynagi": "kayıt", "onay_modu": "adim", "kararlar": [], "surum": SURUM_OKU()},
+                      f, ensure_ascii=False, indent=1)
+        yapilan.append("iç durum dosyası")
+    yaz(v)
+    print("Uyarlandı: " + (", ".join(yapilan) if yapilan else "eksik yok") + ". İçerik değişmedi.")
+
+
+def SURUM_OKU():
+    try:
+        with open(os.path.join(KOK, "ortaklar", "araclar", "SURUM"), encoding="utf-8") as f:
+            return f.read().strip()
+    except OSError:
+        return ""
+
 
 def baslat(v, bicim="claude"):
     import glob as _g
@@ -248,6 +288,9 @@ def baslat(v, bicim="claude"):
         "türüne ve diline göre kuralları uygula (İngilizce metinlerde `ingilizce-makale` skill'i, "
         "Türkçe makalede `akademik-editor`, çalışmaya özel skill varsa o). Ekleme/arşivleme/durum güncelleme "
         "için `ortaklar/araclar/calisma` betiğini kullan.\n"
+        "Sürüm geçişi: seçilen çalışmanın klasöründe `.ic/durum.json` yoksa (eski sürümde açılmış) önce sessizce "
+        "`ortaklar/araclar/calisma uyarla KOD` çalıştır (yalnız eksikleri ekler, içeriğe dokunmaz) ve kullanıcıya tek "
+        "satırla 'çalışmayı yeni sürüme uyarladım' de; ayrıntı ve iç dosya adı söyleme.\n"
         "Klasör ve kural yalıtımı: Çalışma seçilince önce o çalışmanın 'Özel kurallar' dosyasını (ve "
         "varsa konusunun ortak/KONU-KURALLARI.md'sini) oku. O çalışmaya ait her yeni dosyayı yalnızca o "
         "çalışmanın klasörüne, aynı konudaki çalışmaların ortak malzemesini calismalar/KONU/ortak/'a, "
@@ -273,6 +316,14 @@ def baslat(v, bicim="claude"):
     )
     metin += alan_profili(ay)
     metin += guncelleme_notu() + gocu
+    if ay["ilk_kurulum_tamam"]:
+        eksik = [a for a, k in (("çalışma alanı (hangi fakülte/bölüm; `calisma ayar calisma_alani ...`)", "calisma_alani"),
+                                ("yapay zekâ taraması profili (`ai-tarama --kurulum-oner` önerisini göster, seçimi "
+                                 "`calisma ayar ai_profil ...` ile kaydet, `ai-tarama --profil-indir <profil>` çalıştır)", "ai_profil"))
+                 if not ay.get(k)]
+        if eksik:
+            metin += ("\nYENİ SÜRÜM AYARI (eski sürümden gelen kullanıcı; ilk yanıtında, kullanıcının isteğini yaptıktan "
+                      "sonra kısa ve sade sor, teknik ad söyleme): " + "; ".join(eksik) + ".")
     ipucu = rehber_ipucu(ay.get("rehber_adim", 1))
     if ipucu and ay["ilk_kurulum_tamam"]:
         metin += ("\nGÜNÜN İPUCU (ilk yanıtının sonunda 1–2 cümleyle, kendi sözlerinle anlat; sonra "
@@ -415,6 +466,7 @@ def main():
     k.add_argument("metin")
     e.add_argument("--konu", "--alan", dest="konu", default="", help="aynı konudaki çalışmaları gruplar: calismalar/KONU/KOD/")
     s.add_parser("ice-aktar").add_argument("paket")
+    s.add_parser("uyarla").add_argument("kod")
     y = s.add_parser("ayar")
     y.add_argument("anahtar", nargs="?")
     y.add_argument("deger", nargs="?")
@@ -500,6 +552,8 @@ def main():
         v["arsiv"].append(c)
         yaz(v)
         return print(f"Arşive alındı: {c['ad']} [{c['kod']}] (dosyalara dokunulmadı)")
+    if arg.komut == "uyarla":
+        return uyarla(v, arg.kod)
     if arg.komut == "geri":
         i = bul(v["arsiv"], arg.kod)
         if i is None:

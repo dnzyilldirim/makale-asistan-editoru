@@ -7,7 +7,7 @@
 Komutlar (hepsi --calisma KOD ya da --konu KONU ister):
   fikir baslangic "İngilizce anahtar kelimeler" [--n 8] [--yil 2015]
         Konuya giriş için derleme/kılavuz ağırlıklı başlangıç okuma listesi → literatur/baslangic.json + .md
-  fikir tohum DOI [DOI ...] [--konu "ad=sorgu" ...]
+  fikir tohum DOI [DOI ...] [--alt-konu "ad=sorgu" ...]
         Kullanıcının okuduğu kaynaklardan literatur/literatur_tohum.json (literatur_tarama.py girdisi)
   fikir indir --liste baslangic|adaylar|DOSYA.json [--sec DOI ...] [--ilk 20] [--indirilenler ~/Downloads]
         Açık erişimli PDF'leri kendisi indirir; kalanlar için indirme sayfası açar (DOI bağlantısı,
@@ -162,7 +162,7 @@ def tohum(a):
         if doi not in var:
             t["cekirdek"][f"K-{len(t['cekirdek']) + 1:02d}"] = doi
             var.add(doi)
-    for k in a.konu or []:
+    for k in a.alt_konu or []:
         ad, _, q = k.partition("=")
         t["konular"][ad.strip()] = q.strip()
     t["mevcut"] = sorted(set(t["mevcut"]) | var)
@@ -517,7 +517,7 @@ def main():
     s = p.add_subparsers(dest="k", required=True)
     b = s.add_parser("baslangic", parents=[o]); b.add_argument("konu"); b.add_argument("--n", type=int, default=8)
     b.add_argument("--yil", type=int, default=2015)
-    t = s.add_parser("tohum", parents=[o]); t.add_argument("doi", nargs="+"); t.add_argument("--konu", action="append")
+    t = s.add_parser("tohum", parents=[o]); t.add_argument("doi", nargs="+"); t.add_argument("--alt-konu", dest="alt_konu", action="append")
     i = s.add_parser("indir", parents=[o]); i.add_argument("--liste", default="baslangic"); i.add_argument("--sec", nargs="*")
     i.add_argument("--ilk", type=int, default=0); i.add_argument("--indirilenler", default="~/Downloads")
     a = p.parse_args()

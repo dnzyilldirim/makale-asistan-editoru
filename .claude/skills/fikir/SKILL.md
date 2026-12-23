@@ -20,7 +20,7 @@ Amaç: kullanıcının fikrini geliştirmek ve ilk kaynaklara kolayca ulaşması
 
 ## 3. Kullanıcı okuduktan sonra
 - Sor: Hangi kaynakları okudunuz, hangileri fikrinize en yakın? Fikriniz nasıl netleşti? (Araştırma sorusunu güncelle, `NOTLAR.md`'ye yaz.)
-- Okuduğu ve yararlı bulduğu kaynakların DOI'lerinden tohum: `ortaklar/araclar/fikir tohum DOI ... --konu "ad=İngilizce sorgu" --calisma KOD`.
+- Okuduğu ve yararlı bulduğu kaynakların DOI'lerinden tohum: `ortaklar/araclar/fikir tohum DOI ... --alt-konu "ad=İngilizce sorgu" --calisma KOD`.
 - Literatür genişletme: `uv run ortaklar/araclar/literatur_tarama.py --tohum <çalışma>/literatur/literatur_tohum.json`. Claude yalnızca `adaylar.md`'nin ilk 30 satırını okur; en ilgili 10–15 adayı kısa liste olarak sun, kullanıcıya seçtir.
 - Seçilenleri indir: `fikir indir --liste adaylar --sec DOI ... --calisma KOD` (arka planda; aynı sayfa ve Tamamla akışı).
 - İnenler kütüphaneye otomatik eklenir; kart gerekiyorsa `kaynak kart ID`.
