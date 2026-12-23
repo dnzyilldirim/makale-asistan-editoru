@@ -1,0 +1,1160 @@
+{
+ "surum": 1,
+ "model": "Gemini 2.5 Pro",
+ "tarih": "2026-12-23",
+ "not": "Gemini yazımı (A-03); ai-temizlenmis = insanlaştırılmış AI.",
+ "paragraflar": [
+  {
+   "dil": "tr",
+   "konu": "egitim_bilimleri",
+   "bolum": "ozet",
+   "tur": "ai",
+   "metin": "Bu çalışma, ortaokul matematik derslerinde biçimlendirici değerlendirme geri bildirimlerinin öğrencilerin problem çözme başarısı ve akademik öz düzenleme becerileri üzerindeki etkisini incelemektedir. Yarı deneysel desende yürütülen araştırmada deney grubuna sekiz hafta boyunca haftalık yapılandırılmış yazılı geri bildirim sunulurken, kontrol grubunda geleneksel puanlama sürdürülmüştür. Ön test ve son test farkları kovaryans analiziyle karşılaştırılmış, deney grubunun problem çözme stratejilerinde anlamlı ilerleme kaydettiği belirlenmiştir. Bulgular, süreç odaklı geri bildirimin öğrenme eksiklerini erken aşamada gidermede etkili bir araç olduğunu göstermektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "sosyoloji",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Kuşaklar arası sosyal hareketlilik, bir toplumda fırsat eşitliğinin ve refah dağılımının ne ölçüde işlediğini gösteren temel sosyolojik göstergelerden biridir. Sanayisizleşme ve dijital emek piyasalarının yükselişiyle birlikte eğitim düzeyinin gelir artışına dönüşme hızı önceki on yıllara kıyasla belirgin biçimde farklılaşmıştır. Özellikle yükseköğretime erişim genişlemiş olsa da hanenin kültürel sermayesi ve sosyal ağları genç yetişkinlerin nitelikli istihdama geçişinde belirleyici rol oynamayı sürdürmektedir. Bu durum, yapısal eşitsizliklerin yeni biçimler altında yeniden üretilip üretilmediği sorusunu gündeme getirmektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "iletisim",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Araştırmada çevrim içi haber portallarındaki çevre haberciliği çerçevelerini belirlemek amacıyla nicel içerik analizi yöntemi kullanılmıştır. Altı aylık dönem boyunca iklim değişikliği ve su kıtlığı anahtar sözcükleriyle yayımlanan haberler sistematik örnekleme ile seçilerek kodlama cetveline aktarılmıştır. İki bağımsız kodlayıcı tarafından değerlendirilen metinlerde kodlayıcılar arası güvenirlik katsayısı yüksek bulunmuştur. Haberler ekonomik maliyet, bilimsel kanıt, politik sorumluluk ve bireysel davranış çerçeveleri bakımından sınıflandırılarak kaynak çeşitliliğiyle birlikte ayrıntılı olarak analiz edilmiştir."
+  },
+  {
+   "dil": "tr",
+   "konu": "psikoloji",
+   "bolum": "bulgular",
+   "tur": "ai",
+   "metin": "Hiyerarşik regresyon analizi sonuçları, belirsizliğe tahammülsüzlük düzeyinin genç yetişkinlerde sürekli kaygı puanlarındaki varyansın önemli bir bölümünü açıkladığını ortaya koymuştur. Modele duygu düzenleme güçlüğü eklendiğinde açıklanan varyans anlamlı biçimde artmış, ancak algılanan sosyal desteğin koruyucu bir düzenleyici etki gösterdiği saptanmıştır. Katılımcılar arasında uyku kalitesi düşük olan bireylerin bilişsel esneklik puanlarının daha düşük seyrettiği görülmüştür. Elde edilen bulgular, önleyici psikolojik danışma programlarında duygu düzenleme becerilerinin öncelikli hedeflenmesi gerektiğini desteklemektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "iktisat",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Sonuç olarak, küçük ve orta ölçekli imalat işletmelerinde yeşil tedarik zinciri uygulamalarına geçiş kısa vadede ek sermaye maliyeti yaratsa da orta vadede enerji tasarrufu ve ihracat rekabetçiliği yoluyla net kârlılığı desteklemektedir. Çevresel sertifikasyona sahip firmaların uluslararası pazarlarda yaşanan talep şoklarına karşı daha dirençli kaldığı ve müşteri sadakatini koruduğu gözlenmiştir. Kamu desteklerinin özellikle ilk yatırım ve teknik danışmanlık aşamalarına yoğunlaştırılması, dönüşüm sürecini hızlandırarak sektörel ölçekte kalıcı verimlilik kazanımı sağlayacaktır."
+  },
+  {
+   "dil": "tr",
+   "konu": "insaat_muhendisligi",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Deneysel program kapsamında uçucu kül ve yüksek fırın cürufu ile kısmi çimento ikamesi yapılan beton karışımlarının basınç dayanımı ve su geçirimsizlik özellikleri incelenmiştir. Her karışım için standart küp ve silindir numuneler hazırlanarak yirmi sekiz ve doksan günlük kür sürelerinin ardından mekanik testlere tabi tutulmuştur. Klorür iyonu geçirgenliği hızlı elektriksel yöntemle ölçülmüş, mikro yapı değişiklikleri taramalı elektron mikroskobu görüntüleriyle doğrulanmıştır. Kontrol betonuna kıyasla puzolanik tepkimelerin ileri yaş dayanımını anlamlı biçimde artırdığı belirlenmiştir."
+  },
+  {
+   "dil": "tr",
+   "konu": "makine_muhendisligi",
+   "bolum": "bulgular",
+   "tur": "ai",
+   "metin": "Sayısal akışkanlar dinamiği benzetimleri, kanatçık açısının beş derece artırılmasıyla ısı değiştirici yüzeyindeki türbülans yoğunluğunun ve yerel ısı transfer katsayısının belirgin biçimde yükseldiğini göstermiştir. Bununla birlikte akış direncindeki artışa bağlı olarak basınç düşümünde de orantılı bir yükselme kaydedilmiştir. Performans değerlendirme ölçütü hesaplandığında, orta Reynolds sayılarında yeni geometrinin geleneksel düz kanatçıklara kıyasla daha yüksek ısıl verimlilik sunduğu anlaşılmıştır. Deney düzeneğinden alınan sıcaklık ölçümleri sayısal model tahminleriyle oldukça düşük hata payıyla örtüşmüştür."
+  },
+  {
+   "dil": "tr",
+   "konu": "bilgisayar_muhendisligi",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Uç cihazlarda çalışan hafif derin öğrenme modellerinin nicemleme sonrası doğruluk kaybı, özellikle sınıf dengesizliğinin belirgin olduğu veri kümelerinde kritik bir sorun oluşturmaktadır. Deneylerimizde sekiz bitlik tamsayı nicemlemenin çıkarım gecikmesini yarıdan fazla azalttığı, ancak nadir sınıflardaki duyarlılığı belirgin ölçüde düşürdüğü görülmüştür. Nicemleme farkındalıklı eğitim uygulandığında ise bellek ayak izi korunurken sınıflandırma başarısının tam duyarlıklı modele oldukça yaklaştığı belirlenmiştir. Bu sonuç, kaynak kısıtlı gömülü sistemlerde model sıkıştırma stratejisinin veri dağılımına göre seçilmesi gerektiğini göstermektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "cevre",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Kentsel yüzey akışlarıyla sucul ekosistemlere taşınan mikroplastik parçacıklar, kalıcılıkları ve yüzeylerine ağır metalleri tutabilme özellikleri nedeniyle artan bir çevresel tehdit oluşturmaktadır. Arıtma tesislerinin konvansiyonel çöktürme üniteleri büyük liflerin önemli bir bölümünü tutabilse de yüz mikrometrenin altındaki parçacıklar alıcı ortamlara ulaşmayı sürdürmektedir. Özellikle yağışlı dönemlerde yol aşınması kaynaklı elastomer parçacıkların akarsu sedimentlerinde biriktiği bildirilmektedir. Bu nedenle kentsel drenaj noktalarında doğa temelli biyofiltrasyon sistemlerinin tutma verimliliğinin ölçülmesi giderek daha fazla önem kazanmaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "kimya",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Sonuç olarak, yeşil sentez yöntemiyle bitki özütü kullanılarak elde edilen gümüş nanoparçacıkların dar boyut dağılımı ve yüksek koloidal kararlılık sergilediği deneysel olarak doğrulanmıştır. Spektroskopik ve kristalografik analizler, organik bileşenlerin hem indirgeyici hem de yüzey kararlılaştırıcı ajan olarak etkin biçimde işlev gördüğünü ortaya koymuştur. Hazırlanan nanomalzemenin model boyar maddelerin fotokatalitik bozunmasında yeniden kullanılabilir katalitik etkinlik sunması, toksik çözücü içermeyen çevre dostu arıtım süreçleri açısından oldukça umut verici ve uygulanabilir bir alternatif oluşturmaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "egitim_bilimleri",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Bu araştırmada lise öğrencilerinin fen okuryazarlığı düzeylerini ölçmek amacıyla geliştirilen çoktan seçmeli ve açık uçlu maddelerden oluşan başarı testinin psikometrik özellikleri madde tepki kuramı çerçevesinde ayrıntılı biçimde incelenmiştir. Örneklem, farklı okul türlerini ve sosyoekonomik düzeyleri dengeli biçimde temsil edecek şekilde tabakalı küme örnekleme yöntemiyle seçilmiş ve toplam dört yüz elli öğrenciye uygulama yapılmıştır. Uygulama öncesinde alan uzmanlarından kapsam uygunluğu görüşleri alınmış, pilot çalışmada ayırt edicilik indeksi düşük kalan maddeler gözden geçirilerek yeniden düzenlenmiştir. Tek boyutluluk varsayımı doğrulayıcı faktör analiziyle sınandıktan sonra iki parametreli lojistik model kullanılarak madde güçlük ve ayırt edicilik parametreleri tahmin edilmiştir. Ayrıca cinsiyet ve okul türü grupları arasında değişen madde fonksiyonu bulunup bulunmadığı olabilirlik oranı testiyle sistematik olarak değerlendirilmiştir."
+  },
+  {
+   "dil": "tr",
+   "konu": "sosyal_politika",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Elde edilen bulgular, hanehalkına yönelik nakit sosyal yardım programlarının kısa vadede mutlak yoksulluk derinliğini azaltmada etkili olduğunu, ancak tek başına kalıcı işgücü katılımını sağlamakta yetersiz kaldığını göstermektedir. Özellikle bakım yükümlülüğü bulunan kadınların kayıtlı ve güvenceli istihdama geçebilmesi için gelir desteğinin erişilebilir çocuk bakım hizmetleri, yaşlı destek merkezleri ve uygulamalı mesleki beceri edindirme kurslarıyla eşzamanlı yürütülmesi gerekmektedir. Uluslararası karşılaştırmalı sosyal politika araştırmaları da şartlı nakit transferlerinin yerel istihdam bürolarıyla bütünleştirildiği bölgelerde yardım bağımlılığının daha hızlı azaldığına işaret etmektedir. Bu çerçevede sosyal koruma politikalarının yalnızca pasif gelir aktarımına dayanmak yerine aktif ve kapsayıcı refah modellerine doğru yeniden tasarlanması uzun vadeli toplumsal dayanıklılığı belirgin biçimde güçlendirecektir."
+  },
+  {
+   "dil": "tr",
+   "konu": "iletisim",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Algoritmik haber akışlarının kullanıcıların günlük bilgi edinme alışkanlıkları üzerindeki etkisi incelendiğinde, kişiselleştirme mekanizmalarının yalnızca yankı odaları üretmekle kalmayıp aynı zamanda rastlantısal haber karşılaşmalarını da köklü biçimde dönüştürdüğü görülmektedir. Katılımcıların önemli bir bölümü gündemdeki toplumsal gelişmeleri doğrudan kurumsal haber siteleri yerine kısa video platformları ve sosyal ağ akışları aracılığıyla takip ettiğini belirtmiştir. Bu durum, karmaşık haber metinlerinin bağlamından koparılarak duygusal tepki uyandıran kısa parçalara indirgenmesine ve bilgi doğrulama alışkanlıklarının giderek zayıflamasına yol açmaktadır. Bununla birlikte, medya okuryazarlığı düzeyi yüksek kullanıcıların farklı kaynakları çapraz kontrol etme eğiliminin belirgin biçimde daha güçlü olması, dijital çağda eleştirel medya eğitiminin kamusal tartışma kalitesini korumada vazgeçilmez bir araç olduğunu göstermektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "psikoloji",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Erken çocukluk döneminde birincil bakım verenle kurulan güvenli bağlanma ilişkisi, bireyin ilerleyen yaşlardaki duygu düzenleme kapasitesinin, stresle başa çıkma repertuvarının ve kişilerarası güven şemalarının temelini oluşturmaktadır. Gelişim psikolojisi literatürü, tutarlı ve duyarlı ebeveynlik davranışlarının çocukların yürütücü işlev gelişimini ve sosyal problem çözme becerilerini desteklediğini, buna karşılık kronik öngörülemezliğin tehdit algısını artırdığını ortaya koymaktadır. Ergenlik dönemine geçişle birlikte akran ilişkileri ve aidiyet duygusu kimlik oluşumunda merkezi bir ağırlık kazansa da erken bağlanma örüntülerinin sosyal kaygı ve reddedilme duyarlılığı üzerindeki dolaylı etkileri yetişkinlikte de sürmektedir. Bu bağlamda bağlanma stillerinin bilişsel esneklik ve psikolojik dayanıklılıkla etkileşimini boylamsal tasarımlarla incelemek önleyici ruh sağlığı müdahalelerine önemli bir kuramsal zemin sağlamaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "isletme",
+   "bolum": "bulgular",
+   "tur": "ai",
+   "metin": "Yapısal eşitlik modellemesi sonuçları, örgütsel adalet algısının çalışanların iş tatmini ve örgütsel vatandaşlık davranışları üzerinde doğrudan ve istatistiksel açıdan anlamlı bir pozitif etki yarattığını göstermiştir. Dağıtım adaletine kıyasla süreç adaletinin çalışan bağlılığını öngörmede daha güçlü bir belirleyici olduğu saptanmış; karar alma süreçlerinde şeffaflık sağlanmasının ve çalışanlara söz hakkı tanınmasının işten ayrılma niyetini belirgin biçimde düşürdüğü belirlenmiştir. Ayrıca ekiplerdeki psikolojik güvenlik düzeyinin, dönüşümcü liderlik tarzı ile ekip içi yenilikçi davranış arasındaki ilişkide kısmi aracılık rolü üstlendiği ortaya konmuştur. Bu bulgular, sürdürülebilir kurumsal performans hedefleyen yöneticilerin yalnızca ücretlendirme politikalarına değil, adil performans değerlendirme mekanizmalarına ve açık geri bildirim kültürüne yatırım yapması gerektiğini göstermektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "insaat_muhendisligi",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Yumuşak kil zeminler üzerine inşa edilen orta yükseklikteki betonarme yapılarda zemin-yapı etkileşiminin analiz modellerinde ihmal edilmesi, doğrusal olmayan dinamik hesaplamalarda taban kesme kuvvetinin ve göreli kat ötelemelerinin yanlış tahmin edilmesine yol açmaktadır. Modelleme sonuçlarımız, ankastre mesnet varsayımına kıyasla esnek zemin koşullarının yapının hâkim doğal periyodunu uzattığını ve özellikle yakın fay ivme kayıtları altında üst katlarda belirgin ivme büyütmesine neden olabildiğini göstermektedir. Bununla birlikte temel derinliğinin artırılması ve zemin iyileştirme kolonlarının uygulanması farklı oturmaları ve yanal deplasmanları önemli ölçüde sınırlandırmıştır. Dolayısıyla yüksek depremsellik taşıyan bölgelerde yapısal tasarım sürecinin ayrıntılı geoteknik verilerle bütünleşik biçimde yürütülmesi hem can güvenliği hem de ekonomik optimizasyon açısından zorunlu bir yaklaşımdır."
+  },
+  {
+   "dil": "tr",
+   "konu": "makine_muhendisligi",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Eklemeli imalat teknolojilerinin havacılık, savunma ve biyomedikal endüstrilerinde hızla yaygınlaşması, geleneksel talaşlı imalat yöntemleriyle üretilemeyen karmaşık kafes yapılarının ve hafif yapısal bileşenlerin tasarlanmasına geniş olanak tanımıştır. Lazer toz yatağı ergitme yöntemi yüksek geometrik serbestlik ve malzeme tasarrufu sunmakla birlikte, üretim sırasındaki hızlı ısınma ve soğuma döngüleri parça içinde artık gerilmelerin oluşmasına, mikro gözenekliliğe ve anizotropik mekanik özelliklere neden olabilmektedir. Lazer gücü, tarama hızı, tarama aralığı ve katman kalınlığı gibi proses parametrelerinin mikro yapı evrimi ve yorulma ömrü üzerindeki etkilerinin sistematik biçimde anlaşılması, seri üretimde kalite tutarlılığının sağlanması için büyük önem taşır. Bu nedenle üretim sonrası uygulanan ısıl işlemlerin mekanik davranış üzerindeki etkileri deneysel ve sayısal yöntemlerle birlikte karakterize edilmelidir."
+  },
+  {
+   "dil": "tr",
+   "konu": "bilgisayar_muhendisligi",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Dağıtık mikroservis mimarilerinde anlık trafik sıçramalarına bağlı yanıt süresi artışlarını önlemek amacıyla pekiştirmeli öğrenme tabanlı bir otomatik ölçeklendirme mekanizması tasarlanmış ve prototip ortamında sınanmıştır. Sistem durumu; işlemci kullanımı, bellek doluluğu, aktif istek kuyruğu uzunluğu ve doksan beşinci yüzdelik yanıt süresi metriklerinden oluşan sürekli bir gözlem vektörüyle temsil edilmiştir. Ödül fonksiyonu, hizmet düzeyi hedefinin ihlal edilmesini yüksek katsayıyla cezalandırırken gereksiz kaynak tahsisini de operasyonel maliyet terimiyle dengeleyecek biçimde kurgulanmıştır. Önerilen algoritma, gerçek web trafiği izlerinden türetilen değişken iş yükleri altında klasik kural tabanlı eşik ölçekleyiciyle karşılaştırılmış ve soğuk başlangıç gecikmesi dahil tüm performans ölçütleri beş bağımsız tekrarlı deney düzeneğinde kaydedilmiştir."
+  },
+  {
+   "dil": "tr",
+   "konu": "biyoloji",
+   "bolum": "bulgular",
+   "tur": "ai",
+   "metin": "Kuraklık stresine maruz bırakılan yerel buğday genotiplerinin fizyolojik ve biyokimyasal yanıtları incelendiğinde, stres toleransı yüksek hatlarda yaprak bağıl su içeriğinin daha iyi korunduğu ve hücre içi prolin birikiminin kontrol grubuna göre belirgin biçimde arttığı saptanmıştır. Süperoksit dismutaz, askorbat peroksidaz ve katalaz gibi antioksidan enzim aktivitelerindeki belirgin yükselme, zar lipid peroksidasyonunun göstergesi olan malondialdehit düzeylerinin düşük kalmasıyla paralellik göstermiştir. Buna karşılık kuraklığa hassas genotiplerde toplam klorofil içeriğinde hızlı düşüş ve fotosentetik verimlilikte keskin gerileme gözlenmiştir. Fizyolojik ve moleküler düzeyde belirlenen bu güvenilir belirteçler, iklim değişikliğine uyumlu kuraklığa dayanıklı yeni çeşitlerin ıslahında erken dönem seçilim ölçütü olarak kullanılabilecek güçlü bir potansiyele sahiptir."
+  },
+  {
+   "dil": "tr",
+   "konu": "fizik",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Sonuç olarak, iki boyutlu geçiş metali dikalkojenit ince filmlerinde kontrollü örgü gerinimi uygulanmasının elektronik bant aralığını tersinir biçimde ayarlamaya imkân verdiği deneysel ölçümlerle doğrulanmıştır. Fotolüminesans spektrumları, tek eksenli çekme gerinimi arttıkça emisyon pikinin düzenli olarak daha düşük enerjilere kaydığını ve doğrudan-dolaylı bant geçişinin belirli bir eşik değerinde gerçekleştiğini ortaya koymuştur. Yoğunluk fonksiyonel kuramı çerçevesinde yürütülen sayısal hesaplamalar deneysel eğilimlerle tutarlı sonuçlar üretmiş, gerinim mühendisliğinin esnek optoelektronik aygıtlarda ve yüksek duyarlıklı fotodedektörlerde etkin bir tasarım parametresi olabileceğini göstermiştir. İlerleyen çalışmalarda bu yapıların ortam sıcaklığındaki uzun dönem kararlılığı ve döngüsel mekanik yorulma davranışı ayrıntılı biçimde araştırılmalıdır."
+  },
+  {
+   "dil": "tr",
+   "konu": "egitim_bilimleri",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "İlkokul öğretmenlerinin sınıf içi farklılaştırılmış öğretim uygulamalarına ilişkin görüşleri incelendiğinde, kuramsal farkındalık düzeyi ile günlük sınıf pratiği arasında belirgin bir uygulama boşluğu bulunduğu görülmektedir. Öğretmenler öğrencilerin hazırbulunuşluk, ilgi alanı ve öğrenme hızı farklılıklarına göre etkinlikleri uyarlamanın önemini açıkça kabul etmekle birlikte, haftalık ders saatlerinin kısıtlılığı ve merkezi sınavlara yönelik yüksek veli beklentileri nedeniyle çoğu zaman tek tip anlatıma yöneldiklerini ifade etmektedir. Okul içi mesleki öğrenme topluluklarının aktif işlediği ve zümre öğretmenlerinin düzenli materyal paylaşımı yaptığı okullarda ise farklılaştırma sıklığının belirgin biçimde arttığı gözlenmiştir. Bu sonuç, öğretmen özerkliğini destekleyen kurumsal esneklik ve uygulamalı materyal havuzları olmadan yalnızca kısa süreli hizmet içi seminerlerle kalıcı pedagojik dönüşüm sağlanamayacağını ortaya koymaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "sosyoloji",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Bu nitel araştırma, büyükşehirlerde uzaktan çalışma düzenine geçen beyaz yakalı çalışanların ev içi zaman kullanımı, görünmeyen emek dağılımı ve iş-yaşam sınırı deneyimlerini derinlemesine anlamak amacıyla fenomenolojik desende yürütülmüştür. Amaçlı örnekleme yöntemiyle en az bir yıldır hibrit ya da tam uzaktan çalışan, farklı medeni durum, yaş grubu ve hane bileşimlerine sahip yirmi dört katılımcıyla yarı yapılandırılmış görüşmeler gerçekleştirilmiştir. Görüşmeler katılımcıların açık rızasıyla ses kaydına alınmış, kelimesi kelimesine yazıya dökülmüş ve tematik kodlama sürecinde araştırmacı üçgenlemesi uygulanarak tutarlılık sınanmıştır. Bulguların inandırıcılığını artırmak amacıyla analiz sonrasında katılımcı teyidi alınmış, raporlama aşamasında ise kimlik belirleyici tüm ifadeler ve mesleki ayrıntılar anonim kodlarla değiştirilmiştir."
+  },
+  {
+   "dil": "tr",
+   "konu": "iletisim",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Kriz dönemlerinde kamu kurumlarının yürüttüğü risk iletişimi, toplumun belirsizlikle başa çıkma kapasitesini ve koruyucu resmi önerilere uyum düzeyini doğrudan şekillendiren stratejik bir süreçtir. Bilginin geç paylaşılması, birbiriyle çelişen açıklamalar yapılması veya anlaşılması güç teknik jargonun aşırı kullanımı kamusal güveni hızla aşındırmakta ve doğrulanmamış söylentilerin dijital ağlarda yayılmasına zemin hazırlamaktadır. Etkili bir kriz iletişimi stratejisi ise mevcut belirsizliğin açıkça kabul edilmesini, bilimsel kanıtlar güncellendikçe kamuoyunun şeffaf biçimde bilgilendirilmesini ve farklı toplumsal grupların dil ile erişilebilirlik gereksinimlerinin titizlikle gözetilmesini gerektirir. Bu çerçevede yerel yönetimlerin afet sonrası iletişim pratiklerinin değerlendirilmesi, gelecekteki krizlere yönelik kurumsal hazırlık kapasitesini artırmak açısından büyük önem taşır."
+  },
+  {
+   "dil": "tr",
+   "konu": "psikoloji",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Sonuç olarak, üniversite öğrencilerinde problemli akıllı telefon kullanımı ile akademik erteleme davranışı arasında çift yönlü ve zamanla birbirini besleyen güçlü bir ilişki bulunduğu ortaya konmuştur. Özellikle öz denetim düzeyi düşük ve sosyal medyada gelişmeleri kaçırma korkusu yüksek bireylerin ders çalışma oturumlarında sık sık dikkati bölünmekte, bu durum yaklaşan sınav ve teslim tarihleriyle birlikte suçluluk ile performans kaygısını belirgin biçimde artırmaktadır. Kısa süreli bilinçli farkındalık egzersizleri ile bildirim yönetimi alışkanlıklarının kazandırılmasına odaklanan yapılandırılmış grup müdahalelerinin hem günlük ekran süresini hem de erteleme puanlarını anlamlı ölçüde azalttığı saptanmıştır. Üniversite psikolojik danışma birimlerinin bu tür önleyici beceri atölyelerini dönem başlarında yaygınlaştırması öğrencilerin akademik uyumunu destekleyecektir."
+  },
+  {
+   "dil": "tr",
+   "konu": "iktisat",
+   "bolum": "bulgular",
+   "tur": "ai",
+   "metin": "Panel veri ekonometrik analizi sonuçları, gelişmekte olan ekonomilerde dijital ödeme altyapısının yaygınlaşması ile kayıt dışı ekonomik faaliyetlerin toplam çıktı içindeki payı arasında istatistiksel olarak anlamlı bir negatif ilişki olduğunu göstermektedir. Mobil bankacılık erişimindeki her artışın küçük ölçekli perakende işletmelerin resmî finansal sisteme dahil olma olasılığını yükselttiği ve işlem maliyetleri ile kredi erişim primlerini kademeli biçimde düşürdüğü saptanmıştır. Buna karşılık internet erişim eşitsizliğinin sürdüğü kırsal bölgelerde nakit kullanım alışkanlığının güçlü biçimde devam ettiği ve finansal kapsayıcılık kazanımlarının kent merkezlerine kıyasla daha sınırlı kaldığı belirlenmiştir. Bu bulgular, dijital finans politikalarının kırsal altyapı yatırımları ve temel finansal okuryazarlık programlarıyla eşgüdümlü biçimde yürütülmesi gerektiğini ortaya koymaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "cevre",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Tarımsal sulamada ileri arıtılmış kentsel atık suların yeniden kullanımı, kurak ve yarı kurak havzalarda hızla azalan yeraltı su kaynakları üzerindeki baskıyı hafifleten önemli bir döngüsel ekonomi stratejisi olarak öne çıkmaktadır. Saha çalışmamızda ileri arıtma süreçlerinden geçirilen suların mikrobiyolojik güvenlik ölçütlerini başarıyla karşıladığı, ancak uzun süreli ve kontrolsüz uygulamalarda toprak tuzluluğunda kademeli bir artışa yol açabildiği gözlenmiştir. Ayrıca çiftçilerin olası sağlık riskleri ve ürünlerin pazarlanabilirliği konusundaki algısal kaygılarının teknik yeterlilikten bağımsız olarak benimseme kararını yavaşlattığı belirlenmiştir. Bu nedenle mevzuat standartlarının düzenli toprak ve su laboratuvarı izlemiyle desteklenmesi ve üreticilere yönelik şeffaf bilgilendirme toplantılarının düzenlenmesi yeniden kullanım projelerinin toplumsal kabulünü güçlendirecektir."
+  },
+  {
+   "dil": "tr",
+   "konu": "kimya",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Polimer bazlı hidrojel ağlarının kontrollü ilaç salım kinetiklerini ayrıntılı biçimde incelemek amacıyla farklı çapraz bağlayıcı oranlarıyla sentezlenen numunelerin denge şişme davranışları mide ve bağırsak ortamını taklit eden pH 1,2 ve pH 7,4 tampon çözeltilerinde gravimetrik yöntemle ölçülmüştür. Yapıdaki yeni kimyasal bağ oluşumları kızılötesi spektroskopi spektrumları ile doğrulanmış, termal kararlılık ve bozunma profilleri ise azot atmosferi altında gerçekleştirilen termogravimetrik analizle belirlenmiştir. Model etkin maddenin zamana bağlı salım kinetiği ultraviyole-görünür bölge spektrofotometresiyle belirli zaman aralıklarında kaydedilmiş ve deneysel eğriler sıfırıncı derece, birinci derece ile Korsmeyer-Peppas kinetik modellerine uyarlanmıştır. Tekrarlanabilirliği doğrulamak amacıyla tüm ölçümler üç bağımsız paralel hâlinde yürütülerek ortalama ve standart sapma değerleri hesaplanmıştır."
+  },
+  {
+   "dil": "tr",
+   "konu": "biyoloji",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Sulak alan ekosistemleri, yüksek düzeyde biyolojik çeşitlilik barındırmalarının yanı sıra atmosferik karbon tutma, taşkın düzenleme ve doğal su arıtımı gibi yaşamsal ekosistem hizmetleri sunmaktadır. Ancak son kırk yılda tarımsal arazi kazanımı, kontrolsüz yeraltı suyu çekimi, kıyı yapılaşması ve iklim değişikliğine bağlı buharlaşma artışı nedeniyle pek çok kıyı ve iç bölge sulak alanı ciddi bir habitat daralmasıyla karşı karşıya kalmıştır. Bu hızlı ekolojik bozulma özellikle göçmen su kuşlarının üreme, beslenme ve konaklama dinamiklerini olumsuz etkilemekte, besin zincirindeki trofik dengeleri kalıcı biçimde bozmaktadır. Sucul omurgasız topluluklarının biyoindikatör olarak düzenli izlenmesi, ekosistem sağlığındaki erken değişimlerin saptanması ve koruma önceliklerinin bilimsel olarak belirlenmesi bakımından güvenilir bir temel sağlar."
+  },
+  {
+   "dil": "tr",
+   "konu": "fizik",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Perovskit güneş hücrelerinin laboratuvar ölçeğinde oldukça yüksek güç dönüşüm verimliliklerine ulaşmış olmasına karşın, nem, sıcaklık dalgalanmaları ve morötesi ışınım altında yaşanan hızlı bozunma ticarileşme önündeki en temel engel olmayı sürdürmektedir. Deneylerimizde aygıt mimarisine ince bir hidrofobik ara katman eklenmesinin arayüzeydeki kusur yoğunluğunu azaltarak hem açık devre gerilimini artırdığı hem de hızlandırılmış yaşlandırma testlerinde verimlilik kaybını belirgin biçimde yavaşlattığı görülmüştür. Bununla birlikte kurşun içeriğine ilişkin çevresel ve sağlık kaynaklı kaygılar, gelişmiş kapsülleme teknolojilerinin tasarlanmasını ve toksik olmayan alternatif soğurucu bileşiklerin araştırılmasını zorunlu kılmaktadır. Uzun dönem dış ortam dayanıklılığının standartlaştırılmış test protokolleriyle doğrulanması, araştırma grupları arasında güvenilir performans karşılaştırmaları yapılmasına olanak tanıyacaktır."
+  },
+  {
+   "dil": "tr",
+   "konu": "makine_muhendisligi",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Sonuç olarak, endüstriyel dönel makinelerde titreşim ve akustik emisyon sinyallerinin eşzamanlı analiz edilmesi, rulman arızalarının erken evrede saptanmasında tek sensörlü yaklaşımlara göre belirgin biçimde daha yüksek sınıflandırma doğruluğu sunmuştur. Zaman-frekans dönüşümüyle çıkarılan istatistiksel ve spektral özniteliklerin hafif karar ağaçlarıyla işlenmesi, düşük hesaplama maliyetiyle gerçek zamanlı kestirimci bakım uygulamalarına olanak tanımıştır. Özellikle değişken devir hızı ve yük koşulları altında çalışan sistemlerde adaptif eşikleme yönteminin yanlış alarm oranını önemli ölçüde düşürdüğü deneysel verilerle doğrulanmıştır. Önerilen izleme yaklaşımının mevcut fabrika otomasyon altyapısına entegre edilmesi, plansız üretim duruşlarını ve yıllık bakım giderlerini azaltmada somut bir operasyonel katkı sağlayacaktır."
+  },
+  {
+   "dil": "en",
+   "konu": "egitim_bilimleri",
+   "bolum": "ozet",
+   "tur": "ai",
+   "metin": "This study examines how structured formative feedback influences middle school students' problem-solving performance and academic self-regulation in mathematics. Using a quasi-experimental design, the intervention group received weekly rubric-aligned written comments for eight weeks, while the control group continued receiving conventional numeric scores. Analysis of covariance on post-test achievement revealed significantly stronger strategic reasoning gains among students in the feedback condition. Overall, these findings indicate that timely process-oriented guidance helps learners identify misconceptions early and adjust their study habits effectively."
+  },
+  {
+   "dil": "en",
+   "konu": "sosyoloji",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Intergenerational social mobility remains a core sociological indicator of how effectively educational systems translate individual effort into equitable economic opportunity. As deindustrialization and digital labor platforms reshape modern employment markets, the wage return on formal university degrees has diverged sharply across social backgrounds. Although access to higher education has expanded considerably over recent decades, parental cultural capital and informal professional networks continue to shape graduates' transitions into stable, skilled occupations and sustain persistent structural inequalities."
+  },
+  {
+   "dil": "en",
+   "konu": "iletisim",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Quantitative content analysis was conducted to classify environmental framing practices across major online news portals over a six-month sampling period. Articles retrieved using standardized climate change and water scarcity keywords were selected through systematic interval sampling and coded according to a pre-tested analytical codebook. Two independent coders evaluated an overlapping reliability subsample, achieving substantial intercoder agreement across all frame categories. Coverage was then analyzed regarding economic cost, scientific consensus, policy accountability, and individual responsibility frames alongside source diversity."
+  },
+  {
+   "dil": "en",
+   "konu": "psikoloji",
+   "bolum": "bulgular",
+   "tur": "ai",
+   "metin": "Hierarchical regression models demonstrated that intolerance of uncertainty accounted for a substantial share of variance in trait anxiety scores among young adults. Entering emotion regulation difficulties in the second step produced a significant incremental increase in explained variance, whereas perceived social support functioned as a protective moderating buffer. Participants reporting poor habitual sleep quality also exhibited lower cognitive flexibility scores across task-switching measures. These patterns underscore the value of targeting adaptive emotion regulation skills in preventive university counseling programs."
+  },
+  {
+   "dil": "en",
+   "konu": "iktisat",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "In conclusion, although adopting green supply chain practices imposes measurable upfront capital expenses on small and medium manufacturing firms, medium-term efficiency gains through reduced energy consumption and export competitiveness steadily improve net profitability. Enterprises holding verifiable environmental certifications also displayed greater revenue resilience during international demand contractions and maintained stronger buyer loyalty. Directing public policy incentives toward initial equipment upgrades and technical advisory services can accelerate industrial decarbonization while preserving regional productivity growth."
+  },
+  {
+   "dil": "en",
+   "konu": "insaat_muhendisligi",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "An experimental testing program investigated the compressive strength and durability characteristics of concrete mixtures incorporating fly ash and ground granulated blast-furnace slag as partial cement replacements. Standardized cubic and cylindrical specimens were cast for each mix proportion and cured under controlled moisture conditions prior to mechanical loading at twenty-eight and ninety days. Chloride ion penetrability was measured through rapid electrical migration assays, while microstructural densification was verified using scanning electron microscopy alongside control specimens lacking supplementary binders."
+  },
+  {
+   "dil": "en",
+   "konu": "makine_muhendisligi",
+   "bolum": "bulgular",
+   "tur": "ai",
+   "metin": "Computational fluid dynamics simulations revealed that increasing louver fin inclination by five degrees substantially elevated local turbulence intensity and convective heat transfer coefficients across the heat exchanger core. However, the accompanying flow obstruction generated a proportional rise in overall pressure drop across the channel passage. When combined thermo-hydraulic performance factors were evaluated, the modified geometry outperformed conventional flat fins throughout moderate Reynolds number regimes. Experimental temperature readings matched numerical predictions closely with minimal deviation across operating conditions."
+  },
+  {
+   "dil": "en",
+   "konu": "bilgisayar_muhendisligi",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Post-training quantization of compact deep learning models deployed on edge hardware poses notable accuracy challenges, particularly when operational datasets exhibit severe class imbalance. In our benchmarks, standard eight-bit integer quantization reduced inference latency by more than half yet substantially degraded recall for underrepresented anomaly classes. Applying quantization-aware training preserved the reduced memory footprint while recovering classification performance close to full-precision baselines. Selecting model compression pipelines on constrained embedded platforms should therefore explicitly account for downstream class distributions."
+  },
+  {
+   "dil": "en",
+   "konu": "cevre",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Microplastic particles mobilized by urban stormwater runoff pose a growing ecological concern in freshwater systems due to their environmental persistence and capacity to adsorb heavy metals. While conventional municipal sedimentation units capture larger synthetic fibers, fragments smaller than one hundred micrometers frequently bypass primary treatment and enter receiving waterways. Intense precipitation events further accelerate the transport of tire-wear elastomer debris into riverbed sediments. Evaluating nature-based biofiltration systems along urban drainage corridors has consequently become an urgent priority for watershed management."
+  },
+  {
+   "dil": "en",
+   "konu": "kimya",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "In summary, plant-extract-mediated green synthesis successfully yielded silver nanoparticles exhibiting narrow size distributions and robust colloidal stability over extended storage intervals. Spectroscopic and crystallographic characterizations confirmed that naturally occurring phytochemicals simultaneously served as efficient reducing and surface-capping agents. Furthermore, the resulting nanomaterial demonstrated strong, reusable photocatalytic activity toward model organic dye degradation under visible illumination. This solvent-free synthetic pathway offers a practical, environmentally benign alternative to conventional chemical reduction procedures for sustainable wastewater treatment applications."
+  },
+  {
+   "dil": "en",
+   "konu": "egitim_bilimleri",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "This psychometric investigation evaluated the measurement properties of a newly developed scientific literacy assessment combining multiple-choice and constructed-response items for secondary school students using item response theory. Stratified cluster sampling was employed across diverse school tracks and socioeconomic strata to assemble a representative sample of four hundred fifty learners. Prior to large-scale administration, domain specialists reviewed every item for content alignment, and items displaying weak discrimination during pilot testing were systematically revised or replaced. Following confirmation of essential unidimensionality through confirmatory factor analysis, a two-parameter logistic model estimated item difficulty and discrimination thresholds. Potential differential item functioning across gender and school-type subgroups was subsequently tested using likelihood ratio comparisons."
+  },
+  {
+   "dil": "en",
+   "konu": "sosyal_politika",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Our empirical findings indicate that unconditional cash transfer programs substantially alleviate short-term absolute poverty depth among low-income households yet remain insufficient on their own to stimulate durable labor market integration. Specifically, enabling women with substantial caregiving responsibilities to enter formal, insured employment requires pairing direct income support with affordable childcare infrastructure, eldercare services, and practical vocational training tracks. Comparative social policy analyses similarly demonstrate that welfare dependency declines more rapidly when cash assistance is systematically coordinated with active local employment counseling. Consequently, transitioning social protection systems from purely passive income transfers toward integrated, capability-building welfare frameworks is essential for strengthening long-term household resilience and equitable socioeconomic participation."
+  },
+  {
+   "dil": "en",
+   "konu": "iletisim",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Examining how algorithmic news feeds reshape everyday information diets reveals that automated personalization does more than construct ideological echo chambers; it fundamentally alters the nature of incidental exposure to public affairs. A substantial share of surveyed participants reported encountering major civic developments primarily through short-form video platforms and social network streams rather than visiting established editorial homepages directly. This fragmented consumption pattern tends to strip complex policy reporting of essential context while amplifying emotionally charged excerpts that weaken routine source-verification habits. Nevertheless, individuals demonstrating stronger digital media literacy consistently cross-checked competing outlets before sharing claims, underscoring critical media education as a vital safeguard for constructive public discourse."
+  },
+  {
+   "dil": "en",
+   "konu": "psikoloji",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Secure attachment bonds formed with primary caregivers during early childhood establish foundational templates for lifelong emotion regulation, adaptive stress appraisal, and interpersonal trust. Developmental psychology research consistently demonstrates that responsive, predictable caregiving nurtures executive functioning and constructive social problem-solving, whereas chronic environmental unpredictability heightens threat vigilance and emotional reactivity. Although peer networks and identity exploration assume central prominence throughout adolescence, indirect pathways linking early attachment insecurity to social anxiety and rejection sensitivity frequently persist well into emerging adulthood. Investigating how attachment orientations interact longitudinally with cognitive flexibility and psychological resilience therefore provides a valuable theoretical framework for designing early preventive mental health interventions."
+  },
+  {
+   "dil": "en",
+   "konu": "isletme",
+   "bolum": "bulgular",
+   "tur": "ai",
+   "metin": "Structural equation modeling demonstrated that perceived organizational justice exerts a direct, statistically significant positive effect on both employee job satisfaction and discretionary organizational citizenship behaviors. Compared with distributive fairness alone, procedural justice emerged as a markedly stronger predictor of sustained affective commitment; transparency in administrative decisions and meaningful opportunities for employee voice substantially reduced turnover intentions across surveyed departments. Moreover, team-level psychological safety partially mediated the relationship between transformational leadership practices and innovative work behavior during collaborative projects. Taken together, these results indicate that managers seeking durable organizational performance must invest not solely in competitive compensation packages, but equally in transparent evaluation criteria and open feedback climates."
+  },
+  {
+   "dil": "en",
+   "konu": "insaat_muhendisligi",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Neglecting soil-structure interaction in numerical models of mid-rise reinforced concrete buildings founded on soft clay deposits frequently introduces substantial errors in predicted base shear demands and inter-story drift ratios. Our nonlinear dynamic analyses demonstrate that flexible foundation conditions elongate the structure's fundamental natural period relative to fixed-base assumptions and can induce pronounced acceleration amplification at upper stories under near-fault seismic excitations. Increasing embedment depth alongside installing stone-column ground improvements markedly reduced both differential settlements and peak lateral displacements across simulated earthquake suites. Accordingly, integrating detailed geotechnical characterization directly into structural design workflows in high-seismicity regions is essential for achieving reliable seismic safety alongside balanced construction economy."
+  },
+  {
+   "dil": "en",
+   "konu": "makine_muhendisligi",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "The rapid adoption of additive manufacturing across aerospace, defense, and biomedical engineering sectors has unlocked unprecedented freedom to fabricate intricate lattice geometries and lightweight structural components unattainable through conventional subtractive machining. Although laser powder bed fusion delivers exceptional geometric flexibility and reduced raw material waste, steep localized thermal gradients and rapid solidification cycles routinely generate internal residual stresses, subsurface porosity, and anisotropic mechanical response. Systematically clarifying how process parameters—including laser power, scan velocity, hatch spacing, and layer thickness—govern microstructural evolution and fatigue endurance remains indispensable for achieving repeatable industrial quality. Rigorous coupled experimental and numerical characterization of post-build thermal treatments is therefore required to support structural qualification."
+  },
+  {
+   "dil": "en",
+   "konu": "bilgisayar_muhendisligi",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "To mitigate latency spikes induced by abrupt traffic bursts in distributed microservice architectures, a reinforcement-learning-based autoscaling controller was designed and evaluated within an instrumented container testbed. The system state was encoded as a continuous observation vector capturing processor utilization, memory occupancy, active request queue depth, and ninety-fifth percentile response latency across interconnected service tiers. A multi-objective reward function penalized service-level objective violations heavily while incorporating an operational cost penalty to discourage unnecessary container over-provisioning. The proposed policy was benchmarked against a conventional rule-based threshold autoscaler under fluctuating workloads derived from realistic web request traces, recording cold-start overhead and recovery latency across five independent experimental runs."
+  },
+  {
+   "dil": "en",
+   "konu": "biyoloji",
+   "bolum": "bulgular",
+   "tur": "ai",
+   "metin": "Evaluating physiological and biochemical stress responses across indigenous wheat genotypes subjected to controlled water deficit revealed markedly superior relative water retention and elevated intracellular proline accumulation among drought-tolerant lines compared with irrigated controls. Pronounced upregulation of antioxidant enzymes—specifically superoxide dismutase, ascorbate peroxidase, and catalase—closely paralleled lower malondialdehyde concentrations, indicating reduced membrane lipid peroxidation under progressive dehydration. Conversely, drought-sensitive cultivars experienced rapid chlorophyll degradation alongside sharp declines in net photosynthetic efficiency during peak water limitation. Collectively, these reproducible physiological and molecular signatures provide promising early-stage selection markers for breeding climate-resilient cereal cultivars suited to increasingly arid agricultural environments."
+  },
+  {
+   "dil": "en",
+   "konu": "fizik",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "In conclusion, our experimental measurements verify that applying controlled elastic lattice strain to two-dimensional transition-metal dichalcogenide thin films enables reversible, continuous tuning of their electronic band gap energy. Photoluminescence spectroscopy demonstrated a systematic redshift of primary emission peaks under increasing uniaxial tensile strain, accompanied by an observable direct-to-indirect crossover beyond a well-defined critical deformation threshold. Supporting density functional theory calculations closely reproduced the measured spectral shifts, confirming strain engineering as an effective design lever for flexible optoelectronic devices and tunable photodetectors. Future investigations should prioritize ambient-temperature encapsulation strategies and long-term cyclic mechanical fatigue endurance to advance practical device integration."
+  },
+  {
+   "dil": "en",
+   "konu": "egitim_bilimleri",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Analyzing elementary teachers' accounts of differentiated classroom instruction highlights a persistent gap between conceptual endorsement and routine daily execution. While educators widely recognize the importance of tailoring learning activities to diverse readiness levels, personal interests, and instructional paces, constrained weekly schedules and parental expectations surrounding standardized testing frequently push classroom practice back toward uniform lecture delivery. Conversely, schools supporting active professional learning communities and structured grade-level resource sharing reported noticeably higher frequencies of flexible grouping and tiered assignments. These observations suggest that isolated professional development workshops rarely produce lasting pedagogical change unless accompanied by institutional autonomy, realistic planning time, and accessible banks of adaptable instructional materials."
+  },
+  {
+   "dil": "en",
+   "konu": "sosyoloji",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "This qualitative inquiry adopted a descriptive phenomenological design to explore how metropolitan knowledge workers transitioning to remote employment experience household time management, invisible domestic labor, and evolving work-life boundaries. Using purposive sampling, semi-structured interviews were conducted with twenty-four participants working in hybrid or fully remote arrangements for at least one year, reflecting varied marital statuses, age brackets, and caregiving compositions. All interviews were audio-recorded with informed consent, transcribed verbatim, and analyzed thematically through iterative investigator triangulation to strengthen interpretive rigor. Member checking was completed with selected respondents following initial theme synthesis, and every potentially identifying personal or occupational reference was replaced with anonymous alphanumeric codes."
+  },
+  {
+   "dil": "en",
+   "konu": "iletisim",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Public-sector risk communication during acute emergencies directly shapes collective capacity to navigate uncertainty and adhere to protective guidance issued by authorities. Delayed information releases, contradictory official messaging, and excessive reliance on inaccessible technical jargon rapidly erode institutional trust and create fertile ground for unverified rumors across digital networks. Conversely, effective crisis communication requires candidly acknowledging scientific uncertainty, updating recommendations transparently as new evidence emerges, and tailoring dissemination channels to meet the linguistic and accessibility needs of diverse communities. Evaluating municipal communication practices following recent regional disruptions therefore offers essential empirical guidance for strengthening institutional preparedness and sustaining credible civic engagement during future crises."
+  },
+  {
+   "dil": "en",
+   "konu": "psikoloji",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "In conclusion, our longitudinal observations confirm a bidirectional, mutually reinforcing relationship between problematic smartphone use and academic procrastination among undergraduate students. Learners exhibiting lower trait self-control alongside heightened fear of missing out experienced frequent attentional fragmentation during study sessions, which subsequently intensified guilt and evaluation anxiety as examination deadlines approached. Structured brief group interventions combining mindful attention training with practical notification-management routines produced statistically meaningful reductions in both daily screen duration and procrastination scores relative to waitlist controls. Embedding these low-cost preventive workshops into early-semester university counseling services represents a practical strategy to bolster student focus, emotional well-being, and sustained academic adjustment."
+  },
+  {
+   "dil": "en",
+   "konu": "iktisat",
+   "bolum": "bulgular",
+   "tur": "ai",
+   "metin": "Panel econometric estimates across developing economies reveal a robust negative association between the expansion of digital payment infrastructure and the relative share of informal economic activity in total output. Incremental growth in mobile banking adoption significantly raised the probability of small retail enterprises entering formal financial records while gradually lowering transaction friction and short-term borrowing premiums. By contrast, rural regions experiencing persistent broadband disparities continued relying heavily on cash settlements, resulting in substantially narrower financial inclusion gains compared with urban commercial hubs. These findings imply that digital finance initiatives must be paired with targeted rural connectivity investments and foundational financial literacy programs to achieve broad-based economic formalization."
+  },
+  {
+   "dil": "en",
+   "konu": "cevre",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Reusing advanced-treated municipal wastewater for agricultural irrigation offers a promising circular-economy strategy to ease extraction pressures on depleting groundwater aquifers across arid and semi-arid basins. Field monitoring in our pilot district confirmed that tertiary-treated effluent consistently satisfied microbiological safety thresholds, although prolonged multi-season application produced gradual increases in surface soil salinity requiring periodic leaching management. Notably, grower concerns regarding perceived health hazards and crop marketability slowed adoption independently of verified technical quality. Strengthening regulatory oversight with routine soil and water laboratory monitoring alongside transparent community briefings will be essential to build durable producer confidence and foster broader regional acceptance of water reuse schemes."
+  },
+  {
+   "dil": "en",
+   "konu": "kimya",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "To characterize the controlled drug release kinetics of polymer-based hydrogel networks, samples synthesized across varying crosslinker concentrations were evaluated for equilibrium swelling behavior in simulated gastric (pH 1.2) and intestinal (pH 7.4) buffer solutions using gravimetric measurements. Functional group incorporation and crosslinking formation were verified via Fourier-transform infrared spectroscopy, while thermal decomposition profiles and stability thresholds were quantified through thermogravimetric analysis under an inert nitrogen atmosphere. Time-dependent release of the model active compound was monitored periodically using ultraviolet-visible spectrophotometry, and cumulative release curves were fitted to zero-order, first-order, and Korsmeyer-Peppas kinetic equations. All experiments were executed in triplicate to report reproducible mean values and standard deviations."
+  },
+  {
+   "dil": "en",
+   "konu": "biyoloji",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Wetland ecosystems sustain exceptional biological diversity while delivering irreplaceable ecosystem services including atmospheric carbon sequestration, natural flood attenuation, and passive water filtration. Over the past four decades, however, agricultural land reclamation, unregulated groundwater abstraction, coastal urbanization, and climate-driven evaporative losses have triggered severe habitat contraction across both inland and estuarine wetlands. This ongoing ecological degradation disproportionately disrupts migratory waterbird breeding, foraging, and staging dynamics, progressively destabilizing trophic interactions throughout interconnected food webs. Systematically monitoring aquatic macroinvertebrate assemblages as sensitive bioindicators therefore provides a reliable scientific foundation for detecting early shifts in ecosystem integrity and prioritizing targeted conservation interventions."
+  },
+  {
+   "dil": "en",
+   "konu": "fizik",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Despite achieving remarkable laboratory power conversion efficiencies, perovskite solar cells continue facing rapid operational degradation under combined moisture, thermal cycling, and ultraviolet illumination, representing the primary obstacle to widespread commercialization. In our fabricated devices, incorporating an ultrathin hydrophobic interlayer reduced interfacial trap-state density, simultaneously elevating open-circuit voltage and substantially slowing efficiency decay during accelerated aging tests. Concurrently, environmental and health concerns surrounding soluble lead content reinforce the urgency of developing robust encapsulation barriers alongside non-toxic alternative absorber compositions. Verifying long-term outdoor durability through harmonized international testing protocols will enable transparent cross-laboratory benchmarking and accelerate reliable solar module deployment."
+  },
+  {
+   "dil": "en",
+   "konu": "makine_muhendisligi",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "In summary, fusing synchronized vibration and acoustic emission signals in industrial rotating machinery yielded significantly higher accuracy for early-stage bearing fault detection than either single-sensor configuration evaluated independently. Extracting time-frequency statistical features for classification via lightweight decision-tree ensembles enabled low-latency predictive maintenance suitable for resource-constrained embedded hardware. Notably, incorporating adaptive thresholding mechanisms sharply lowered false-alarm rates under variable rotational speeds and fluctuating external load profiles encountered during normal production cycles. Integrating this multimodal monitoring architecture into existing factory automation platforms offers tangible operational value by reducing unplanned equipment downtime and optimizing scheduled maintenance expenditures."
+  },
+  {
+   "dil": "tr",
+   "konu": "egitim_bilimleri",
+   "bolum": "ozet",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-01:0",
+   "metin": "Ortaokul matematik derslerinde öğrencilere düzenli yazılı geri bildirim vermenin problem çözme başarısına etkisini araştırdık. Yarı deneysel çalışmada bir gruba sekiz hafta boyunca yapılandırılmış notlar verildi; diğer grup yalnızca klasik puanlarla devam etti. Son test puanları kovaryans analiziyle karşılaştırıldığında geri bildirim alan öğrencilerin strateji kurmada daha hızlı ilerlediği görüldü. Kısacası notun yanına eklenen somut yönlendirmeler öğrenme açıklarını sınavdan önce fark etmeye yardımcı oluyor."
+  },
+  {
+   "dil": "tr",
+   "konu": "bilgisayar_muhendisligi",
+   "bolum": "tartisma",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-01:7",
+   "metin": "Küçük gömülü cihazlara sığdırmak için derin öğrenme modellerini nicemlediğimizde doğruluk kaybı özellikle dengesiz veri setlerinde belirgin biçimde göze çarpıyor. Denemelerimizde sekiz bitlik tamsayı nicemleme çıkarım hızını iki katından fazla artırdı ama nadir görülen sınıfları yakalama oranını epey düşürdü. Nicemleme farkındalıklı eğitim kullanınca hem bellek avantajını koruduk hem de tam duyarlıklı sonuca oldukça yaklaştık. Kısacası modeli küçültmeden önce eldeki veri dağılımına mutlaka bakmak şart."
+  },
+  {
+   "dil": "tr",
+   "konu": "sosyal_politika",
+   "bolum": "tartisma",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-02:1",
+   "metin": "Hanehalkına yapılan nakit yardımlar en ağır yoksulluğu kısa sürede hafifletiyor ama tek başına insanları kalıcı işe taşımaya yetmiyor. Özellikle evde çocuk ya da yaşlı bakan kadınların sigortalı bir işte çalışabilmesi için aylık desteğin yanında uygun fiyatlı kreşlere, bakım merkezlerine ve pratik meslek kurslarına ihtiyaç var. Farklı ülkelerin deneyimleri de bunu doğruluyor; nakit yardım yerel istihdam ofisleriyle birlikte yürütüldüğünde bağımlılık daha çabuk kırılıyor. Sosyal politikaları yalnızca ödeme dağıtan bir yapı olmaktan çıkarıp beceri ve bakım desteğiyle birleştirmek ailelerin elini uzun vadede gerçekten güçlendirecek."
+  },
+  {
+   "dil": "tr",
+   "konu": "isletme",
+   "bolum": "bulgular",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-02:4",
+   "metin": "Kurduğumuz modelde çalışanların örgütsel adalet algısı iş tatminini ve gönüllü katkıyı doğrudan yukarı çekiyor. İlginç biçimde, kimin ne aldığı kadar kararların nasıl alındığı daha ağır bastı: şeffaf değerlendirme ve söz hakkı tanınan ekiplerde işten ayrılma niyeti belirgin biçimde düştü. Ayrıca ekip içindeki psikolojik güvenlik, dönüşümcü liderliğin yenilikçi davranışa dönüşmesinde ara bir köprü görevi gördü. Yöneticiler performansı kalıcı biçimde yükseltmek istiyorsa sadece maaş zammına yaslanmak yerine adil süreçler kurmaya ve açık geri bildirim vermeye de zaman ayırmalı."
+  },
+  {
+   "dil": "tr",
+   "konu": "biyoloji",
+   "bolum": "bulgular",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-02:8",
+   "metin": "Kuraklık denemelerine aldığımız yerel buğday hatları arasında belirgin bir ayrışma gördük. Dayanıklı hatlar yaprak su içeriğini daha iyi korurken hücre içinde daha fazla prolin biriktirdi. Süperoksit dismutaz, askorbat peroksidaz ve katalaz etkinliklerindeki artış da zar hasarının göstergesi sayılan malondialdehit düzeylerinin düşük kalmasıyla aynı yönde ilerledi. Hassas çeşitlerdeyse klorofil hızla düştü ve fotosentez belirgin biçimde yavaşladı. Sahada ve laboratuvarda ölçmesi kolay olan bu belirteçler, kurak iklimlere uygun yeni buğday çeşitlerini henüz erken evrede seçmek için ıslahçılara pratik bir ipucu sunabilir."
+  },
+  {
+   "dil": "tr",
+   "konu": "egitim_bilimleri",
+   "bolum": "tartisma",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-03:0",
+   "metin": "Sınıf öğretmenleri farklılaştırılmış öğretimin ne kadar değerli olduğunu biliyor ama iş günlük derse gelince teoriyle pratik arasındaki makas açılıyor. Her öğrencinin hızına ve ilgisine göre etkinlik hazırlamak isteniyor; ne var ki kısıtlı ders saatleri ve sınav odaklı veli baskısı çoğu zaman herkesi aynı anlatıma hapsediyor. Buna karşın zümrelerin düzenli buluşup materyal paylaştığı okullarda tablo farklılaştı ve uyarlama yapan öğretmen sayısı arttı. Demek ki tek seferlik seminerlerle kalıcı değişiklik olmuyor; okullarda gerçek bir esneklik ve hazır etkinlik havuzları kurulmadan öğretmenin işi kolaylaşmıyor."
+  },
+  {
+   "dil": "tr",
+   "konu": "iletisim",
+   "bolum": "giris",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-03:2",
+   "metin": "Büyük krizlerde kamu kurumlarının nasıl konuştuğu, toplumun belirsizlikle nasıl baş edeceğini ve önerilere uyup uymayacağını doğrudan etkiliyor. Bilgi geç geldiğinde, açıklamalar birbiriyle çeliştiğinde ya da halkın anlamadığı teknik terimler peş peşe sıralandığında güven çabucak eriyor ve söylentiler dijital ağlarda hızla yayılıyor. İyi bir risk iletişimi ise bilinmeyeni dürüstçe söylemeyi, yeni veriler geldikçe mesajı şeffafça güncellemeyi ve farklı grupların dil ya da erişim ihtiyaçlarını hesaba katmayı gerektiriyor. Afet sonrası yerel yönetimlerin iletişim reflekslerini incelemek bir sonraki krizde daha hazırlıklı olmamızı sağlayacaktır."
+  },
+  {
+   "dil": "tr",
+   "konu": "cevre",
+   "bolum": "tartisma",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-03:5",
+   "metin": "Kurak havzalarda azalan yeraltı suyunu rahatlatmanın pratik yollarından biri arıtılmış kentsel atık suyu tarımsal sulamada yeniden kullanmak. Pilot sahamızda ileri arıtmadan çıkan su mikrobiyolojik testlerden rahatça geçti; fakat yıllar içinde toprakta yavaş yavaş tuz birikimi başladığını gördük. İşin teknik tarafı kadar algı boyutu da belirleyici oldu: çiftçilerin sağlık kaygıları ve ürünün satılıp satılmayacağına dair endişeleri suyun kalitesinden bağımsız olarak kararı geciktiriyor. Düzenli laboratuvar izlemi yapıp sonuçları üreticilerle açıkça paylaşmadıkça bu projelerin sahada yaygın kabul görmesi pek kolay değil."
+  },
+  {
+   "dil": "tr",
+   "konu": "makine_muhendisligi",
+   "bolum": "sonuc",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-03:9",
+   "metin": "Dönel makinelerde rulman arızalarını erkenden yakalamak için titreşim ve akustik emisyon verilerini birlikte okumak tek sensöre göre açıkça daha iyi sonuç verdi. Zaman-frekans dönüşümünden çıkardığımız öznitelikleri hafif karar ağaçlarına verdiğimizde, ağır donanım gerektirmeden gerçek zamanlı takip yapılabildiğini gördük. Özellikle devir hızı ve yük sürekli değişirken kullandığımız uyarlamalı eşikleme yanlış alarmları epey azalttı. Bu izleme düzenini mevcut fabrika otomasyonuna bağlamak, beklenmedik duruşların ve yıllık bakım masraflarının önüne geçmek için gayet uygulanabilir bir yol gibi duruyor."
+  },
+  {
+   "dil": "en",
+   "konu": "egitim_bilimleri",
+   "bolum": "ozet",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-04:0",
+   "metin": "We tested whether regular written feedback helps middle schoolers solve math problems better and manage their own studying. Over eight weeks, one group received weekly rubric-based comments while the other received plain numeric grades. Comparing post-test scores with analysis of covariance showed clearer strategic gains in the feedback group. Simply put, concrete notes next to a score let students catch misunderstandings early instead of waiting until the next exam."
+  },
+  {
+   "dil": "en",
+   "konu": "psikoloji",
+   "bolum": "bulgular",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-04:3",
+   "metin": "Among young adults, intolerance of uncertainty stood out as a strong predictor of trait anxiety. Adding emotion regulation difficulties to our regression model explained noticeably more variance, while perceived social support eased that effect somewhat. Students who reported poor sleep also scored lower on task-switching flexibility tests. Taken together, these results suggest that campus counseling services get more mileage when they work directly on practical emotion regulation habits before stress peaks."
+  },
+  {
+   "dil": "en",
+   "konu": "bilgisayar_muhendisligi",
+   "bolum": "tartisma",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-04:7",
+   "metin": "Shrinking deep learning models to run on edge hardware often hits accuracy hard when datasets are badly imbalanced. In our tests, plain eight-bit quantization cut latency by more than half, yet recall on rare anomaly classes dropped sharply. Switching to quantization-aware training kept the same small memory footprint while pulling accuracy nearly back to full-precision levels. Before picking a compression method for embedded gear, engineers really need to inspect how skewed their target classes are."
+  },
+  {
+   "dil": "en",
+   "konu": "sosyal_politika",
+   "bolum": "tartisma",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-05:1",
+   "metin": "Unconditional cash transfers clearly soften the worst edges of poverty right away, yet cash alone rarely moves families into lasting jobs. For women juggling heavy caregiving duties at home, stepping into formal, insured work usually depends on having affordable childcare, eldercare options, and hands-on job training alongside direct payments. Experience across countries tells a similar story: long-term reliance on aid drops faster when cash support is tied directly to active local employment coaching. Treating social protection as a mix of income, care services, and skill building gives households a much steadier path toward financial independence."
+  },
+  {
+   "dil": "en",
+   "konu": "isletme",
+   "bolum": "bulgular",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-05:4",
+   "metin": "Our model showed a clear link between feeling treated fairly at work and both job satisfaction and extra-role effort. Notably, how decisions were made mattered even more than how rewards were split: teams that saw transparent rules and had a voice in decisions reported far lower plans to quit. Psychological safety also carried part of the weight between transformational leadership and fresh ideas during team projects. If managers want performance to stick, competitive pay only gets them halfway; fair evaluation processes and honest feedback habits matter just as much."
+  },
+  {
+   "dil": "en",
+   "konu": "biyoloji",
+   "bolum": "bulgular",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-05:8",
+   "metin": "Local wheat lines reacted very differently once we exposed them to controlled water stress. The hardier genotypes held onto leaf water better and built up much higher proline levels than well-watered controls. Higher superoxide dismutase, ascorbate peroxidase, and catalase activity went hand in hand with lower malondialdehyde, pointing to less membrane damage during drought. Sensitive varieties lost chlorophyll fast and suffered steep drops in photosynthesis. Because these markers are straightforward to screen early, breeders can use them to pick drought-tolerant cereal lines long before full field harvests."
+  },
+  {
+   "dil": "en",
+   "konu": "egitim_bilimleri",
+   "bolum": "tartisma",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-06:0",
+   "metin": "Most elementary teachers agree that differentiated instruction helps students learn, yet everyday classroom schedules tell a different story. Tight weekly hours and pressure from parents around standardized exams keep pushing lessons back toward one-size-fits-all lecturing. Things looked very different in schools where grade-level teams actually met to share ready-made lessons and swap ideas; teachers there grouped students flexibly and adjusted assignments much more often. One-off workshops rarely stick on their own unless schools give teachers planning time, real flexibility, and practical banks of adaptable classroom activities."
+  },
+  {
+   "dil": "en",
+   "konu": "iletisim",
+   "bolum": "giris",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-06:2",
+   "metin": "How public agencies communicate during an acute emergency shapes whether people stay calm and follow protective advice. Slow updates, mixed messages across officials, and dense technical phrasing eat away at public trust fast, leaving plenty of room for rumors to spread online. Strong crisis communication takes the opposite route: admitting what is still unknown, revising guidance openly as facts shift, and delivering messages in languages and formats everyone can actually read. Looking closely at how local governments communicated after recent regional emergencies helps build steadier habits before the next crisis hits."
+  },
+  {
+   "dil": "en",
+   "konu": "cevre",
+   "bolum": "tartisma",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-06:5",
+   "metin": "Pumping advanced-treated municipal wastewater back into farm irrigation can take real pressure off shrinking groundwater aquifers in dry basins. In our pilot area, the treated water consistently met microbiological safety limits, though repeated seasons slowly nudged soil salinity upward and called for careful flushing. Still, technical safety alone did not win farmers over. Worries about health risks and whether buyers would reject irrigated crops held back adoption regardless of lab results. Sharing routine water and soil test data openly with local growers is going to be key to earning lasting trust."
+  },
+  {
+   "dil": "en",
+   "konu": "makine_muhendisligi",
+   "bolum": "sonuc",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": "a04-06:9",
+   "metin": "Pairing vibration readings with acoustic emission signals caught early bearing faults on rotating machinery far more accurately than relying on either sensor alone. Feeding time-frequency features into lightweight decision-tree ensembles kept computing overhead low enough for real-time tracking on modest embedded boards. Adaptive thresholding also helped a great deal, cutting down false alarms whenever rotor speed and load shifted during normal production runs. Plugging this setup into standard factory monitoring systems offers a practical way to prevent surprise breakdowns and trim annual maintenance bills."
+  },
+  {
+   "dil": "tr",
+   "konu": "epilepsi",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Doğurganlık çağındaki epilepsili kadınların klinik yönetimi, nöbet kontrolünün sağlanması ile üreme sağlığının korunması arasında hassas bir denge kurulmasını gerektirir. Antinöbet ilaçların önemli bir bölümü karaciğer enzim sistemlerini etkileyerek hormonal kontraseptiflerin metabolizmasını hızlandırır ve gebelikten koruyucu etkililiği belirgin biçimde azaltır. Öte yandan, östrojen içeren kontraseptif preparatlar da glukuronidasyon yolağını uyararak bazı antinöbet ilaçların serum düzeylerinde klinik olarak anlamlı düşüşlere yol açabilmektedir. Bu çift yönlü farmakokinetik etkileşimlerin göz ardı edilmesi, hem plansız gebelik riskini hem de nöbet sıklığında artış olasılığını yükseltmektedir. Dolayısıyla nöroloji, kadın hastalıkları ve doğum ile birinci basamak hekimlerinin güncel etkileşim profillerine hâkim olması hasta güvenliği açısından büyük önem taşır."
+  },
+  {
+   "dil": "tr",
+   "konu": "epilepsi",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Çalışmamızda elde edilen bulgular, özellikle enzim indükleyici olmayan yeni kuşak antinöbet ilaçların kontraseptif yöntemlerle etkileşim profiline ilişkin hekim bilgisinin değişkenlik gösterdiğini ortaya koymaktadır. Katılımcıların büyük çoğunluğu karbamazepin ve fenitoin gibi klasik ajanların kombine oral kontraseptiflerin etkisini azalttığını doğru biçimde tanımlarken, lamotrijinin östrojen ile olan ters yönlü etkileşimi konusundaki doğru yanıt oranı daha düşük düzeyde kalmıştır. Benzer şekilde, hormonsuz ara verilen dönemlerde lamotrijin düzeyinin yükselerek toksisite belirtilerine yol açabileceği gerçeği sıklıkla gözden kaçırılmaktadır. Bu durum, tıp eğitimi müfredatında ve mezuniyet sonrası sürekli tıp eğitimi programlarında spesifik ilaç etkileşim senaryolarının vaka temelli örneklerle pekiştirilmesi gerektiğini düşündürmektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "diyabet",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Bu kesitsel araştırmaya tip 2 diyabet tanısıyla poliklinikte en az altı aydır izlenen ve düzenli oral antidiyabetik tedavi kullanan yetişkin bireyler dahil edilmiştir. Gebelik, son üç ay içinde geçirilen akut enfeksiyon, ağır böbrek yetmezliği ve veri toplama formunu eksik dolduran katılımcılar çalışma dışı bırakılmıştır. Veriler, sosyodemografik özellikler ile tedaviye uyum davranışlarını sorgulayan yapılandırılmış bir anket aracılığıyla yüz yüze görüşme yöntemiyle toplanmıştır. Metabolik kontrolün değerlendirilmesinde son üç ay içinde ölçülen glikolize hemoglobin değerleri ve açlık kan şekeri kayıtları hastane bilgi sisteminden alınmıştır. Değişkenlerin normal dağılıma uygunluğu Shapiro-Wilk testi ile incelenmiş, gruplar arası karşılaştırmalarda Student t testi veya Mann-Whitney U testi kullanılmış ve istatistiksel anlamlılık düzeyi p < 0,05 olarak kabul edilmiştir."
+  },
+  {
+   "dil": "tr",
+   "konu": "enfeksiyon",
+   "bolum": "bulgu_yorumu",
+   "tur": "ai",
+   "metin": "Hastane kaynaklı üriner sistem enfeksiyonu gelişen olgularda izole edilen etkenlerin dağılımı incelendiğinde, Escherichia coli suşlarının tüm kültürlerin yarıdan fazlasını oluşturduğu, bunu Klebsiella pneumoniae ve Pseudomonas aeruginosa izolatlarının izlediği saptanmıştır. Genişlemiş spektrumlu beta-laktamaz üreten suşların oranı önceki yıllara kıyasla anlamlı bir artış göstermiş olup, özellikle yoğun bakım ünitesinde yatan hastalarda çoklu ilaç direnci daha sık gözlenmiştir. Üriner kateter kalış süresi yedi günün üzerinde olan hastalarda dirençli mikroorganizma üreme riskinin belirgin biçimde yükseldiği belirlenmiştir. Bu veriler, ampirik antibiyotik seçiminde yerel direnç sürveyans sonuçlarının dikkate alınmasının ve gereksiz kateterizasyon süresinin kısaltılmasına yönelik enfeksiyon kontrol önlemlerinin titizlikle uygulanmasının klinik açıdan kritik olduğunu göstermektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "halk_sagligi",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Koruyucu sağlık hizmetlerinin temel taşlarından biri olan bağışıklama programları, bulaşıcı hastalıkların morbidite ve mortalitesini azaltmada en maliyet-etkin halk sağlığı müdahalesi olarak kabul edilmektedir. Ancak son yıllarda dijital iletişim kanallarında hızla yayılan bilgi kirliliği, toplum genelinde aşı tereddüdü ve aşı reddi oranlarının artış göstermesine zemin hazırlamıştır. Aile sağlığı merkezlerinde görev yapan birinci basamak hekimleri ve ebe-hemşireler, ebeveynlerin endişelerini gidermede ve bilimsel kanıtlara dayalı güvenilir bilgi sunmada kilit bir konuma sahiptir. Ebeveynlerin karar alma süreçlerini şekillendiren sosyokültürel etmenlerin, bilgi kaynaklarının ve sağlık çalışanlarıyla kurdukları iletişim kalitesinin anlaşılması, hedefe yönelik halk sağlığı stratejilerinin geliştirilmesi bakımından büyük önem taşımaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "halk_sagligi",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Sonuç olarak, kent ve kırsal bölgeler arasında kanser tarama programlarına katılım oranları bakımından istatistiksel olarak anlamlı bir eşitsizlik bulunduğu belirlenmiştir. Kırsal kesimde yaşayan kadınların mamografi ve servikal smear taramalarına erişimindeki temel engellerin ulaşım güçlüğü, randevu alma süreçlerindeki karmaşıklık ve sağlık okuryazarlığı düzeyindeki farklılıklar olduğu saptanmıştır. Mobil tarama birimlerinin düzenli aralıklarla kırsal yerleşimlere yönlendirilmesi, toplum sağlığı merkezleri aracılığıyla mahalle temelli bilgilendirme toplantılarının artırılması ve aile hekimliği izlemlerinde hatırlatma mekanizmalarının güçlendirilmesi erken tanı oranlarını yükseltebilir. Gelecekte yapılacak müdahale çalışmalarında bu yapısal engellerin giderilmesine odaklanan çok sektörlü yaklaşımların etkililiği uzunlamasına tasarımlarla test edilmelidir."
+  },
+  {
+   "dil": "tr",
+   "konu": "hemsirelik",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Araştırma, cerrahi kliniklerde görev yapan hemşirelerin ameliyat sonrası ağrı yönetimi konusundaki bilgi düzeyleri ile ağrı değerlendirme uygulamalarını incelemek amacıyla tanımlayıcı ve ilişki arayıcı tasarımda planlanmıştır. Örneklem büyüklüğü güç analizi ile hesaplanmış ve en az bir yıldır cerrahi serviste aktif olarak çalışan gönüllü hemşireler çalışmaya alınmıştır. Veri toplama sürecinde araştırmacılar tarafından literatür doğrultusunda geliştirilen tanımlayıcı özellikler formu ve geçerliği sınanmış ağrı yönetimi bilgi ölçeği kullanılmıştır. Formların uygulanması öncesinde kurumsal etik onay alınmış, katılımcılara çalışmanın amacı açıklanarak yazılı bilgilendirilmiş onamları temin edilmiştir. Elde edilen veriler anonimleştirilerek istatistiksel analiz paketine aktarılmış, mesleki deneyim süresi ile ölçek toplam puanı arasındaki ilişki korelasyon analiziyle değerlendirilmiştir."
+  },
+  {
+   "dil": "tr",
+   "konu": "hemsirelik",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Yoğun bakım hemşirelerinde merhamet yorgunluğu ve tükenmişlik düzeylerinin yüksek bulunması, uluslararası literatürdeki benzer çalışmalarla tutarlılık göstermektedir. Özellikle uzun vardiya süreleri, hasta-hemşire oranının ideal sınırların üzerinde seyretmesi ve yaşam sonu bakım süreçlerinde yaşanan etik ikilemler çalışanların psikolojik dayanıklılığını olumsuz yönde etkilemektedir. Öte yandan, klinik içi akran desteği mekanizmalarına erişimi olan ve düzenli hizmet içi stres yönetimi eğitimlerine katılan hemşirelerin ikincil travmatik stres puanlarının anlamlı ölçüde daha düşük olduğu gözlenmiştir. Kurum yöneticilerinin yalnızca bireysel baş etme becerilerine odaklanmak yerine iş yükü dağılımını optimize eden, dinlenme alanlarını iyileştiren ve psikososyal destek birimlerini erişilebilir kılan örgütsel düzenlemeleri hayata geçirmesi hem çalışan sağlığını hem de bakım kalitesini koruyacaktır."
+  },
+  {
+   "dil": "tr",
+   "konu": "eczacilik",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Serbest eczacılar, kronik hastalığı bulunan bireylerin ilaç tedavisine uyumunu izlemede ve olası ilaç-ilaç ya da ilaç-besin etkileşimlerini erken dönemde saptamada birinci basamak sağlık ekibinin vazgeçilmez bir parçasıdır. Çoklu ilaç kullanımının yaygınlaştığı yaşlı popülasyonda reçetesiz satılan ürünlerin, bitkisel takviyelerin ve ağrı kesicilerin kontrolsüz biçimde tüketilmesi advers ilaç reaksiyonu riskini ciddi oranda artırmaktadır. Akılcı ilaç kullanımı ilkeleri çerçevesinde eczacıların hasta danışmanlığı rolünün güçlendirilmesi, yalnızca tedavi etkinliğini artırmakla kalmaz, aynı zamanda önlenebilir acil servis başvurularının ve sağlık harcamalarının azaltılmasına da doğrudan katkı sağlar. Bu nedenle eczacılık uygulamalarında klinik karar destek sistemlerinin kullanımı ve hekim-eczacı iletişiminin yapılandırılması güncel bir gereksinim olarak öne çıkmaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "eczacilik",
+   "bolum": "bulgu_yorumu",
+   "tur": "ai",
+   "metin": "İncelenen poliklinik reçetelerinin yaklaşık üçte birinde en az bir potansiyel ilaç etkileşimi saptanmış olup, bunların büyük bölümünü orta şiddette klinik izlem gerektiren etkileşimler oluşturmuştur. En sık karşılaşılan ikili kombinasyonlar arasında antihipertansif ajanlarla birlikte reçete edilen nonsteroid antiinflamatuvar ilaçlar ve proton pompa inhibitörleri ile antiagregan tedaviler yer almaktadır. Yaşı altmış beşin üzerinde olan ve günde beş veya daha fazla farklı etken madde kullanan hastalarda majör etkileşim görülme sıklığının istatistiksel olarak anlamlı biçimde arttığı belirlenmiştir. Bu bulgu, polifarmasi varlığında otomatik etkileşim uyarı yazılımlarının aktif olarak kullanılmasının ve klinik eczacıların ilaç gözden geçirme süreçlerine dahil edilmesinin hasta güvenliği açısından somut yarar sağlayacağını ortaya koymaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "saglik_hukuku",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Tıbbi müdahalelerin hukuka uygunluğunun temel koşullarından biri olan aydınlatılmış onam, hastanın kendi bedeni üzerindeki özerk karar verme hakkının anayasal ve yasal düzlemdeki güvencesidir. Hekimin aydınlatma yükümlülüğü yalnızca standart bir formun hastaya imzalatılmasıyla sınırlı olmayıp, önerilen tanı veya tedavi yönteminin kapsamını, beklenen yararlarını, olası risklerini ve alternatif seçenekleri hastanın anlayabileceği açık bir dille aktarmayı içerir. Acil müdahale gerektiren istisnai durumlar dışında, hastanın yeterli bilgilendirme olmaksızın verdiği rıza hukuken geçerli kabul edilmemektedir. Bu çerçevede, aydınlatma sürecinin niteliği ile tıbbi uygulama hatası iddiaları arasındaki hukuki ilişki hem tıp etiği hem de sağlık hukuku doktrini açısından merkezi bir tartışma alanı oluşturmaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "saglik_hukuku",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Kişisel sağlık verilerinin işlenmesi ve korunması, dijital sağlık kayıtlarının yaygınlaşmasıyla birlikte hasta mahremiyeti bakımından yeni hukuki sorumlulukları gündeme getirmiştir. Sağlık kurumları, hastaların tanı, tedavi ve genetik bilgilerini içeren özel nitelikli kişisel verileri yalnızca sağlık hizmetinin sunulması ve tıbbi kayıtların tutulması amacıyla, ölçülülük ilkesine bağlı kalarak işlemekle yükümlüdür. Bilimsel araştırmalarda kullanılacak hasta verilerinin kimlik belirleyici tüm unsurlardan arındırılarak anonimleştirilmesi ve etik kurul onayının alınması zorunludur. İdari ve teknik veri güvenliği tedbirlerinin eksikliği nedeniyle yaşanan yetkisiz erişim veya veri sızıntısı vakaları, kurumların hukuki ve idari yaptırımlarla karşılaşmasına yol açtığı gibi, hasta-hekim arasındaki güven ilişkisini de derinden zedelemektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "ceza_hukuku",
+   "bolum": "gerekce",
+   "tur": "ai",
+   "metin": "Ceza muhakemesinde maddi gerçeğe ulaşma amacı, hukuka uygun yöntemlerle elde edilmiş delillerin serbestçe değerlendirilmesi ilkesiyle sınırlandırılmıştır. Anayasal güvence altında bulunan özel hayatın gizliliği ve konut dokunulmazlığı haklarına müdahale niteliği taşıyan arama ve el koyma koruma tedbirlerinin, kural olarak hâkim kararıyla ve yalnızca yasada öngörülen gecikmesinde sakınca bulunan hâllerde yetkili merciin yazılı emriyle uygulanması gerekmektedir. Yasal koşullara aykırı biçimde gerçekleştirilen bir arama sonucunda ele geçirilen bulgular, hukuka aykırı delil niteliği taşıdığından hükme esas alınamaz. Dolayısıyla soruşturma makamlarının usul güvencelerine titizlikle riayet etmesi, hem adil yargılanma hakkının korunması hem de verilen kararların kanun yolu denetiminde bozulmaması bakımından belirleyici bir öneme sahiptir."
+  },
+  {
+   "dil": "tr",
+   "konu": "ceza_hukuku",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Yukarıda açıklanan nedenlerle, müvekkil hakkında isnat edilen taksirle yaralama suçlamasına ilişkin olarak olay yerindeki trafik güvenliği ve görüş mesafesi koşullarının yeterince araştırılmadığı açıkça görülmektedir. Dosya kapsamındaki bilirkişi raporunda, yol yüzeyindeki bozuklukların ve aydınlatma eksikliğinin kazanın meydana gelişindeki etkisi değerlendirilmeksizin kusur dağılımı yapıldığı anlaşılmaktadır. Hukuki sorumluluğun tam ve kuşkuya yer bırakmayacak biçimde belirlenebilmesi için olay yerinde yeniden keşif icra edilmesi ve uzman bir heyetten ek rapor alınması zorunludur. Bu itibarla, eksik soruşturma ile verilen mahkûmiyet hükmünün kaldırılmasına ve dosyanın yeniden değerlendirilmek üzere ilk derece mahkemesine gönderilmesine karar verilmesi saygıyla talep olunur."
+  },
+  {
+   "dil": "tr",
+   "konu": "medeni_hukuk",
+   "bolum": "gerekce",
+   "tur": "ai",
+   "metin": "Türk medeni hukuku sisteminde sözleşme özgürlüğü ilkesi taraflara sözleşmenin içeriğini diledikleri gibi belirleme yetkisi tanımakla birlikte, bu özgürlük dürüstlük kuralı, emredici hukuk hükümleri ve kişilik haklarıyla sınırlandırılmıştır. Özellikle taraflardan birinin önceden tek taraflı olarak hazırladığı genel işlem koşullarının sözleşmeye dahil edilmesi durumunda, diğer tarafın müzakere imkânı ortadan kalkmakta ve hakkaniyete aykırı sonuçlar doğabilmektedir. Bu nedenle kanun koyucu, karşı tarafın aleyhine açıkça orantısızlık yaratan kayıtların yazılmamış sayılacağını öngörerek zayıf konumda bulunan sözleşme tarafını korumayı amaçlamıştır. Yargısal denetimde her somut uyuşmazlığın kendi koşulları içinde incelenmesi ve sözleşme dengesinin korunması temel ilkedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "medeni_hukuk",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Somut uyuşmazlıkta taraflar arasında akdedilen kira sözleşmesinin süresinin sona ermesinden önce kiraya veren tarafından ileri sürülen tahliye talebinin yasal koşullarının oluşup oluşmadığı değerlendirilmiştir. Dosyaya sunulan tanık beyanları ve ikametgâh kayıtları birlikte incelendiğinde, gereksinim iddiasının samimi, gerçek ve zorunlu nitelikte olmadığı sonucuna varılmıştır. Kiraya verenin aynı bölgede boş durumda bulunan başka bir taşınmazının mevcut olması, ileri sürülen konut ihtiyacının dürüstlük kuralıyla bağdaşmadığını ortaya koymaktadır. Açıklanan gerekçelerle, yasal şartları taşımayan tahliye davasının reddine, yargılama giderlerinin davacı taraf üzerinde bırakılmasına ve kararın tebliğinden itibaren iki haftalık süre içinde istinaf yolunun açık olduğuna karar verilmiştir."
+  },
+  {
+   "dil": "tr",
+   "konu": "egitim_bilimleri",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Yükseköğretimde aktif öğrenme yöntemlerinin benimsenmesi, öğrencilerin yalnızca kuramsal bilgiyi ezberlemesi yerine eleştirel düşünme, problem çözme ve iş birliği becerilerini geliştirmesini hedeflemektedir. Geleneksel ders anlatımına kıyasla probleme dayalı öğrenme ve ters yüz sınıf uygulamaları, öğrencilerin ders öncesi hazırlık yapmasını teşvik ederek sınıf içi etkileşimi artırmaktadır. Bununla birlikte, bu yaklaşımların başarısı öğretim elemanlarının rehberlik becerilerine, ölçme-değerlendirme araçlarının süreç odaklı yapılandırılmasına ve kurumsal altyapı desteğine doğrudan bağlıdır. Öğrencilerin yeni öğrenme ortamlarına yönelik tutumlarının ve akademik öz yeterlik algılarının incelenmesi, öğretim tasarımı süreçlerinin veriye dayalı olarak iyileştirilmesine önemli katkılar sunmaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "egitim_bilimleri",
+   "bolum": "bulgu_yorumu",
+   "tur": "ai",
+   "metin": "Ön test ve son test puanları karşılaştırıldığında, deney grubunda yer alan öğrencilerin akademik başarı ve eleştirel düşünme eğilimi puanlarında kontrol grubuna kıyasla istatistiksel olarak anlamlı düzeyde daha yüksek bir artış saptanmıştır. Karma yöntem deseninin nitel aşamasında gerçekleştirilen odak grup görüşmelerinde ise öğrenciler, grup çalışması sırasında akranlarından farklı bakış açıları öğrenmenin kavramları kalıcı biçimde anlamalarını kolaylaştırdığını ifade etmişlerdir. Ancak bazı katılımcılar, dönem içi iş yükünün yoğun olduğu haftalarda ders öncesi çevrim içi materyalleri tamamlamakta zorlandıklarını belirtmiştir. Bu bulgu, ters yüz öğrenme tasarımlarında ders dışı hazırlık süresinin öğrenci iş yükü dengesi gözetilerek planlanması gerektiğini göstermektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "arastirma_yontemi",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Ölçek uyarlama ve geçerlik-güvenirlik çalışmalarında, kaynak dilden hedef dile yapılan çevirinin yalnızca dilsel eşdeğerliği değil, aynı zamanda kültürel ve kavramsal uyumu da sağlaması gerekir. Bu amaçla bağımsız iki çevirmen tarafından gerçekleştirilen ileri çeviri sürecinin ardından, kaynak dili ve kültürü iyi bilen uzmanlarca geri çeviri aşaması uygulanmalıdır. Oluşturulan taslak formun kapsam geçerliğini değerlendirmek üzere ilgili alanda deneyimli akademisyenlerden oluşan bir uzman paneline başvurulur ve madde bazında kapsam geçerlik indeksleri hesaplanır. Yapı geçerliğinin sınanmasında ise açıklayıcı ve doğrulayıcı faktör analizleri ayrı örneklemler üzerinde yürütülerek model uyum indekslerinin kabul edilebilir sınırlar içinde olup olmadığı kontrol edilir."
+  },
+  {
+   "dil": "tr",
+   "konu": "arastirma_yontemi",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Gözlemsel araştırmalarda karıştırıcı değişkenlerin kontrol altına alınamaması, elde edilen istatistiksel ilişkilerin yanlışlıkla nedensellik olarak yorumlanmasına yol açabilmektedir. Kesitsel tasarımlar aynı anda hem maruziyeti hem de sonucu ölçtüğü için zamansal öncelik koşulunu karşılayamaz ve bu nedenle yalnızca ilişki düzeyi hakkında bilgi verir. Seçim yanlılığını azaltmak amacıyla olasılıklı örnekleme yöntemlerinin tercih edilmesi ve yanıt vermeyen bireylerin özelliklerinin analiz edilmesi raporlama şeffaflığını artırır. Çok değişkenli regresyon modellerinde olası karıştırıcıların istatistiksel olarak düzeltilmesi önemli bir adım olmakla birlikte, ölçülmemiş değişkenlerin etkisinin tamamen ortadan kaldırılamayacağı sınırlılıklar bölümünde açıkça tartışılmalıdır."
+  },
+  {
+   "dil": "tr",
+   "konu": "epilepsi",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Bu araştırmanın sonuçları, birinci basamakta ve acil serviste görev yapan hekimlerin epilepsili kadınlara yönelik acil kontrasepsiyon seçenekleri konusunda sistematik bilgi gereksinimi bulunduğunu açıkça göstermektedir. Enzim indükleyici antinöbet ilaç kullanan bir hastada standart doz oral acil kontraseptiflerin etkinliğinin azalabileceği bilinmesine karşın, pratikte doz artırımı ya da bakırlı rahim içi araç yönlendirmesi yeterince akla gelmemektedir. Klinikler arası ortak danışmanlık rehberlerinin oluşturulması ve elektronik reçete sistemlerine otomatik etkileşim uyarılarının entegre edilmesi, hekimlerin doğru yönteme hızla ulaşmasını kolaylaştıracaktır. Böylelikle doğurganlık çağındaki kadınlarda hem istenmeyen gebeliklerin hem de ilaç etkileşimine bağlı nöbet alevlenmelerinin önlenmesi mümkün hâle gelecektir."
+  },
+  {
+   "dil": "tr",
+   "konu": "diyabet",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Elde ettiğimiz veriler, diyabet öz yönetim eğitimine katılan hastaların yaşam tarzı değişikliklerini sürdürmede yalnızca bilgi aktarımından ziyade düzenli geri bildirim ve aile desteğine gereksinim duyduğunu ortaya koymaktadır. Çalışmamızda kontrol vizitlerini aksatmayan ve karbonhidrat sayımı konusunda bireysel danışmanlık alan bireylerde glisemik dalgalanmaların daha sınırlı kaldığı gözlenmiştir. Buna karşılık, sosyoekonomik düzeyi düşük gruplarda sağlıklı besinlere erişim güçlüğü ve ilaç teminindeki aksamalar tedavi uyumunu bozan başlıca etmenler olarak öne çıkmıştır. Dolayısıyla diyabet bakım modellerinin klinik izlemin yanı sıra sosyal destek mekanizmalarını da kapsayacak şekilde bütüncül bir yaklaşımla yapılandırılması tedavi başarısını artıracaktır."
+  },
+  {
+   "dil": "tr",
+   "konu": "enfeksiyon",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Çalışmada akut toplum kökenli pnömoni tanısıyla yatırılarak tedavi edilen erişkin hastaların klinik kayıtları geriye dönük olarak taranmıştır. Başvuru anındaki yaş, eşlik eden kronik hastalıklar, laboratuvar inflamasyon belirteçleri ve akciğer grafisi bulguları standart bir veri formuna işlenmiştir. Hastalık şiddetinin sınıflandırılmasında yaygın kabul gören klinik risk skorları hesaplanmış ve hastalar düşük, orta ile yüksek risk gruplarına ayrılmıştır. Birincil sonlanım ölçütü hastane içi mortalite ve yoğun bakım gereksinimi olarak tanımlanırken, ikincil sonlanım ölçütü hastanede yatış süresi olarak belirlenmiştir. Eksik veriye sahip dosyalar analiz dışı bırakılmış ve çok değişkenli analizde bağımsız risk faktörleri lojistik regresyon modeliyle incelenmiştir."
+  },
+  {
+   "dil": "tr",
+   "konu": "halk_sagligi",
+   "bolum": "bulgu_yorumu",
+   "tur": "ai",
+   "metin": "İl genelinde yürütülen tarama verilerinin analizi, kırk yaş üstü erişkinlerde farkında olunmayan hipertansiyon prevalansının kayda değer düzeyde yüksek olduğunu göstermektedir. Kan basıncı yüksek ölçülen bireylerin yaklaşık üçte birinin daha önce hiç tansiyon ölçümü yaptırmadığı, tanı almış olanların ise yarıya yakınının antihipertansif ilaçlarını düzenli kullanmadığı tespit edilmiştir. Tuz tüketim alışkanlığı yüksek olan ve düzenli fiziksel aktivite yapmayan katılımcılarda sistolik kan basıncı ortalamaları anlamlı ölçüde yüksek bulunmuştur. Bu durum, birinci basamakta fırsatçı kan basıncı taramalarının yaygınlaştırılması ve toplum düzeyinde tuz azaltma kampanyalarının sürdürülebilir biçimde desteklenmesi gerektiğini ortaya koymaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "hemsirelik",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Yatan hastalarda basınç yaralanmalarının önlenmesi, hemşirelik bakımının temel kalite göstergelerinden biri olup hasta güvenliği ve sağlık maliyetleri açısından doğrudan belirleyicidir. Özellikle hareket kısıtlılığı bulunan, beslenme durumu bozulmuş ve ileri yaştaki bireylerde doku bütünlüğünün korunması sistematik risk değerlendirmesi gerektirir. Kanıta dayalı bakım protokolleri doğrultusunda düzenli pozisyon değişikliği, uygun destek yüzeylerinin seçimi ve cilt nem dengesinin izlenmesi basınç yaralanması insidansını anlamlı biçimde azaltmaktadır. Hemşirelerin klinik değerlendirme araçlarını doğru ve tutarlı biçimde kullanmaları, erken evre cilt değişikliklerinin zamanında fark edilerek önleyici girişimlerin başlatılmasını sağlar."
+  },
+  {
+   "dil": "tr",
+   "konu": "eczacilik",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Sonuç olarak, hastane eczanesinde uygulanan antibiyotik yönetim programına klinik eczacıların aktif katılımı, gereksiz geniş spektrumlu antibiyotik kullanımını belirgin düzeyde azaltmıştır. Tedavinin kırk sekizinci saatinde kültür sonuçlarına göre yapılan de-eskalasyon önerilerinin hekimler tarafından yüksek oranda kabul görmesi, disiplinlerarası iş birliğinin uygulanabilirliğini kanıtlamaktadır. Ayrıca parenteral tedaviden oral tedaviye zamanında geçiş yapılması sayesinde hem kateter ilişkili komplikasyon riski azalmış hem de toplam ilaç maliyetlerinde kayda değer bir tasarruf sağlanmıştır. Bu modelin diğer yataklı tedavi kurumlarında da standart uygulama hâline getirilmesi antimikrobiyal dirençle mücadelede önemli bir adım olacaktır."
+  },
+  {
+   "dil": "tr",
+   "konu": "saglik_hukuku",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Bu hukuki incelemede, son on yıl içinde yüksek yargı organları tarafından tıbbi uygulama hatası ve aydınlatma yükümlülüğünün ihlali iddialarıyla verilen kararlar doktrinel analiz yöntemiyle değerlendirilmiştir. Kararların seçiminde komplikasyon ile kusur ayrımının tartışıldığı, bilirkişi raporlarının delil değerinin irdelendiği ve ispat yüküne ilişkin temel ilkelerin vurgulandığı metinler esas alınmıştır. Her karar; uyuşmazlığın konusu, tıbbi müdahalenin niteliği, aydınlatılmış onam belgesinin varlığı ve mahkemenin ulaştığı hukuki sonuç başlıkları altında sistematik olarak kodlanmıştır. İnceleme sürecinde kişisel verilerin korunması ilkesi gereğince gerçek taraf adlarına ve dosya numaralarına yer verilmeyerek yalnızca hukuki gerekçeler karşılaştırmalı biçimde analiz edilmiştir."
+  },
+  {
+   "dil": "tr",
+   "konu": "ceza_hukuku",
+   "bolum": "gerekce",
+   "tur": "ai",
+   "metin": "Ceza hukukunda kusurluluk ilkesi gereğince failin cezalandırılabilmesi için hukuka aykırı fiili bilerek ve isteyerek ya da özen yükümlülüğüne aykırı biçimde gerçekleştirmiş olması şarttır. Taksirli suçlarda sorumluluğun doğabilmesi bakımından failin dikkat ve özen görevini ihlal etmesi tek başına yeterli olmayıp, gerçekleşen neticenin objektif olarak öngörülebilir olması ve davranış ile netice arasında uygun illiyet bağının bulunması gerekir. Birden fazla kişinin dahil olduğu olaylarda ise güven ilkesi uyarınca, her bireyin diğerinin de kurallara uygun davranacağını varsayma hakkı mevcuttur; ancak karşı tarafın kural ihlali açıkça fark edilebilir durumda ise bu ilke geçerliliğini yitirir."
+  },
+  {
+   "dil": "tr",
+   "konu": "egitim_bilimleri",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Bu çalışmanın bulguları, öğretmen adaylarının dijital pedagojik yeterliklerinin yalnızca teknik araç kullanımıyla sınırlı kalmadığını, aynı zamanda öğretim içeriğini teknolojiyle anlamlı biçimde bütünleştirme becerisine dayandığını göstermektedir. Uygulama ağırlıklı teknoloji entegrasyonu derslerini tamamlayan adayların ders planlarında öğrenci katılımını destekleyen etkileşimli etkinliklere daha sık yer verdikleri belirlenmiştir. Öğretmen yetiştirme programlarında kuramsal bilgi ile okul deneyimi uygulamalarının eş zamanlı yürütülmesi, adayların karşılaştıkları sınıf içi sorunlara yaratıcı çözümler üretmesini kolaylaştıracaktır. İlerleyen çalışmalarda mezuniyet sonrası ilk yıllarda sınıf içi gözlemlerle bu yeterliklerin kalıcılığının izlenmesi önerilmektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "arastirma_yontemi",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Bilimsel araştırmalarda örneklem büyüklüğünün çalışma öncesinde güç analizi ile hesaplanması, hem istatistiksel sonuçların güvenilirliğini hem de araştırma etiğini doğrudan ilgilendirir. Gereğinden küçük bir örneklemle yürütülen çalışmalarda gerçekte var olan klinik bir fark saptanamayabilir ve katılımcılar gereksiz yere araştırma yüküne maruz bırakılmış olur. Tersine, aşırı büyük örneklemler ise klinik açıdan önemsiz çok küçük farklılıkların istatistiksel olarak anlamlı çıkmasına neden olarak kaynak israfına yol açar. Bu nedenle beklenen etki büyüklüğü, anlamlılık düzeyi ve istatistiksel güç ölçütlerinin literatür verilerine dayanarak şeffaf biçimde gerekçelendirilmesi kaliteli bir araştırma protokolünün vazgeçilmez gereğidir."
+  },
+  {
+   "dil": "en",
+   "konu": "epilepsi",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Managing contraception in women with epilepsy of childbearing potential requires careful consideration of bidirectional pharmacokinetic interactions between antiseizure medications and hormonal contraceptives. Strong hepatic enzyme-inducing agents such as carbamazepine, phenytoin, and phenobarbital accelerate the metabolism of both estrogen and progestin components, thereby increasing the risk of unintended pregnancy. Conversely, estrogen-containing contraceptives enhance glucuronidation and can substantially reduce serum lamotrigine concentrations, potentially triggering breakthrough seizures. Failure to recognize these clinically relevant interactions exposes patients to dual hazards of teratogenicity and loss of seizure control. Consequently, coordinated counseling across neurology, obstetrics and gynecology, and primary care settings is essential to ensure safe and effective reproductive healthcare."
+  },
+  {
+   "dil": "en",
+   "konu": "epilepsi",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Our findings demonstrate substantial variation in clinician awareness regarding emergency contraception options for patients taking enzyme-inducing antiseizure medications. While most respondents accurately identified the reduced efficacy of combined oral contraceptive pills, fewer recognized that standard-dose levonorgestrel and ulipristal acetate may also fail under hepatic enzyme induction. Furthermore, knowledge of copper intrauterine devices as the most reliable non-interacting option for both routine and emergency contraception remained suboptimal among non-specialist providers. These gaps align with prior international surveys showing that theoretical awareness of drug interactions often fails to translate into appropriate prescribing decisions. Integrating concise clinical decision aids into electronic health records may help bridge this persistent knowledge-to-practice gap."
+  },
+  {
+   "dil": "en",
+   "konu": "diyabet",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "This cross-sectional observational study enrolled adult outpatients diagnosed with type 2 diabetes mellitus for at least twelve months who were receiving stable glucose-lowering therapy. Individuals with gestational diabetes, active malignancy, end-stage renal disease, or cognitive impairment precluding informed consent were excluded from participation. Demographic characteristics, medication adherence scores, and self-monitoring behaviors were collected using a structured interviewer-administered questionnaire. Recent glycated hemoglobin values and lipid profiles were extracted from institutional laboratory records within a ninety-day window. Continuous variables were assessed for normality using the Shapiro-Wilk test, and multivariable logistic regression was performed to identify independent predictors of suboptimal glycemic control at a two-sided significance level of 0.05."
+  },
+  {
+   "dil": "en",
+   "konu": "enfeksiyon",
+   "bolum": "bulgu_yorumu",
+   "tur": "ai",
+   "metin": "Among hospitalized patients evaluated for bloodstream infections, Gram-negative bacilli accounted for nearly sixty percent of all clinically significant isolates, with Klebsiella species demonstrating the highest rate of carbapenem resistance. Patients who had received broad-spectrum antimicrobial therapy within the preceding thirty days exhibited a markedly elevated risk of acquiring multidrug-resistant organisms compared with treatment-naive individuals. Moreover, delayed initiation of active targeted therapy beyond twenty-four hours from blood culture positivity was independently associated with increased thirty-day mortality. These microbiological trends underscore the urgency of implementing rapid diagnostic stewardship alongside strict antimicrobial stewardship protocols to curb resistance progression and improve patient survival."
+  },
+  {
+   "dil": "en",
+   "konu": "halk_sagligi",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Routine childhood immunization remains one of the most cost-effective public health interventions for preventing infectious disease outbreaks and reducing early-life mortality. Despite well-established safety profiles, vaccine hesitancy fueled by digital misinformation has contributed to declining coverage rates across several urban and suburban communities. Primary care clinicians and community health nurses serve as the most trusted sources of medical guidance for expectant and new parents, placing them at the forefront of addressing safety misconceptions. Understanding the socioecological determinants of parental vaccine confidence, including health literacy and perceived institutional trust, is vital for designing culturally tailored communication strategies that sustain herd immunity thresholds."
+  },
+  {
+   "dil": "en",
+   "konu": "halk_sagligi",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "In conclusion, our regional surveillance data reveal pronounced socioeconomic disparities in colorectal cancer screening uptake among adults aged fifty to seventy-four years. Lower participation rates were concentrated in neighborhoods characterized by limited primary care density, language barriers, and lack of paid medical leave for preventive appointments. Expanding mailed fecal immunochemical test outreach and deploying multilingual patient navigators within community clinics represent practical, scalable strategies to narrow this screening gap. Future longitudinal evaluations should assess whether combining low-barrier home testing with automated electronic reminders produces sustained improvements in early-stage cancer detection across underserved populations."
+  },
+  {
+   "dil": "en",
+   "konu": "hemsirelik",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "A descriptive correlational design was employed to examine the relationship between clinical work environment quality and missed nursing care among medical-surgical ward nurses. Following institutional review board approval, convenience sampling was used to recruit registered nurses with at least six months of bedside experience in acute care units. Participants completed validated self-report instruments measuring staffing adequacy, interdisciplinary collaboration, and frequency of omitted care activities during their most recent shift. Data anonymity was preserved through coded survey links, and incomplete questionnaires exceeding ten percent missing items were excluded prior to analysis. Spearman rank correlation and hierarchical regression analyses were conducted to evaluate predictors of missed care."
+  },
+  {
+   "dil": "en",
+   "konu": "hemsirelik",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Consistent with international workforce studies, our results indicate that high patient-to-nurse ratios and frequent workflow interruptions significantly increase the likelihood of omitted basic nursing care, particularly patient ambulation and discharge education. Nurses working on understaffed shifts reported prioritizing time-sensitive medication administration and physiological monitoring while deferring psychosocial support and preventive skin assessments. Importantly, units with supportive nurse leadership and structured team communication exhibited lower rates of missed care even under comparable workload pressures. These observations highlight that organizational investments in safe staffing standards and collegial unit culture are essential components of hospital patient safety initiatives."
+  },
+  {
+   "dil": "en",
+   "konu": "eczacilik",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Polypharmacy in older adults with multiple chronic conditions presents a major challenge for medication safety and healthcare resource utilization. Concurrent use of five or more prescription drugs elevates the risk of adverse drug events, prescribing cascades, and preventable hospital readmissions, particularly during transitions from inpatient to ambulatory care. Clinical pharmacists play a pivotal role in conducting structured medication reconciliation, identifying potentially inappropriate medications, and recommending deprescribing strategies in collaboration with attending physicians. Embedding pharmacist-led medication therapy management into routine outpatient clinics offers a promising avenue for optimizing therapeutic regimens and improving quality of life among frail geriatric patients."
+  },
+  {
+   "dil": "en",
+   "konu": "eczacilik",
+   "bolum": "bulgu_yorumu",
+   "tur": "ai",
+   "metin": "Comprehensive medication reviews conducted at hospital discharge identified at least one clinically relevant drug-related problem in nearly half of the enrolled geriatric cohort. The most prevalent discrepancies involved unintentional omission of chronic cardiovascular medications, duplicate therapeutic classes, and unadjusted renal dosing of direct oral anticoagulants. Pharmacist interventions were accepted by the prescribing medical team in over eighty percent of cases, resulting in timely regimen modifications prior to patient departure. Notably, patients whose medication discrepancies were resolved before discharge demonstrated a lower thirty-day unplanned readmission rate than those receiving standard discharge counseling alone, underscoring the clinical value of transitional pharmacy care."
+  },
+  {
+   "dil": "en",
+   "konu": "saglik_hukuku",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Informed consent constitutes both an ethical imperative and a foundational legal doctrine safeguarding patient autonomy in modern medical practice. Valid consent requires that clinicians disclose the nature of the proposed intervention, material risks, expected benefits, and reasonable alternatives in language comprehensible to a layperson, rather than relying solely on boilerplate signature forms. Beyond emergency exceptions where immediate action is necessary to preserve life or prevent irreversible harm, performing an invasive procedure without adequate disclosure exposes healthcare providers to civil liability regardless of technical competence. Consequently, balancing standardized institutional documentation with individualized patient-centered communication remains a central concern in health law."
+  },
+  {
+   "dil": "en",
+   "konu": "saglik_hukuku",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "The rapid expansion of interoperable electronic health records and telemedicine platforms has heightened legal scrutiny surrounding the confidentiality and secondary use of sensitive patient data. Under contemporary data protection frameworks, healthcare institutions must implement strict access controls, encryption protocols, and data minimization practices to prevent unauthorized disclosure. When clinical datasets are repurposed for observational research or artificial intelligence model training, robust de-identification standards and independent ethics oversight are indispensable to maintain public trust. Failure to uphold these statutory safeguards not only triggers substantial regulatory penalties but also undermines patients' willingness to share candid medical histories during clinical encounters."
+  },
+  {
+   "dil": "en",
+   "konu": "ceza_hukuku",
+   "bolum": "gerekce",
+   "tur": "ai",
+   "metin": "In criminal procedure, the exclusionary rule serves as a vital constitutional safeguard deterring unlawful searches, seizures, and coercive interrogation practices by law enforcement authorities. Although the pursuit of material truth is a primary objective of criminal adjudication, judicial systems recognize that verdicts resting upon illegally obtained evidence erode institutional legitimacy and violate due process guarantees. Accordingly, courts must examine the legality of investigative warrants, chain-of-custody documentation, and timely access to defense counsel before admitting contested items into the evidentiary record. Where a fundamental procedural violation taints the primary evidence, derivative findings obtained solely through that unlawful act must likewise be excluded from consideration."
+  },
+  {
+   "dil": "en",
+   "konu": "ceza_hukuku",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "For the foregoing reasons, the defense respectfully submits that the prosecution has failed to establish causation beyond a reasonable doubt regarding the alleged negligent conduct. The forensic expert report relies on incomplete scene measurements and omits critical witness testimony confirming sudden mechanical failure prior to impact. Without an independent reconstruction accounting for road surface defects and visibility constraints, attributing criminal liability to the defendant rests upon impermissible speculation. Therefore, the defense requests that the appellate panel vacate the conviction, order a comprehensive supplemental expert examination, and grant all further relief deemed just and proper under applicable law."
+  },
+  {
+   "dil": "en",
+   "konu": "medeni_hukuk",
+   "bolum": "gerekce",
+   "tur": "ai",
+   "metin": "Within civil contract law, the principle of good faith and fair dealing operates as an overarching standard governing both contract formation and performance. While parties retain broad autonomy to allocate commercial risks, standard-form contracts drafted unilaterally by dominant market actors frequently contain hidden limitation clauses that disproportionately shift liability onto consumers or small enterprises. Judicial review of such unconscionable terms aims to restore substantive contractual equilibrium without unduly disrupting market predictability. Courts evaluate the transparency of the disputed clause, the relative bargaining power of the contracting parties, and whether the contested provision contravenes reasonable expectations inherent in the transaction's primary purpose."
+  },
+  {
+   "dil": "en",
+   "konu": "medeni_hukuk",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Upon review of the evidentiary record and contractual correspondence submitted by both parties, the court concludes that the plaintiff failed to substantiate claims of material breach warranting rescission. Documentary invoices and delivery receipts confirm that the defendant substantially performed its core obligations within the agreed grace period, and minor delays were attributable to documented supply chain disruptions communicated in good faith. Moreover, the plaintiff's continued acceptance of partial deliveries without timely reservation constituted an implicit waiver of strict deadline enforcement. Accordingly, the claim for contract termination and liquidated damages is dismissed, with litigation costs allocated in accordance with statutory fee schedules."
+  },
+  {
+   "dil": "en",
+   "konu": "egitim_bilimleri",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "The integration of simulation-based learning into undergraduate health professions curricula has transformed how students acquire clinical reasoning and interprofessional communication skills prior to patient contact. Unlike passive lecture instruction, structured simulation scenarios allow learners to practice high-risk decision-making in psychologically safe environments where errors serve as constructive learning opportunities. Debriefing sessions led by trained facilitators represent the most critical phase of simulation, enabling students to reflect on cognitive biases, teamwork dynamics, and procedural accuracy. Investigating how repeated simulation exposure influences long-term knowledge retention and clinical confidence provides valuable guidance for curriculum planners."
+  },
+  {
+   "dil": "en",
+   "konu": "egitim_bilimleri",
+   "bolum": "bulgu_yorumu",
+   "tur": "ai",
+   "metin": "Post-intervention assessments revealed that students participating in flipped-classroom modules achieved significantly higher problem-solving scores than peers taught through conventional didactic lectures. Qualitative analysis of reflective journals further indicated that pre-class video micro-lectures enabled learners to pace their foundational reading according to individual comprehension needs, reserving classroom time for complex case discussions. Nevertheless, a subset of students reported feeling overwhelmed when multiple courses simultaneously assigned extensive asynchronous preparatory tasks before midterm weeks. These findings suggest that faculty coordination regarding weekly preparatory workload is essential to sustain student engagement and maximize the pedagogical benefits of active learning designs."
+  },
+  {
+   "dil": "en",
+   "konu": "arastirma_yontemi",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "During cross-cultural adaptation of psychometric instruments, achieving semantic equivalence alone is insufficient if underlying clinical constructs differ across healthcare systems. Following independent forward and backward translations, an expert panel comprising clinicians, methodologists, and linguists should review every item for conceptual clarity, cultural relevance, and response-scale appropriateness. Content validity indices are then computed at both item and scale levels using structured expert ratings prior to pilot testing with target respondents. Subsequent psychometric evaluation should verify internal consistency, test-retest reliability, and factor structure on an adequately powered sample using confirmatory factor analysis before deploying the tool in comparative studies."
+  },
+  {
+   "dil": "en",
+   "konu": "arastirma_yontemi",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "A frequent methodological pitfall in observational clinical research is the conflation of statistical significance with clinical importance, particularly when analyzing large administrative databases. In overpowered cohorts, trivial between-group differences may yield extremely small p values despite offering negligible practical benefit for patient care. Conversely, relying on convenience sampling introduces selection bias that limits external validity and restricts generalizability beyond academic referral centers. Transparent reporting of effect sizes, confidence intervals, response rates, and potential unmeasured confounders in accordance with established reporting guidelines enables readers to critically appraise study validity and apply findings appropriately."
+  },
+  {
+   "dil": "en",
+   "konu": "epilepsi",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "In summary, this multicenter survey reveals persistent knowledge deficits among primary care and emergency physicians regarding pharmacokinetic interactions between antiseizure medications and hormonal contraception. Although specialists demonstrated higher overall awareness, critical misconceptions persisted concerning progestin-only methods, depot medroxyprogesterone bone health risks, and lamotrigine dose adjustments during estrogen withdrawal. Targeted continuing medical education modules, concise point-of-care reference algorithms, and structured referral pathways between neurology and women's health clinics are urgently needed. Addressing these educational gaps will empower clinicians across disciplines to provide safer, evidence-based contraceptive counseling and reduce preventable reproductive complications in women with epilepsy."
+  },
+  {
+   "dil": "en",
+   "konu": "diyabet",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Consistent with recent primary care cohorts, our analysis indicates that structured diabetes self-management education improves glycemic trajectories primarily when reinforced by ongoing behavioral coaching rather than isolated single-session counseling. Participants who engaged in regular nurse-led follow-up calls demonstrated higher adherence to home glucose monitoring and dietary targets over six months. However, out-of-pocket medication costs and limited neighborhood access to fresh produce remained formidable barriers among low-income households. Addressing social determinants of health alongside pharmacologic intensification is therefore essential to achieve equitable, durable metabolic outcomes in routine outpatient diabetes care."
+  },
+  {
+   "dil": "en",
+   "konu": "enfeksiyon",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "We conducted a retrospective cohort review of adult patients admitted with community-acquired pneumonia across three teaching hospitals over a two-year period. Clinical data including baseline comorbidities, vital signs at presentation, inflammatory biomarkers, and chest imaging findings were abstracted from electronic charts using a standardized data collection template. Disease severity was stratified at admission using validated clinical prediction scores, and antimicrobial regimens administered within the first forty-eight hours were categorized according to guideline concordance. Primary endpoints comprised in-hospital mortality and intensive care transfer, while secondary outcomes included hospital length of stay and thirty-day readmission."
+  },
+  {
+   "dil": "en",
+   "konu": "halk_sagligi",
+   "bolum": "bulgu_yorumu",
+   "tur": "ai",
+   "metin": "Population-based screening data from the municipal health survey demonstrate that nearly one-third of adults with elevated blood pressure remained unaware of their hypertensive status prior to examination. Among individuals with a previously established diagnosis, fewer than half achieved recommended blood pressure targets despite reporting regular prescription refills. Higher sodium intake, sedentary occupational patterns, and absence of routine primary care visits emerged as significant correlates of uncontrolled hypertension in multivariable models. These findings underscore the need for opportunistic blood pressure screening in community settings paired with simplified single-pill combination regimens and structured lifestyle counseling."
+  },
+  {
+   "dil": "en",
+   "konu": "hemsirelik",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Hospital-acquired pressure injuries represent a largely preventable complication that substantially increases patient morbidity, prolongs inpatient recovery, and imposes considerable financial burden on healthcare systems. Critically ill, immobile, and malnourished patients face heightened vulnerability to sustained tissue ischemia over bony prominences. Evidence-based nursing bundles incorporating validated risk assessment tools, scheduled repositioning, moisture barrier protection, and specialized pressure-redistribution surfaces have proven effective in reducing injury incidence. Empowering bedside nurses through continuous competency training and streamlined electronic documentation supports early skin change recognition and timely preventive intervention."
+  },
+  {
+   "dil": "en",
+   "konu": "eczacilik",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Overall, integrating clinical pharmacists into inpatient antimicrobial stewardship rounds significantly curtailed unnecessary broad-spectrum antibiotic days without compromising clinical recovery rates. High physician acceptance of forty-eight-hour de-escalation recommendations illustrates the feasibility of collaborative prescribing review in acute medical wards. Furthermore, timely intravenous-to-oral antimicrobial conversion reduced catheter-associated complications, shortened hospital stays, and generated measurable pharmacy cost savings. Scaling this interdisciplinary stewardship framework across general medical units represents an actionable, evidence-supported strategy for preserving antimicrobial efficacy and enhancing inpatient medication safety."
+  },
+  {
+   "dil": "en",
+   "konu": "saglik_hukuku",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "This legal analysis examined appellate judicial decisions from the past decade addressing medical malpractice liability and alleged failures in informed consent disclosure. Decisions were selected purposively where courts articulated standards distinguishing unavoidable clinical complications from actionable breaches of professional care, evaluated expert witness credibility, or clarified evidentiary burdens of proof. Each opinion was systematically coded across clinical specialty, contested procedure, adequacy of consent documentation, and final appellate disposition. All identifying patient, clinician, and institutional details were omitted from synthesis to preserve confidentiality while permitting comparative doctrinal evaluation across jurisdictions."
+  },
+  {
+   "dil": "en",
+   "konu": "ceza_hukuku",
+   "bolum": "gerekce",
+   "tur": "ai",
+   "metin": "Under established principles of criminal culpability, imposing liability for negligent conduct requires more than a technical deviation from regulatory standards; the resulting harm must be objectively foreseeable and linked to the actor's breach through a direct causal chain. In multi-actor incidents, the doctrine of justified reliance permits participants to presume that others will adhere to basic safety duties unless an obvious violation becomes apparent in time to take evasive action. Courts must therefore scrutinize whether the defendant possessed a realistic opportunity to anticipate and avert the hazard rather than applying hindsight bias after an unfortunate outcome."
+  },
+  {
+   "dil": "en",
+   "konu": "egitim_bilimleri",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Collectively, these findings indicate that pre-service teachers' digital pedagogical competence depends less on isolated software familiarity than on their capacity to align interactive tools with clear instructional objectives. Candidates who completed guided technology-integration practicums incorporated formative feedback loops and collaborative problem-solving tasks more effectively into their lesson plans than peers receiving purely theoretical coursework. Embedding structured classroom observation and iterative peer coaching throughout teacher preparation programs can better equip novice educators to navigate diverse digital learning environments after graduation."
+  },
+  {
+   "dil": "en",
+   "konu": "arastirma_yontemi",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Conducting an a priori sample size calculation is an essential scientific and ethical requirement in clinical and behavioral research design. Underpowered studies risk failing to detect meaningful therapeutic or educational effects, thereby exposing participants to research burdens without yielding conclusive answers. Conversely, excessively large samples waste scarce institutional resources and may flag clinically trivial differences as statistically significant. Explicitly justifying expected effect sizes, acceptable error rates, and anticipated attrition prior to data collection strengthens methodological rigor, enhances reproducibility, and satisfies contemporary peer-review expectations."
+  },
+  {
+   "dil": "tr",
+   "konu": "epilepsi",
+   "bolum": "giris",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 0,
+   "metin": "Doğurganlık çağındaki epilepsili bir kadına doğum kontrolü önerirken tek bir ilaç seçmiş olmuyoruz; aslında iki yönlü bir dengeyi yönetmeye çalışıyoruz. Karbamazepin ya da fenitoin gibi enzim indükleyici antinöbet ilaçlar hapların ve implantların koruyuculuğunu düşürüp plansız gebeliğe kapı aralayabiliyor. Öbür tarafta ise östrojenli yöntemler lamotrijinin kandaki düzeyini aşağı çekip nöbetleri yeniden tetikleyebiliyor. Günlük poliklinik pratiğinde bu etkileşimi atlamak hem hasta hem bebek için ciddi sonuçlar doğurur. Bu yüzden nöroloji, kadın doğum ve aile hekimliği basamaklarının aynı temel bilgiyi paylaşması şart görünüyor."
+  },
+  {
+   "dil": "tr",
+   "konu": "enfeksiyon",
+   "bolum": "bulgu_yorumu",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 3,
+   "metin": "Hastane kaynaklı idrar yolu enfeksiyonlarında kültür sonuçlarına baktığımızda, olguların yarısından fazlasında yine Escherichia coli öne çıkıyor; onu Klebsiella ve Pseudomonas türleri izliyor. Ancak asıl dikkat çeken nokta, geçmiş yıllara göre genişlemiş spektrumlu beta-laktamaz üreten suşların belirgin biçimde artmış olması. Özellikle yoğun bakımda yatan ve sondası yedi günden uzun süre kalan hastalarda çoklu dirençli bakterilerle daha sık karşılaşıyoruz. Kısacası ampirik antibiyotik yazarken kendi hastanemizin direnç haritasına bakmak ve gereksiz sondayı bir an önce çekmek sahadaki en somut önlem gibi duruyor."
+  },
+  {
+   "dil": "tr",
+   "konu": "hemsirelik",
+   "bolum": "yontem",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 6,
+   "metin": "Cerrahi servislerde çalışan hemşirelerin ameliyat sonrası ağrıyı nasıl değerlendirdiklerini ve bu konudaki bilgilerini görmek için tanımlayıcı bir çalışma kurguladık. Güç analizinin ardından, en az bir yıldır cerrahi kliniklerde aktif görev yapan gönüllü hemşireleri çalışmaya aldık. Katılımcılara mesleki özelliklerini soran kısa bir form ile geçerliği daha önce sınanmış ağrı yönetimi bilgi ölçeğini verdik. Etik kurul onayı ve yazılı onamlar toplandıktan sonra formlar kimlik bilgisi olmadan sisteme girildi. Dağılım özelliklerine göre verileri özetleyip deneyim süresi ile ölçek puanı arasındaki bağıntıyı inceledik."
+  },
+  {
+   "dil": "tr",
+   "konu": "eczacilik",
+   "bolum": "bulgu_yorumu",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 9,
+   "metin": "Poliklinik reçetelerini taradığımızda neredeyse her üç reçeteden birinde olası bir ilaç etkileşimiyle karşılaştık; bunların çoğu yakın izlem gerektiren orta düzey etkileşimlerdi. Özellikle tansiyon ilaçlarıyla birlikte yazılan ağrı kesiciler ve mide koruyucularla çakışan kan sulandırıcılar ilk sıralarda yer aldı. Beklendiği gibi, altmış beş yaş üstü ve günde beşten fazla ilaç kullanan hastalarda ciddi etkileşim riski belirgin şekilde yükseliyordu. Reçete ekranlarındaki otomatik uyarıların açık tutulması ve klinik eczacının tedavi gözden geçirmesine katılması bu hataları daha hasta eczaneden çıkmadan yakalayabilir."
+  },
+  {
+   "dil": "tr",
+   "konu": "ceza_hukuku",
+   "bolum": "gerekce",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 12,
+   "metin": "Ceza yargılamasında maddi gerçeği ararken her yola başvurulamaz; delilin hukuka uygun elde edilmiş olması temel şarttır. Anayasa ile korunan özel hayatın gizliliği ve konut dokunulmazlığına dokunan arama ve el koyma işlemleri, kural olarak hâkim kararına dayanmalıdır; gecikmesinde sakınca bulunan hâllerde ise kanunun yetki verdiği merciin yazılı emri gerekir. Bu usul kuralları çiğnenerek yapılan bir aramada bulunan eşya veya belge, ne kadar çarpıcı olursa olsun hükme esas alınamaz. Soruşturma aşamasında gösterilecek özen, hem adil yargılanma hakkını korur hem de dosyanın üst mahkemede bozulmasını önler."
+  },
+  {
+   "dil": "tr",
+   "konu": "medeni_hukuk",
+   "bolum": "sonuc",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 15,
+   "metin": "Eldeki kira uyuşmazlığında, sözleşme süresi dolmadan açılan tahliye davasında ileri sürülen ihtiyaç iddiasının gerçekçi olup olmadığına baktık. Tanık anlatımları ve adres kayıtları yan yana konduğunda, davacının konut gereksiniminin samimi ve zorunlu bir ihtiyaçtan doğmadığı anlaşıldı. Üstelik aynı semtte kiraya verene ait boş duran başka bir dairenin bulunması da bu sonucu doğruluyordu. Bu durumda yasal şartlar oluşmadığından davanın reddine, yargılama giderlerinin davacı üzerinde bırakılmasına ve kararın tebliğinden itibaren iki hafta içinde istinaf yolunun açık olduğuna hükmedildi."
+  },
+  {
+   "dil": "tr",
+   "konu": "arastirma_yontemi",
+   "bolum": "yontem",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 18,
+   "metin": "Başka bir dilden ölçek uyarlarken kelimeleri birebir Türkçeye çevirmek yetmiyor; kavramın bizim klinik ortamımızda da aynı şeyi çağrıştırması gerekir. Bunun için önce iki bağımsız çevirmen metni Türkçeye alır, ardından kaynak kültüre hâkim uzmanlar metni tekrar özgün dile çevirir. Ortaya çıkan taslak, konuyu bilen akademisyenlere gönderilerek her madde için kapsam geçerliği puanlanır. Son adımda ise ölçeğin yapı geçerliğini görmek amacıyla farklı bir örneklem grubunda açıklayıcı ve doğrulayıcı faktör analizleri yapılarak uyum değerlerinin kabul sınırları içinde kalıp kalmadığına bakılır."
+  },
+  {
+   "dil": "tr",
+   "konu": "diyabet",
+   "bolum": "tartisma",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 21,
+   "metin": "Bulgularımız diyabet hastalarının yaşam alışkanlıklarını değiştirmesinde tek seferlik bir bilgilendirmenin yetmediğini gösteriyor; hastalar düzenli takip ve aile desteği gördüğünde tedaviyi sürdürmekte daha başarılı oluyor. Kontrollerini aksatmayan ve öğün planlamasında birebir rehberlik alan grupta kan şekeri dalgalanmalarının daha dar aralıkta kaldığını gördük. Buna karşın gelir düzeyi düşük hastalarda taze gıdaya ulaşamamak ve ilaç temininde yaşanan aksaklıklar uyumu doğrudan bozuyordu. Bu yüzden diyabet bakımını yalnızca reçete yazmak olarak değil, sosyal engelleri de gözeten bir ekip işi olarak ele almak gerekir."
+  },
+  {
+   "dil": "tr",
+   "konu": "halk_sagligi",
+   "bolum": "bulgu_yorumu",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 24,
+   "metin": "Yatan hastalarda gelişen basınç yaralanmaları büyük ölçüde önlenebilen bir sorun olmasına rağmen, özellikle hareket edemeyen, beslenmesi bozuk ve ileri yaştaki hastalarda hâlâ ciddi bir risk yaratıyor. Risk değerlendirme ölçeklerinin düzenli uygulanması, hastanın belirli aralıklarla çevrilmesi, uygun yatak yüzeylerinin seçilmesi ve cildin kuru tutulması yeni yara oluşumunu belirgin biçimde düşürüyor. Hemşirelerin bakım sırasında erken kızarıklık gibi ilk belirtileri zamanında yakalayıp kayıt altına alması, tablo derinleşmeden koruyucu adımların atılmasını sağlar ve hem hasta konforunu hem de yatış süresini olumlu etkiler."
+  },
+  {
+   "dil": "tr",
+   "konu": "ceza_hukuku",
+   "bolum": "gerekce",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 27,
+   "metin": "Ceza hukukunda bir kimseyi taksirle sorumlu tutabilmek için yalnızca bir kuralı ihlal etmiş olması yetmez; ortaya çıkan sonucun öngörülebilir olması ve davranışla sonuç arasında doğrudan bir nedensellik bağı kurulabilmesi gerekir. Birden fazla kişinin karıştığı olaylarda herkes, karşı tarafın da olağan dikkat ve özeni göstereceğine güvenerek hareket eder. Ancak karşı tarafın kurala aykırı davrandığı açıkça görülüyorsa ve kazayı önlemek için hâlâ zaman varsa artık bu güvene sığınılamaz. Dolayısıyla her olayda failin o anki somut koşullarda tehlikeyi fark edip önleyip önleyemeyeceği ayrı ayrı tartışılmalıdır."
+  },
+  {
+   "dil": "en",
+   "konu": "epilepsi",
+   "bolum": "giris",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 30,
+   "metin": "Choosing contraception for a woman with epilepsy is rarely a one-way decision. Many older antiseizure drugs speed up hepatic metabolism, stripping away the reliability of birth control pills and implants and leaving patients exposed to unplanned pregnancy. At the same time, estrogen-containing pills can pull serum lamotrigine levels down sharply, sometimes bringing back seizures in patients who were previously stable. Missing either half of that interaction puts both seizure control and reproductive safety at risk. That is why neurologists, gynecologists, and primary care doctors all need a practical grasp of these drug pairs during routine visits."
+  },
+  {
+   "dil": "en",
+   "konu": "enfeksiyon",
+   "bolum": "bulgu_yorumu",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 33,
+   "metin": "In our hospital bloodstream infection cohort, Gram-negative bacteria made up nearly sixty percent of positive cultures, with Klebsiella isolates showing the highest carbapenem resistance. Patients given broad-spectrum antibiotics in the prior month were far more likely to carry multidrug-resistant strains than those without recent exposure. More importantly, waiting longer than twenty-four hours after culture positivity to start an active targeted drug tracked closely with higher thirty-day mortality. These patterns point to a clear clinical takeaway: rapid microbiology reporting only saves lives when paired with disciplined antibiotic stewardship."
+  },
+  {
+   "dil": "en",
+   "konu": "hemsirelik",
+   "bolum": "yontem",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 36,
+   "metin": "We designed a descriptive correlational study to see how ward working conditions relate to missed care among medical-surgical nurses. After securing ethics approval, we recruited registered nurses with at least six months of acute bedside experience. Each participant filled out validated questionnaires covering staffing levels, team communication, and specific care tasks left undone during their last shift. Survey links carried no personal identifiers, and forms missing more than ten percent of responses were dropped before statistical modeling. We then used rank correlations and hierarchical regression to test which workplace factors mattered most."
+  },
+  {
+   "dil": "en",
+   "konu": "eczacilik",
+   "bolum": "bulgu_yorumu",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 39,
+   "metin": "Medication reviews at hospital discharge uncovered at least one meaningful drug discrepancy in nearly half of our older adult cohort. Most errors were straightforward oversights: chronic heart drugs accidentally omitted, duplicate prescriptions from the same class, or anticoagulants left at standard doses despite reduced kidney function. Prescribing teams accepted more than eighty percent of pharmacist recommendations before patients left the ward. Notably, resolving these discrepancies prior to discharge went hand in hand with lower thirty-day unplanned readmissions, showing how much transition-of-care pharmacy checks matter in everyday practice."
+  },
+  {
+   "dil": "en",
+   "konu": "ceza_hukuku",
+   "bolum": "gerekce",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 42,
+   "metin": "In criminal trials, the exclusionary rule acts as a practical check against unlawful searches, seizures, and pressured questioning. Courts certainly aim to uncover what actually happened, yet relying on illegally gathered proof damages the integrity of the entire process. Judges therefore examine search warrants, chain-of-custody logs, and whether the accused had timely access to counsel before admitting disputed items into evidence. When a core procedural safeguard has been breached, secondary leads uncovered solely through that unlawful step cannot simply be washed clean and used to support a conviction."
+  },
+  {
+   "dil": "en",
+   "konu": "medeni_hukuk",
+   "bolum": "sonuc",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 45,
+   "metin": "Having reviewed the invoices, shipping records, and correspondence from both sides, the court finds that the plaintiff did not establish a material breach justifying rescission. The record shows the defendant fulfilled its core delivery duties within the agreed grace period, and the brief delays stemmed from documented supply bottlenecks reported promptly. Moreover, the plaintiff continued accepting partial shipments without formal objection, effectively waiving strict enforcement of the initial schedule. The claims for termination and liquidated damages are therefore denied, with court costs assigned under standard statutory rules."
+  },
+  {
+   "dil": "en",
+   "konu": "arastirma_yontemi",
+   "bolum": "yontem",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 48,
+   "metin": "Translating a clinical questionnaire word for word rarely works when care practices differ across countries. After independent forward and backward translations, clinicians, methodologists, and language experts should sit down together to check whether each item makes clinical sense and uses natural phrasing. Expert ratings are then collected to calculate content validity before running a small pilot with actual respondents. Once the wording holds up, confirmatory factor analysis, internal consistency, and test-retest checks in an adequately powered sample confirm that the adapted tool measures what it claims to measure."
+  },
+  {
+   "dil": "en",
+   "konu": "diyabet",
+   "bolum": "tartisma",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 51,
+   "metin": "Like earlier primary care studies, our results suggest that single-session diabetes education rarely changes blood sugar over the long haul unless paired with steady follow-up coaching. Patients who received regular nurse check-in calls stuck much closer to home glucose testing and meal plans over six months. Still, out-of-pocket drug costs and poor access to affordable fresh food tripped up many low-income households. Adjusting medications alone only goes so far; clinics also have to account for the everyday financial and neighborhood barriers patients face outside the exam room."
+  },
+  {
+   "dil": "en",
+   "konu": "halk_sagligi",
+   "bolum": "bulgu_yorumu",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 54,
+   "metin": "Pressure injuries acquired during a hospital stay remain an all-too-common complication, especially among critically ill, immobile, or malnourished patients. When skin over bony areas is deprived of blood flow for hours, tissue breakdown follows quickly. Routine risk scoring, scheduled turning, barrier creams, and pressure-relieving mattresses consistently cut down injury rates across acute wards. Training bedside nurses to spot early non-blanchable redness and record it promptly in the chart allows teams to step in early, sparing patients unnecessary pain and preventing longer hospital stays."
+  },
+  {
+   "dil": "en",
+   "konu": "ceza_hukuku",
+   "bolum": "gerekce",
+   "tur": "ai-temizlenmis",
+   "kaynak_no": 57,
+   "metin": "Criminal negligence requires more than proving someone broke a technical rule; the resulting harm must be reasonably foreseeable and directly tied to that lapse. When several people share a road or workplace, each person is ordinarily entitled to assume others will follow basic safety rules. That assumption ends, however, the moment another actor's error becomes obvious and there is still time to react safely. Rather than judging with the benefit of hindsight after a tragedy, courts have to ask what the defendant could realistically see and prevent in that exact moment."
+  }
+ ]
+}

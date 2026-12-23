@@ -1,0 +1,67 @@
+{
+ "surum": 1,
+ "kaynak": "turnitin-ai-raporu",
+ "ad": "test-2",
+ "dil": "tr",
+ "turnitin_genel_yuzde": 0,
+ "turnitin_yuzde_gizli": false,
+ "kelime": 512,
+ "gercek_etiket": "karisik",
+ "not": "Aynı yapı; alıntılar biçim değişikliği, eşanlamlı değişiklik, yeniden yazım ve çeviri denemeleri içerir.",
+ "paragraflar": [
+  {
+   "metin": "Bölüm 2A. Toplantılarda önce eksik formlar sayıldı, ardından bir sonraki haftanın planı konuşuldu. This is a standardized questionnaire developed by Long and Montouris to assess healthcare professionals' knowledge regarding certain WWE-related issues. Grup üyeleri notlarını ortak bir deftere el yazısıyla geçirmeyi tercih etti.",
+   "kelime": 43,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 2B. Defterin ilk sayfasına kimin hangi gün nöbette olduğunu gösteren bir çizelge yapıştırıldı. we used google forms to collect data; google forms is a tool that allows data collection via a personalized survey; the information is collected and automatically connected to a spreadsheet from which it can be imported to analysis software programs. Çizelgede kırmızı kalemle işaretlenen günler bayram tatiline denk geliyordu.",
+   "kelime": 63,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 2C. Kasım ayının son haftasında yağan karla birlikte iki ziyaret ertelendi. We shared the survey on the internet by posting it in social media groups that are specific to health care workers. Every one of our participants identified themselves as physicians. Ertelenen ziyaretler aralık başında, sabah erken saatlerde tamamlandı.",
+   "kelime": 50,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 2D. Her ziyaretten sonra yolda geçen süre ve bekleme süresi ayrı ayrı yazıldı. Studies of neurologists treating adults have shown shortfalls in care, such as insufficient advice on contraception and on prescribing folic acid; earlier research also found that these specialists lack some knowledge about the sexual and reproductive health of women with epilepsy. Bekleme süresi en uzun olan birim, hastanenin arka girişindeki eski poliklinik binasıydı.",
+   "kelime": 67,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 2E. Poliklinik binasının asansörü uzun süre arızalı kaldığı için merdiven kullanıldı. Çocuk nörologları pek çok ergen ve genç yetişkin epilepsili kadını izlemesine karşın bu hekimlerde bilgi ve uygulama eksikliklerini inceleyen bir çalışma bulunmamaktadır. Bu çalışmanın amacı, çocuk nörologlarının ergen ve genç yetişkin epilepsili kadınlarda cinsel ve üreme sağlığına ilişkin bilgi, tutum ve uygulamalarını araştırmaktır. Merdiven boşluğundaki panoya asılan duyurular da ayrıca fotoğraflandı.",
+   "kelime": 63,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 2F. Fotoğraflar daha sonra tarih sırasına göre numaralanıp bir klasörde toplandı. We conducted an anonymous, online survey of pediatric neurologists [12] hosted over the secure Qualtrics survey platform. Eligible participants included attending physicians, physicians in residency or fellowship training (Kirkpatrick ve ark., 2021), and advanced practitioners in either general child neurology or any subspecialty of child neurology. Klasördeki dosyaların adları gün, ay ve birim kısaltmasından oluşacak biçimde düzenlendi.",
+   "kelime": 69,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 2G. Aralık ortasında bütün notlar tek bir tabloya aktarılarak ilk özet çıkarıldı. We created a scoring system that gives 0 to the incorrect response (including the response “Do not know”) and 1 to the correct response. Özet tablonun son sütununa her gözlem için kısa bir yorum eklendi.",
+   "kelime": 48,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 2H. Yorumların büyük kısmı ulaşım güçlüğü ve randevu saatleriyle ilgiliydi. We distributed the questionnaire on the internet by posting it on social media groups that are specific to healthcare providers. All of our participants identified themselves as doctors. Grup, ocak ayında aynı düzeni sürdürmeye ve notları aylık olarak birleştirmeye karar verdi. Kaynaklar 1. Elnaeim AK, Elnaeim MK, Babiker IB. Knowledge of women issues and epilepsy among doctors in Sudan. Epilepsy Behav. 2018;84:79–82.",
+   "kelime": 73,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "2. Kirkpatrick L, Harrison E, Khalil S, Miller E, Patterson C, Sogawa Y, et al. A survey of child neurologists about reproductive healthcare for adolescent women with epilepsy. Epilepsy Behav. 2021;120:108001.",
+   "kelime": 31,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  }
+ ]
+}

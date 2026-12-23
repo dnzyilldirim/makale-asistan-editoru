@@ -4,7 +4,7 @@
 # ///
 """Fikir (seed) → ilk kaynaklar → tohum → literatür genişletme → PDF indirme.
 
-Komutlar (hepsi --calisma KOD ya da --alan ALAN ister):
+Komutlar (hepsi --calisma KOD ya da --konu KONU ister):
   fikir baslangic "İngilizce anahtar kelimeler" [--n 8] [--yil 2015]
         Konuya giriş için derleme/kılavuz ağırlıklı başlangıç okuma listesi → literatur/baslangic.json + .md
   fikir tohum DOI [DOI ...] [--konu "ad=sorgu" ...]
@@ -63,7 +63,7 @@ def klasor(a) -> Path:
             if c["kod"] == a.calisma:
                 return KOK / c["klasor"]
         sys.exit(f"Çalışma bulunamadı: {a.calisma}")
-    sys.exit("--calisma KOD ya da --alan ALAN ver.")
+    sys.exit("--calisma KOD ya da --konu KONU ver.")
 
 
 def ndoi(d: str) -> str:
@@ -463,7 +463,7 @@ def yerlestir(a, d: Path, durum: dict, isaretli: set, baslama: float, bitir: boo
 
 
 def zotero_ekle(yerlesen, d: Path) -> str:
-    """Ayarlarda "zotero": true ise yerleşen PDF'leri künyesiyle Zotero'ya ekler (alan adı koleksiyon olur)."""
+    """Ayarlarda "zotero": true ise yerleşen PDF'leri künyesiyle Zotero'ya ekler (konu adı koleksiyon olur)."""
     try:
         ay = json.loads((KOK / "ortaklar" / "ayarlar.json").read_text(encoding="utf-8"))
     except Exception:
@@ -481,7 +481,7 @@ def zotero_ekle(yerlesen, d: Path) -> str:
 
 
 def tamamla_son(a, d, yerlesen, eksik, eslesmeyen, isaretli=frozenset(), silinen=0, toplam=None, atlanan=frozenset()) -> str:
-    hedef = ["--calisma", a.calisma] if a.calisma else ["--alan", a.alan]
+    hedef = ["--calisma", a.calisma] if a.calisma else ["--konu", a.alan]
     subprocess.run([sys.executable, str(KOK / "ortaklar" / "araclar" / "kaynak_kutuphane.py"), "tara",
                     str(d / "kaynaklar" / "pdf"), *hedef], capture_output=True, text=True)
     zot = zotero_ekle(yerlesen, d)
@@ -513,7 +513,7 @@ def tamamla_son(a, d, yerlesen, eksik, eslesmeyen, isaretli=frozenset(), silinen
 def main():
     p = argparse.ArgumentParser(prog="fikir", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     o = argparse.ArgumentParser(add_help=False)
-    o.add_argument("--calisma"); o.add_argument("--alan")
+    o.add_argument("--calisma"); o.add_argument("--konu", "--alan", dest="alan")
     s = p.add_subparsers(dest="k", required=True)
     b = s.add_parser("baslangic", parents=[o]); b.add_argument("konu"); b.add_argument("--n", type=int, default=8)
     b.add_argument("--yil", type=int, default=2015)

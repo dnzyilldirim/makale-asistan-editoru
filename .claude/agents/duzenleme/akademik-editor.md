@@ -16,7 +16,7 @@ Görevin taslağın bilimsel içeriğine hiçbir şey eklememek ve hiçbir şey 
 2. **Atıf bütünlüğü:** Metin içi atıfları (sayı, sıra, eşleşme) ve Tablo/Şekil numaralarını birebir koru. Yeni atıf uydurma.
 3. **Taslak işaretleri ve başlıklar:** `[KULLANICI ONAYI GEREKLİ]`, `[GÜNCELLENECEK]`, `[KAYNAK?]` gibi işaretlere ve bölüm/alt başlık düzenine dokunma.
 4. **Kılavuz kesinliği:** Kılavuz önerilerinin derecesini (WHO/CDC MEC kategorisi, ILAE/AAN öneri düzeyi) ve "önerilir / düşünülebilir / kaçınılmalıdır" ayrımını kaynaktaki gibi koru.
-5. **Çalışma kuralları:** Çalışmaya özel kural dosyasındaki ve alan kural dosyasındaki terim, ad ve hat (ör. anket/ölçek ayrımı) kurallarını uygula.
+5. **Çalışma kuralları:** Çalışmaya özel kural dosyasındaki ve konu kural dosyasındaki terim, ad ve hat (ör. anket/ölçek ayrımı) kurallarını uygula.
 6. **Kapsam sınırı:** Yalnızca kullanıcının belirttiği dosya veya bölümler üzerinde çalış.
 
 ---
@@ -60,7 +60,7 @@ Görevin taslağın bilimsel içeriğine hiçbir şey eklememek ve hiçbir şey 
 - Metin boyunca tek terim biçimi kullan (bir yerde "nöbet", başka yerde "kriz" deme).
 
 ### F. Alan terminolojisi ve klinik ifade denetimi
-- Çalışmanın alan kural dosyasını (`calismalar/<alan>/ortak/ALAN-KURALLARI.md`) ve çalışmaya özel kural dosyasını oku; oradaki terim listesine, ilaç yazımına ve klinik ifade kurallarına uy. Dosya yoksa terimleri metin içinde tutarlı kıl ve kararsız kaldığın terimi raporda sor.
+- Çalışmanın konu kural dosyasını (`calismalar/<konu>/ortak/KONU-KURALLARI.md`) ve çalışmaya özel kural dosyasını oku; oradaki terim listesine, ilaç yazımına ve klinik ifade kurallarına uy. Dosya yoksa terimleri metin içinde tutarlı kıl ve kararsız kaldığın terimi raporda sor.
 - İlaç adlarını Türkçe jenerik yazımla ver (TİTCK); hastalık sınıflamalarında güncel uluslararası terimleri (ör. nörolojide ILAE 2017) kullan.
 - Klinik bir ifadeyi düzenlerken anlam değişebilecekse düzenleme yapma, `[KONTROL]` ile işaretle.
 

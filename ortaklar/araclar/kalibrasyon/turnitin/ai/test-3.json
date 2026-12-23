@@ -1,0 +1,43 @@
+{
+ "surum": 1,
+ "kaynak": "turnitin-ai-raporu",
+ "ad": "test-3",
+ "dil": "tr",
+ "turnitin_genel_yuzde": 0,
+ "turnitin_yuzde_gizli": false,
+ "kelime": 485,
+ "gercek_etiket": "karisik",
+ "not": "Aynı yapı; Türk dergileri, Türkçe karakteri sadeleştirilmiş metin ve çok yeni makale alıntıları.",
+ "paragraflar": [
+  {
+   "metin": "Bölüm 3A. Bu bölümde Ankara'daki küçük bir çalışma grubunun kış dönemindeki gözlemleri sıralanıyor. One of the most challenging problems in the daily practice of neurologists is deciding whether to use antiepileptic drugs during pregnancy because of the possible negative effects of epilepsy itself on pregnancy and childbirth, as well as the known teratogenic adverse effects of antiepileptic drugs (AEDs). Gözlem notları her hafta perşembe öğleden sonra kısa bir toplantıda gözden geçirildi.",
+   "kelime": 71,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 3B. Toplantılarda önce eksik formlar sayıldı, ardından bir sonraki haftanın planı konuşuldu. Valproik asit, voltaj-bağımlı Na+ kanalları, GABAerjik inhibisyonun potansiyelizasyonu, glutameterjik eksitasyonun blokajı ile antiepileptik etkisini göstermektedir. Bununla birlikte NMDA reseptörleri inhibe etmesi de diğer etki mekanizma yöntemlerinden biridir. Grup üyeleri notlarını ortak bir deftere el yazısıyla geçirmeyi tercih etti.",
+   "kelime": 51,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 3C. Defterin ilk sayfasına kimin hangi gün nöbette olduğunu gösteren bir çizelge yapıştırıldı. Denek calismalari ve daha sonraki ileriye yonelik calismalar IQ disinda, dikkat ve ogrenme bozukluklari uzerine yogunlasmaya basladi. Prenatal donemde AEI maruz kalan cocuklarda daha sik oranda otizim spektrum bozukluklari (OSB) raporlanmaya basladi. Çizelgede kırmızı kalemle işaretlenen günler bayram tatiline denk geliyordu.",
+   "kelime": 55,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 3D. Kasım ayının son haftasında yağan karla birlikte iki ziyaret ertelendi. After a scoping review to identify subject headings and relevant search terms, and with the support of a subject specialist librarian, we conducted database searches of ASSIA, CINAHL complete, MEDLINE, SCOPUS and the Cochrane library of systematic reviews. Ertelenen ziyaretler aralık başında, sabah erken saatlerde tamamlandı. Bölüm 3E. Her ziyaretten sonra yolda geçen süre ve bekleme süresi ayrı ayrı yazıldı. Women with epilepsy (WWE) often experience fluctuations in seizure frequency and severity across puberty, menstruation, pregnancy, and menopause. Hormonal changes throughout the lifespan can affect neuronal excitability and may require therapy adjustments. Bekleme süresi en uzun olan birim, hastanenin arka girişindeki eski poliklinik binasıydı.",
+   "kelime": 116,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 3F. Poliklinik binasının asansörü uzun süre arızalı kaldığı için merdiven kullanıldı. Gaps in care, including limited contraceptive counseling and folic acid provision, have been demonstrated among adult neurologists. Prior work has demonstrated that adult neurologists have knowledge gaps around SRH for WWE. Merdiven boşluğundaki panoya asılan duyurular da ayrıca fotoğraflandı.",
+   "kelime": 51,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  }
+ ]
+}

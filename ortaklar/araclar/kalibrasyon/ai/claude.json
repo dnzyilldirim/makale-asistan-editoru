@@ -1,0 +1,148 @@
+{
+ "surum": 1,
+ "model": "Claude Opus 5.5",
+ "tarih": "2026-12-22",
+ "not": "Kalibrasyon için yazılmış yapay zekâ metni; kişisel veri yok.",
+ "paragraflar": [
+  {
+   "dil": "tr",
+   "konu": "epilepsi",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Epilepsi, dünya genelinde yaklaşık 50 milyon kişiyi etkileyen ve tekrarlayan nöbetlerle karakterize kronik bir nörolojik hastalıktır. Hastalığın yönetimi yalnızca nöbet kontrolüyle sınırlı kalmamakta; hastaların psikososyal iyilik hâli, üreme sağlığı ve yaşam kalitesi de tedavi sürecinin ayrılmaz bir parçası olarak değerlendirilmektedir. Özellikle doğurganlık çağındaki kadınlarda antinöbet ilaç seçimi, olası teratojenik etkiler ve hormonal etkileşimler nedeniyle özel bir dikkat gerektirmektedir. Bu nedenle, klinisyenlerin güncel kanıtlara dayalı bir yaklaşım benimsemesi büyük önem taşımaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "diyabet",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Çalışmamızın bulguları, tip 2 diyabetli hastalarda düzenli fiziksel aktivitenin glisemik kontrol üzerinde anlamlı bir olumlu etkiye sahip olduğunu göstermektedir. Bu sonuç, literatürdeki benzer çalışmalarla uyumlu olup yaşam tarzı müdahalelerinin farmakolojik tedaviyi tamamlayıcı bir rol üstlendiğini desteklemektedir. Bununla birlikte, katılımcıların egzersiz düzeylerinin öz bildirime dayalı olarak değerlendirilmesi, sonuçların yorumlanmasında dikkate alınması gereken önemli bir sınırlılık olarak öne çıkmaktadır. Gelecekte objektif ölçüm araçlarının kullanıldığı daha geniş örneklemli çalışmalara ihtiyaç duyulmaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "enfeksiyon",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Bu retrospektif kohort çalışmasına Ocak 2019 ile Aralık 2022 tarihleri arasında üçüncü basamak bir hastanenin yoğun bakım ünitesinde takip edilen erişkin hastalar dahil edilmiştir. Hastaların demografik özellikleri, eşlik eden hastalıkları, laboratuvar değerleri ve mikrobiyolojik kültür sonuçları elektronik kayıt sisteminden elde edilmiştir. Çoklu ilaca dirençli bakteri ile kolonizasyon, en az bir klinik örnekte izole edilen dirençli suş varlığı olarak tanımlanmıştır. Verilerin analizinde tanımlayıcı istatistikler ve çok değişkenli lojistik regresyon analizi kullanılmıştır."
+  },
+  {
+   "dil": "tr",
+   "konu": "halk sağlığı",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Sonuç olarak, toplum temelli tarama programlarının yaygınlaştırılması, kronik hastalıkların erken tanısında kritik bir rol oynamaktadır. Birinci basamak sağlık hizmetlerinin güçlendirilmesi, sağlık okuryazarlığının artırılması ve risk gruplarına yönelik hedefli müdahalelerin planlanması, hastalık yükünün azaltılmasına önemli katkılar sağlayacaktır. Bu doğrultuda, sağlık politikalarının kanıta dayalı verilerle desteklenmesi ve sektörler arası iş birliğinin geliştirilmesi önerilmektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "hemşirelik",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Hemşirelik bakımının kalitesi, hasta güvenliği ve tedavi sonuçları üzerinde belirleyici bir etkiye sahiptir. Son yıllarda artan iş yükü, personel eksikliği ve tükenmişlik, hemşirelerin bakım sunma kapasitesini olumsuz yönde etkileyen başlıca faktörler arasında yer almaktadır. Bu durum, yalnızca sağlık çalışanlarının iyilik hâlini değil, aynı zamanda hasta memnuniyetini ve kurumların genel performansını da doğrudan etkilemektedir. Dolayısıyla, hemşirelik iş gücünün desteklenmesine yönelik stratejilerin geliştirilmesi önemli bir gereklilik olarak karşımıza çıkmaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "eczacılık",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Elde edilen bulgular, klinik eczacının multidisipliner ekibe dahil edilmesinin ilaçla ilişkili sorunların belirgin şekilde azalmasına katkı sağladığını ortaya koymaktadır. Özellikle polifarmasi görülen yaşlı hastalarda, ilaç etkileşimlerinin ve uygunsuz dozlamanın erken tespit edilmesi, istenmeyen olayların önlenmesinde kilit bir öneme sahiptir. Bu sonuçlar, klinik eczacılık hizmetlerinin rutin uygulamaya entegre edilmesinin hem hasta güvenliği hem de sağlık harcamaları açısından fayda sağlayabileceğini düşündürmektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "hasta hakları",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Hasta hakları, bireyin sağlık hizmeti alırken sahip olduğu temel hak ve özgürlükleri güvence altına alan hukuki ve etik bir çerçeve sunmaktadır. Aydınlatılmış onam, mahremiyetin korunması ve tedaviyi reddetme hakkı, bu çerçevenin en temel unsurları arasında yer almaktadır. Ülkemizde bu haklar, Hasta Hakları Yönetmeliği başta olmak üzere çeşitli mevzuat düzenlemeleriyle koruma altına alınmıştır. Ancak uygulamada, hem sağlık profesyonellerinin hem de hastaların bu haklar konusundaki farkındalık düzeylerinin yeterli olmadığı görülmektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "ceza hukuku",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Somut olayda, sanığın eyleminin taksirle öldürme suçunu mu yoksa olası kastla öldürme suçunu mu oluşturduğunun belirlenmesi büyük önem arz etmektedir. Olası kastın varlığı için failin neticeyi öngörmesi ve buna rağmen eylemine devam ederek neticeyi kabullenmesi gerekmektedir. Bu bağlamda, sanığın olay anındaki davranışları, olay yerinin özellikleri ve tanık beyanları birlikte değerlendirilmelidir. Aksi hâlde, eksik inceleme ile hüküm kurulması, hukuka aykırılık teşkil edecektir."
+  },
+  {
+   "dil": "tr",
+   "konu": "medeni hukuk",
+   "bolum": "dilekce",
+   "tur": "ai",
+   "metin": "Müvekkil ile davalı arasında akdedilen kira sözleşmesi uyarınca, davalının aylık kira bedelini her ayın ilk beş günü içinde ödemesi gerekmektedir. Ancak davalı, son üç aya ilişkin kira bedellerini ödememiş ve kendisine gönderilen ihtarnameye rağmen borcunu ifa etmemiştir. Bu nedenle, Türk Borçlar Kanunu'nun ilgili hükümleri gereğince kira sözleşmesinin feshine ve taşınmazın tahliyesine karar verilmesi gerekmektedir. Açıklanan nedenlerle, davanın kabulüne karar verilmesini saygılarımızla talep ederiz."
+  },
+  {
+   "dil": "tr",
+   "konu": "araştırma yöntemi",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Araştırmanın örneklemini, belirlenen dahil edilme ölçütlerini karşılayan ve çalışmaya katılmayı gönüllü olarak kabul eden bireyler oluşturmuştur. Veri toplama aracı olarak, literatür taranarak araştırmacılar tarafından hazırlanan sosyodemografik bilgi formu ile geçerlik ve güvenirlik çalışması yapılmış bir ölçek kullanılmıştır. Ölçeğin iç tutarlılığı Cronbach alfa katsayısı ile değerlendirilmiştir. Verilerin normal dağılıma uygunluğu Kolmogorov-Smirnov testi ile incelenmiş ve istatistiksel anlamlılık düzeyi p<0,05 olarak kabul edilmiştir."
+  },
+  {
+   "dil": "en",
+   "konu": "epilepsy",
+   "bolum": "introduction",
+   "tur": "ai",
+   "metin": "Epilepsy is a chronic neurological disorder characterized by recurrent, unprovoked seizures, affecting approximately 50 million people worldwide. Beyond seizure control, the management of epilepsy encompasses a broad range of considerations, including psychosocial well-being, reproductive health, and overall quality of life. In women of childbearing age, the selection of antiseizure medications requires particular attention due to potential teratogenic effects and bidirectional interactions with hormonal contraceptives. Consequently, a comprehensive, evidence-based approach is essential to optimize outcomes for this vulnerable population."
+  },
+  {
+   "dil": "en",
+   "konu": "diabetes",
+   "bolum": "discussion",
+   "tur": "ai",
+   "metin": "Our findings demonstrate that structured physical activity programs are associated with significant improvements in glycemic control among patients with type 2 diabetes. These results are consistent with previous studies and further support the role of lifestyle interventions as a valuable complement to pharmacological therapy. However, it is important to acknowledge that physical activity levels were assessed through self-report, which may introduce recall bias. Future research employing objective measurement tools and larger, more diverse samples is warranted to confirm these observations."
+  },
+  {
+   "dil": "en",
+   "konu": "infection",
+   "bolum": "methods",
+   "tur": "ai",
+   "metin": "This retrospective cohort study included adult patients admitted to the intensive care unit of a tertiary care hospital between January 2019 and December 2022. Demographic characteristics, comorbidities, laboratory parameters, and microbiological culture results were extracted from the electronic health record system. Colonization with multidrug-resistant organisms was defined as the isolation of a resistant strain from at least one clinical specimen. Descriptive statistics and multivariable logistic regression analyses were performed to identify independent risk factors."
+  },
+  {
+   "dil": "en",
+   "konu": "public health",
+   "bolum": "conclusion",
+   "tur": "ai",
+   "metin": "In conclusion, expanding community-based screening programs plays a pivotal role in the early detection of chronic diseases. Strengthening primary healthcare services, improving health literacy, and implementing targeted interventions for high-risk groups can substantially reduce the overall burden of disease. Therefore, it is recommended that health policies be informed by robust evidence and that intersectoral collaboration be actively promoted to ensure sustainable improvements in population health."
+  },
+  {
+   "dil": "en",
+   "konu": "nursing",
+   "bolum": "introduction",
+   "tur": "ai",
+   "metin": "The quality of nursing care has a profound impact on patient safety and clinical outcomes. In recent years, increasing workloads, staffing shortages, and professional burnout have emerged as major factors that undermine nurses' capacity to deliver high-quality care. These challenges not only affect the well-being of healthcare professionals but also directly influence patient satisfaction and the overall performance of healthcare institutions. It is therefore crucial to develop effective strategies that support and sustain the nursing workforce."
+  },
+  {
+   "dil": "en",
+   "konu": "pharmacy",
+   "bolum": "discussion",
+   "tur": "ai",
+   "metin": "The present findings indicate that integrating a clinical pharmacist into the multidisciplinary team contributes to a marked reduction in medication-related problems. In particular, among elderly patients with polypharmacy, the early identification of drug interactions and inappropriate dosing is of critical importance for preventing adverse events. These results suggest that incorporating clinical pharmacy services into routine practice may yield meaningful benefits in terms of both patient safety and healthcare costs."
+  },
+  {
+   "dil": "en",
+   "konu": "patient rights",
+   "bolum": "introduction",
+   "tur": "ai",
+   "metin": "Patient rights constitute a legal and ethical framework that safeguards the fundamental rights and freedoms of individuals receiving healthcare. Informed consent, confidentiality, and the right to refuse treatment represent the core components of this framework. While numerous national and international instruments have codified these rights, their practical implementation often remains inconsistent. Studies have shown that awareness of patient rights among both healthcare professionals and patients is frequently insufficient, highlighting the need for targeted educational initiatives."
+  },
+  {
+   "dil": "en",
+   "konu": "criminal law",
+   "bolum": "discussion",
+   "tur": "ai",
+   "metin": "In the present case, determining whether the defendant's conduct constitutes negligent homicide or homicide with conditional intent is of paramount importance. Conditional intent requires that the perpetrator foresaw the possible outcome and nevertheless continued the conduct, thereby accepting the result. In this context, the defendant's behavior at the time of the incident, the characteristics of the scene, and witness testimony must be evaluated together. Otherwise, rendering a judgment based on an incomplete examination would constitute a violation of the law."
+  },
+  {
+   "dil": "en",
+   "konu": "civil law",
+   "bolum": "petition",
+   "tur": "ai",
+   "metin": "Pursuant to the lease agreement concluded between our client and the defendant, the defendant was obligated to pay the monthly rent within the first five days of each month. However, the defendant has failed to pay the rent for the last three months and has not fulfilled this obligation despite the formal notice served upon them. Accordingly, under the relevant provisions of the applicable law, the termination of the lease agreement and the eviction of the premises must be ordered. For the reasons set forth above, we respectfully request that the claim be granted."
+  },
+  {
+   "dil": "en",
+   "konu": "research methods",
+   "bolum": "methods",
+   "tur": "ai",
+   "metin": "The study sample consisted of individuals who met the predefined inclusion criteria and voluntarily agreed to participate. Data were collected using a sociodemographic questionnaire developed by the researchers based on a review of the literature, together with a previously validated scale. The internal consistency of the scale was assessed using Cronbach's alpha coefficient. The normality of the data distribution was examined with the Kolmogorov-Smirnov test, and the level of statistical significance was set at p<0.05."
+  }
+ ]
+}

@@ -13,7 +13,7 @@ Claude'a yalnızca tek satırlık sonuçlar döner; tam JSON hiçbir zaman ekran
   zotero ekle DOI [--pdf DOSYA] [--koleksiyon AD]
                                        Tek kaynağı ekler (varsa koleksiyon/PDF tamamlanır); fikir aracı bunu otomatik çağırır
 
-Koleksiyon verilmezse dosya yolundaki alan adı (calismalar/<alan>/...) kullanılır; yoksa oluşturulur.
+Koleksiyon verilmezse dosya yolundaki konu adı (calismalar/<konu>/...) kullanılır; yoksa oluşturulur.
 Otomatik ekleme `ortaklar/ayarlar.json` içindeki "zotero": true ile açılır.
 
 Zotero programı açık olmalı. Kurulum yoksa: ortaklar/ide-araclari/BENIOKU.md (Zotero bölümü).

@@ -13,8 +13,8 @@ Makale **Türkçe** yazılır; bulgular ve kartlar da Türkçe yazılır. Kaynak
 | `gemini-ajanlar/` | Gemini → Claude | Gemini'nin kullandığı ajan, skill ve MCP tanımları; Claude bunları kendi tarafına kurar. |
 
 ## İş bölümü
-- **Gemini:** NotebookLM'deki kaynakları okur; kaynak kartı çıkarır, makaledeki iddiaları kaynaklara karşı doğrular, eksik/yanlış atıfları bulur. `calismalar/<alan>/ortak/bolumler/` dosyalarını kendisi düzenlemez; gerekirse Claude'u `claude -p` ile çağırır.
-- **Claude:** `calismalar/<alan>/ortak/bolumler/` metnini yazar ve düzenler, `ortaklar/araclar/kontrol` ile denetler, istatistik analizlerini (`calismalar/<alan>/ortak/analiz/`) yürütür, kaynakçayı tutar.
+- **Gemini:** NotebookLM'deki kaynakları okur; kaynak kartı çıkarır, makaledeki iddiaları kaynaklara karşı doğrular, eksik/yanlış atıfları bulur. `calismalar/<konu>/ortak/bolumler/` dosyalarını kendisi düzenlemez; gerekirse Claude'u `claude -p` ile çağırır.
+- **Claude:** `calismalar/<konu>/ortak/bolumler/` metnini yazar ve düzenler, `ortaklar/araclar/kontrol` ile denetler, istatistik analizlerini (`calismalar/<konu>/ortak/analiz/`) yürütür, kaynakçayı tutar.
 
 ## Bulgu biçimi
 ```
@@ -26,7 +26,7 @@ Makale **Türkçe** yazılır; bulgular ve kartlar da Türkçe yazılır. Kaynak
 ```
 
 ## Kaynak kartı biçimi (iki kademe — token tasarrufu)
-**Ön kart** (her yeni aday için; yalnızca özet/abstract'tan, tam metin AÇILMAZ). `calismalar/<alan>/ortak/kaynaklar/indeks.md` tablosuna tek satır:
+**Ön kart** (her yeni aday için; yalnızca özet/abstract'tan, tam metin AÇILMAZ). `calismalar/<konu>/ortak/kaynaklar/indeks.md` tablosuna tek satır:
 ```
 | K-xx | İlk yazar Yıl, Dergi — kısa başlık | tür | kelime | NotebookLM ID / DOI |
 ```

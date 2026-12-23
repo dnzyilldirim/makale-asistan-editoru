@@ -8,6 +8,7 @@ import argparse
 _ap = argparse.ArgumentParser(description="Asistanı paketler. --calisma ile seçilen çalışmalar da (kendi bilgisayarına taşımak için) eklenir.")
 _ap.add_argument("hedef", nargs="?")
 _ap.add_argument("--calisma", nargs="+", default=[], metavar="KOD", help="pakete eklenecek çalışma kod(lar)ı (kişisel veri: yalnız kendi bilgisayarına)")
+_ap.add_argument("--veri", action="store_true", help="--calisma ile: çalışmanın ham veri klasörünü (veri/) de ekle — varsayılan: eklenmez (hasta verisi)")
 _ap.add_argument("--yalniz", action="store_true", help="--calisma ile: asistan olmadan yalnız çalışma paketi (editörü kurulu bilgisayarda 'calisma ice-aktar' ile açılır)")
 _arg = _ap.parse_args()
 if _arg.yalniz and not _arg.calisma:
@@ -30,13 +31,14 @@ def calisma_dosyalari():
             klasorler.add(k.parent / "ortak")
     for k in sorted(klasorler):
         for f in sorted(k.rglob("*")):
-            if f.is_file() and not (set(f.relative_to(KOK).parts) & HARIC_KLASOR) and not HARIC_DOSYA.search(f.name):
+            if f.is_file() and not f.is_symlink() and not (set(f.relative_to(KOK).parts) & HARIC_KLASOR) and not any(x.startswith("ruflo") for x in f.relative_to(KOK).parts) and not HARIC_DOSYA.search(f.name) \
+                    and (_arg.veri or "veri" not in f.relative_to(k).parts[:1]):
                 yield f
 
 DAHIL = ["AGENTS.md", "pyproject.toml", "uv.lock", ".claude/agents", ".claude/skills", ".agents",
          "ortaklar/araclar", "ortaklar/rehber", "ortaklar/ide-araclari", "ortaklar/handoff/README.md"]
-HARIC_KLASOR = {"gelistirici", "__pycache__", ".venv", "kdt-apy", "anydoc", "pdf-inspector", ".git", "node_modules"}
-HARIC_DOSYA = re.compile(r"(^\.env|\.pyc$|\.DS_Store$|settings\.local\.json$|token|secret|credential.*\.json$)", re.I)
+HARIC_KLASOR = {"gelistirici", "__pycache__", ".venv", "kdt-apy", "anydoc", "pdf-inspector", ".git", "node_modules", ".ruflo", ".claude-flow", ".swarm", "akislar", ".onbellek"}
+HARIC_DOSYA = re.compile(r"(^\.env|^coklu\.json$|^dersler\.jsonl$|\.pyc$|\.DS_Store$|settings\.local\.json$|token|secret|credential.*\.json$)", re.I)
 _ek = KOK / "gelistirici" / "uyari.txt"  # kişisel uyarı kalıpları yalnız geliştiricide (pakete/depoya girmez)
 _kaliplar = [r"/Users/[^/\s]+", r"C:\\Users\\[^\\\s]+"] + ([l.strip() for l in _ek.read_text().splitlines() if l.strip()] if _ek.exists() else [])
 UYARI = re.compile("|".join(_kaliplar), re.I)
@@ -48,7 +50,7 @@ def dosyalar():
             yield p
         elif p.is_dir():
             for f in sorted(p.rglob("*")):
-                if f.is_file() and not (set(f.relative_to(KOK).parts) & HARIC_KLASOR) and not HARIC_DOSYA.search(f.name):
+                if f.is_file() and not f.is_symlink() and not (set(f.relative_to(KOK).parts) & HARIC_KLASOR) and not any(x.startswith("ruflo") for x in f.relative_to(KOK).parts) and not HARIC_DOSYA.search(f.name):
                     yield f
 
 ayar = {"ilk_kurulum_tamam": False, "gemini_birlikte_calisma": False, "notebooklm": False,

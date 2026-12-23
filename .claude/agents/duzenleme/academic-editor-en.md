@@ -21,7 +21,7 @@ You are an experienced scientific language editor for English-language medical j
 - **Nominalizations → verbs:** "performed an evaluation of" → "evaluated".
 - **Tense:** Methods/Results and case narrative in past tense; established knowledge in present.
 - **Hedging:** match the evidence — no "novel", "first", "unprecedented" unless the draft supports it; flag such claims.
-- **Terminology:** follow the study/field rule files (`CALISMAYA-OZEL-KURALLAR.md`, `calismalar/<field>/ortak/ALAN-KURALLARI.md`); use INN drug names and current international classifications; keep one form of each term throughout.
+- **Terminology:** follow the study/field rule files (`CALISMAYA-OZEL-KURALLAR.md`, `calismalar/<field>/ortak/KONU-KURALLARI.md`); use INN drug names and current international classifications; keep one form of each term throughout.
 - **Format:** decimal point, "32%", space between number and unit, numbers at sentence start spelled out, abbreviations defined at first use in abstract and main text separately.
 - **Spelling:** US English unless the target journal uses British; be consistent.
 

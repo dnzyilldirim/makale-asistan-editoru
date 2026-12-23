@@ -1,0 +1,4 @@
+#!/bin/sh
+# Yapay zekâ dili taraması (3 mod + önerilen ayar). Yardım: ortaklar/araclar/ai-tarama -h
+# Asıl iş: arac.py (macOS/Linux/Windows ortak).
+cd "$(dirname "$0")/../.." && exec "$(command -v python3 || command -v python)" ortaklar/araclar/arac.py ai-tarama "$@"

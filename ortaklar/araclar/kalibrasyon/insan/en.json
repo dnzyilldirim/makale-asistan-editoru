@@ -1,0 +1,555 @@
+{
+ "surum": 1,
+ "dil": "en",
+ "etiket": "insan",
+ "not": "2015–2021, CC-BY; ChatGPT öncesi insan yazımı",
+ "makaleler": [
+  {
+   "id": "W2986973468",
+   "baslik": "Medical Cannabis for Older Patients—Treatment Protocol and Initial Results",
+   "yil": 2019,
+   "yazarlar": "Ran Abuhasira, Addie Ron, Inbal Sikorin",
+   "doi": "https://doi.org/10.3390/jcm8111819",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "disorders, and post-traumatic stress disorder. It should be noted that for chronic neuropathic pain, despite initiation of treatment with CBD-predominant chemovars, THC is sometimes added slowly to increase analgesia. The common therapeutic doses for most indications are 5–30 mg of THC and CBD per day divided to two-three doses, depending on the indication, the symptoms, and the current medication regimen. We usually start with 5 mg of THC and CBD a day divided into three doses (approximately 1.7 mg in a single dose) with an upward titration of 5 mg every three days (Figure 3). CBD- predominant chemovars are added to THC therapy since CBD can balance the psychoactive adverse effect of THC, especially during the daytime. Slow upward dose titration of THC may promote tolerance of psychoactive adverse effects. THC can cause a euphoric effect, but reaching this effect is not required for symptom control. In cases that we choose to use a CBD-predominant chemovar only, the dosing also starts with 5 mg CBD a day divided into three doses, but the therapeutic dose might be higher eventually."
+   ]
+  },
+  {
+   "id": "W2909166797",
+   "baslik": "Developing Mobile Tracking Applications for Patient Treatment",
+   "yil": 2019,
+   "yazarlar": "Hussain Mohammad Abu-Dalbouh",
+   "doi": "https://doi.org/10.5539/cis.v12n1p12",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "View history patient state enables the doctor to see all patient conditions (state) that was recorded in the patient file. It shows the three patient states, the doctor can check these entered states using first and last buttons. 4. Result and Discussion In the user experiments of the m-TOPP system, we asked 30 responders (8 doctors and 22 nurses) to use and discover the m-TOPP system for several minutes and evaluate it. All the responders were Doctors and Nurses belonging to the targeted hospital, the scope of this study. All variables were measured using 5- points Likert scale (Strongly Disagree, Disagree, Natural, Agree and Strongly Agree). From the study, the descriptive statistics for the highest items in Table 1. The charts below detail of these 3 highest items."
+   ]
+  },
+  {
+   "id": "W2520594445",
+   "baslik": "Automatic liver tumor segmentation on computed tomography for patient treatment planning and monitoring",
+   "yil": 2016,
+   "yazarlar": "Mehrdad Moghbel, Syamsiah Mashohor, Rozi Mahmud",
+   "doi": "https://doi.org/10.17179/excli2016-402",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Image preprocessing A 3×3 Median filter is utilized for smoothing the images as shown in Figure 3. The main reason of using the Median filter- ing for the preprocessing step of this algo- rithm is because Median filtering retains the edge information within the image where Mean filters and Gaussian filters tend to blur the edges in the image. This is because the Median filter does not create new unrealistic pixel values in the case of the filtering win- dow laying over an edge.",
+    "Where represents the member- ship function matrix, the distance between and cluster center is represented by the matric , number of clusters is repre- sented by C, the number of data points in search space is denoted as N and M repre- sents fitness degree where . Equation (1) can be solved by converting to an unconstraint problem by Lagrange mul- tiplier. Membership degree and cluster cen- ters are calculated using an alternate calcula- tion cycle as they cannot be calculated simul- taneously. Convergence is achieved by alter- natively fixing the classes and calculating the membership function, followed by calculat- ing the cluster centers by fixing the member- ship function. Algorithm 1 represents the pseudo code for FCM.",
+    "Cuckoo search based optimization Inspired by reproduction strategies of cuckoo birds, cuckoo search optimization was proposed by (Yang and Deb, 2010). Cuckoo lays egg on other bird’s nest, based on this observation the following rules were proposed (Yang and Deb, 2010): 1) Choosing a random nest, each bird lays one egg representing a set of so- lutions for the optimized problem. 2) With a fixed number of nests, there is a probability that the host might dis- cover and discard the egg. 3) The nests containing the best solu- tions (egg) will be carried to the next iteration (new generation). Levy flight (modeled after bird flight) is used in generating new solutions in cuckoo search, given by:"
+   ]
+  },
+  {
+   "id": "W2760600530",
+   "baslik": "An Effective Patient Treatment Plan Recommendation with Predicted Treatment Time Using Hadoop",
+   "yil": 2017,
+   "yazarlar": "A. Haripriya, Ajitesh Kumar",
+   "doi": "https://doi.org/10.26438/ijcse/v5i8.155158",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Implementation: Implementation deals with system layout that explaining the arrangement, units, interfaces, and features of a system to reach specific needs. In this project we are designing a Queuing advice framework for patients to reduce their wait times at clinics. To achieve the indicated work, PTTP mechanism is implemented using Hadoop storage. Different interfaces designed to serve the required input to the implementing algorithm and obtain the treatment schedule as output for patients. A. Admin module: Admin is a permitted character to the system who manages queue for the hospital. Admin can add the trained data set as input to the PTTP program such as patient age, gender, undergoing tests. This trained information firstly must be gathered and stored through hadoop in manual way by the admin before execution of the algorithm.",
+    "Figure 4. Patient Details B. PTTP process module: From the input data, which is inserted by the admin, patient assigned treatments will be considered. The accurate waiting times are calculated by processing the trained data set entered as input and the previous patient treatment times along with the current registered patient information on the current queue line. Based on the priority over the treatments, and the average treatment time and the gender of the patient, new treatment slot will be recommended with appropriate wait time.",
+    "Furthermore, the more medication activities are required for every individual is 2, the common delay time of an individual is almost 18 minutes in the absences of QR, while 16 minutes by the presence of QR. If there is a need of six medication activities it is about 76 minutes for the first case, while 53 minutes for the second case."
+   ]
+  },
+  {
+   "id": "W3134180127",
+   "baslik": "Exploratory Study of Some Machine Learning Techniques to Classify the Patient Treatment",
+   "yil": 2021,
+   "yazarlar": "Mujiono Sadikin, Ida Nurhaida, Ria Puspita",
+   "doi": "https://doi.org/10.14569/ijacsa.2021.0120248",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "(1) where: TP : True Positive TN : True Negative FP : False Positive FN : False Negative The objective of the classification scenario is to achieve good quality performance of both classes. Therefore, the individual measures of both negative and positive classes are combined. The weakness of the accuracy parameters is none of them is adequate by itself. That’s why we also use the other measure which is the common approach to unify those measures and produce an evaluation criterion such as the Receiver Operating Characteristic (ROC) graphic. ROC graphic represents the visualization of the trade-off between the benefits (TPrate) and costs (FPrate). The Area Under the ROC Curve (AUC) corresponds to the probability used in identifying the noise in the two stimuli [43]. Formula (2) presents the computation of AUC measure."
+   ]
+  },
+  {
+   "id": "W2190198714",
+   "baslik": "A Clinical Study of Suppurative Keratitis",
+   "yil": 2015,
+   "yazarlar": "Suresha Anepla Rajappa, Jacob Shaji",
+   "doi": null,
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "2. Materials and methods The present study was a randomized prospective study involving 100 patients of microbial keratitis of all ages and both sexeswho attended the ophthalmology OPD and were admitted to the hospital attached to JJM Medical College, between March 2014 to January 2015.Patients with suspected or confirmed viral keratitis and other keratitis were excluded from this study. A detailed case report was taken with special reference to age of the patient, cause of injury, history of prior treatment and history suggestive of a source of infection in the",
+    "5. Conclusion Suppurative keratitis most often occurs after a superficial corneal trauma with vegetative or organic materials. Fungal ulcers are more common than bacterial ulcers. Microbiological investigations should be performed whenever possible, however where facilities are not available, a rapid presumptive diagnosis of suppurative keratitis may be possible by a knowledge of the local aetiology with in a region and by assessing common clinical characteristics. Most community acquired suppurative ulcers resolve with appropriate treatment. Delay in diagnosis probably contributes to poorer outcome from therapeutic measures. These findings have important public health implications for the treatment, rapid referral, diagnosis, and prevention of corneal ulceration in the developing world."
+   ]
+  },
+  {
+   "id": "W2765187296",
+   "baslik": "CLINICAL STUDY ON HYPONATRAEMIA.",
+   "yil": 2017,
+   "yazarlar": "P. Srikanth, g Jayaraju, Akula. Srinivas",
+   "doi": "https://doi.org/10.21474/ijar01/5379",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "The patient with CNS Symptom were treated with intravenous 3% saline infusion to raise their serum sodium levels by 0.5 m.mol/L per hour to maximum of 12 m.mol/L increase in serum per day. Patients who did not have any CNS symptom were treated with intravenous hypertonic saline or oral correction with salt supplementation. Central pontinemyelinoss is described as a rare complication of treatment of hyponatremia but recent data has (leave) shown that the rate of correction has little of with the 3,4,5 development of central pontinemyelinoss.",
+    "130 m.eq/L assuming that total body water compises 50% of total body weight 1 m/kg of 3 % sodium chloride will raise the plasma sodium by 1 meq/L. In male’s mortality is higher 28% when compared with female (10%) may be related to age related brain atrophy. On the basis of the results it appears that physical factors may be more dominat factor of the two in ensuring brain survival during hyponatremia in elderly female subjects. Many studies show a higher mortability in the elderly patient with sever hyponatremia in 30% to 48% in our study the mortability is 26% and causes of death were coronary artery diseases, cerebro vascular accidents, sever sepsis and progressive renal failure. (6)",
+    "In our study the commnest cause of the hyponatremia was due to SIADH 32% followed by drugs 22% then rental salt wasting and Gastrointestinal loses. Most important factor is drug induced as VII JNC recommended diuretics as front line drug for treatment of hypertension a word of caution should be maintained while prescribing duties to the patients especially elderly patients. (7)"
+   ]
+  },
+  {
+   "id": "W3131000955",
+   "baslik": "Work Methods for Nursing Care Delivery",
+   "yil": 2021,
+   "yazarlar": "Pedro Parreira, Paulo Santos‐Costa, Manoel Neri",
+   "doi": "https://doi.org/10.3390/ijerph18042088",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Figure 1. A historical perspective of management and nursing theories. The concept of organization, including its identity, limits, or roles, has undergone profound changes, impacting how its stakeholders are organized. These transformations have also influenced the methods of organization, planning, and control of the nursing care process. From a purely historical viewpoint, the work methods evolved according to economic issues in the 1930s, political issues in the 1940s and 1950s (World War II and immediate post-war), and emerging social considerations such as the humanist aspect in Figure 1. A historical perspective of management and nursing theories.",
+    "4.1.3. Critical and Comparative Analysis of Nursing Work Methods There are four nursing work methods identified: functional nursing, individual, team nursing, and primary nursing. Although conceptually, the task-oriented work methods do not show similarities with the person-centered methods, it is still possible to represent their key aspects in a single table, distinguishing them in terms of complexity of care de- livery (Figure 7)."
+   ]
+  },
+  {
+   "id": "W2617838610",
+   "baslik": "The importance of empathy in health and nursing care",
+   "yil": 2017,
+   "yazarlar": "Raquel Terezam, Jéssica Reis-Queiroz, Luíza Akiko Komura Hoga",
+   "doi": "https://doi.org/10.1590/0034-7167-2016-0032",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Rev Bras Enferm [Internet]. 2017 mai-jun;70(3):669-70. 670 The importance of empathy in health and nursing careTerezam R, Reis-Queiroz J, Hoga LAK. is prudent that practitioners seek professional help, and also try to recognize themselves as vulnerable people and forgive themselves. The reading of this book encourages health professionals, es- pecially nursing professionals, to reflect on the nursing practice in today’s world, full of difficulties. It shows the need for health professionals being empathic with themselves in order to offer effective care filled with an empathic attitude. The search for empathic care must be constant, and the book author presents the necessary tools to put this ideal into practice. The set of data reported in this review serves as an incentive for the com- plete reading of Stephany’s work. The professional who reads this book will surely have a qualitative leap for more empathic health care and in the daily contact with people. ACKNOWLEDGEMENTS We thank Kathleen Stephany for authorizing this review. REFERENCES 1. Stephany K. Cultivating empathy: inspiring health professionals to communicate more effectively. Sharjah: Bentham Science Publishers; 2014. 194 p. 2. Baron-Cohen S. The science of evil: on empathy and the origins of cruelty. New York: Basic Books; 2011. 272 p."
+   ]
+  },
+  {
+   "id": "W3158525120",
+   "baslik": "Nursing care for patient in post operatory heart surgery in the Intensive Care Unit",
+   "yil": 2021,
+   "yazarlar": "Ariele Priebe Reisdorfer, Sandra Maria Cezar Leal, Joel Rolim Mancia",
+   "doi": "https://doi.org/10.1590/0034-7167-2020-0163",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "3 Rev Bras Enferm. 2021;74(2): e20200163 8of Nursing care for patient in postoperatory heart surgery in the Intensive Care Unit Reisdorfer AP, Leal SMC, Mancia JR. Data source The participants were 27 nursing staff professionals (9 nurses and 18 nursing technicians) who provide care to the patient in the postoperative heart surgery period, which was selected for convenience and personally invited to be part of the study. The number of participants was defined by data saturation(14). Inclu- sion criteria were: to be a nurse or a nurse technician provides care for the patient in the heart surgery postoperative period in the ICU under study; and being a nurse who works in the ICU on weekend shifts, time off, during health care nurses sick leave and vacation. The exclusion criteria was professionals who were on sick leave or vacation during the data collection period."
+   ]
+  },
+  {
+   "id": "W2006114453",
+   "baslik": "Natural Light in Civic Spaces: A study of the Law Court of Antwerp, Belgium",
+   "yil": 2015,
+   "yazarlar": "Zohreh Soleimani",
+   "doi": "https://doi.org/10.5539/jsd.v8n1p242",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "4. Applied Day Lighting Strategies An applicable day lighting strategy should be formulated of simple solutions such as louvers, light-shelves, fixed overhangs and then adaptable dynamic elements such as blinds, movable lamellae, holographic optical elements if adjusting natural light's quantities, distribution and penetration is required. In case of, the law court of Antwerp, only simple elements like siting, form, window, atrium and roof light are implemented. 4.1 Building Orientation and Form Figure 4 shows the sun path diagram for 51°N (Antwerp) latitude and the outlined building in the overall orientation of Northwest to the Southeast. With regard to this diagram, except the narrower sides (Northwest and Southeast), the other sides deliver more or less sun rays all over the year,which shows such an orientation is efficient for this latitude.",
+    "4.2 Windows and Solar Shading Design Typical vertical windows with 1.64 m height are used for providing view and day lighting. The window head height is 2.64m with only 30cm distance from the ceilings. As the result, great vertical sky components enter the rooms for the great visible sky angle, which can result in glare. Avoiding the glare issue, as figure 5 shows horizontal brise soleil is applied as a shading device. However, sufficient day light can penetrate into space up to twice the window’s height. So in this case without the brise soleil half of the rooms is lit naturally while half of the other is within the non sky line(1.64windows height*2>6.25 rooms depth/2). But as soon as the horizontal brise soleil is installed, the entrance of natural light is hindered significantly. Therefore, distribution of day light decreases seriously throughout the rooms, which might evoke artificial lighting demand. Avoiding this problem the applied brise soleil could be replaced with light shelves, which allows day light penetration into the space's depth.",
+    "4.3 Atria One of the remarkable features of this building is the main atrium located at the center of the complex as a public gathering hall and transparent connection between city center and suburb. This hall is the connecting point of the 6 wings, which makes access to all parts of the Law court as well. The crystalline roof is consisting of high performance glaze and 16 triangular stainless-steel, which add up the glazes together. As a North latitude (51°), the atrium should be designed quite wide to provide a greater sky angle for capturing higher sky components, which is considered appropriately in this complex. Table 2 shows the room index of the atrium and its relative sky components at the center of its floor, which are 0.8 and 47% respectively."
+   ]
+  },
+  {
+   "id": "W2528992730",
+   "baslik": "A Syntactic and Pragmatic Analysis of Cross-Examination in Ghanaian Law Courts",
+   "yil": 2016,
+   "yazarlar": "Cynthia Logogye",
+   "doi": null,
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Demonstratives Beginning Questions 19 This woman, sitting here, is the same woman you presented tirinsah (customary drinks) for her hand in marriage in the year 1999. (D.C.1, 26-2-15) Imperatives 32 Will you tell the court the position you hold in the family? (L. C 2, 5- 3-2015) Wh Questions 5 Who keeps the key to the stool room? (St. C. 2-2-2015) Total 200 Based on the frequencies revealed in the data as a whole, some interesting statements can be made on the occurrence of the question types in the cross-examination cases. As we can see from the table, there are significant frequency differences in the use of these question forms. While leading questions appear to be the most frequently used forms in cross-examination, accounting for 96 times of the total occurrences, the ‘wh’ question type has the least occurrence, appearing only 5 times in the data. This unequal representation has certain implications which are looked at in more detail as follows:",
+    "4.4 Demonstratives beginning questions The use of demonstrative adjectives also abound in the data; this , these , those This land you described , do you have any document regarding the land to show you are the owner? (L.C. 1, 15- 2-2015) These leaders you mentioned,…were they the first settlers? (L. C. 2, 17-2-2015) This woman, sitting here, is the same woman you presented tirinsah (customary drinks) for her hand in marriage in the year 1999. (D.C.1, 26-2-15) We see the above examples from the data as transliteration based on the linguistic background of the cross- examiners. Most Ghanaian language speakers prefix their utterances with demonstratives when they believe they have the facts concerning the issues at stake. When this syntactic structure is adopted, the expectation of the cross-examiner is that the witness will admit a fact helpful to the cross- examining lawyer. From the enquiries above the lawyers try to cause the opposing witnesses to affirm their theme lines and require a “yes” or “no” answers to such theme lines.",
+    "29 of the case through persuasion and not intimidation. Finally, it was experiential that cultural influence played a major role in the study. Instances noted were the use of demonstratives to start the interrogatives ( These your ancestors, did they have any leader?) . This deviates from normal question types and we see such instances as cases of transliteration based on the linguistic background of the cross-examiners."
+   ]
+  },
+  {
+   "id": "W2969656749",
+   "baslik": "EFFECT OF INNOVATION STRATEGY ON THE ORGANIZATIONAL PERFORMANCE IN MOMBASA LAW COURTS, KENYA",
+   "yil": 2019,
+   "yazarlar": "CHRISTINE A. KANYANGI, Lucy Gichinga",
+   "doi": "https://doi.org/10.61426/sjbcm.v6i3.1334",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Page: - 526 - Information and communication technology is key in establishing efficient and effective institutions. To this extent, the Judiciary should adopt ICT as an enabler of justice to facilitate faster trials and enhance administrative functions with respect to financial innovations. Technical Innovations There was also need to establish how technical innovations affect organizational performance in Mombasa Law courts. Table 4: Technical Innovations Mean Std. Deviation Service innovations as innovations in the judiciary are long overdue although judiciary is rigid in nature. 4.58 0.495 Technological innovation for businesses as well as public sector notably the courts helps in adding value and attaining strategic objectives 4.08 0.814 Courts require recurring technological innovation to continuously retain their competitiveness in dispensing justice fast and be able to face new challenges 4.19 1.481 In Kenya for the law to properly adjudicate discovery disputes it has been suggested that ‘the law catch up with the technology’ 4.58 0.495"
+   ]
+  },
+  {
+   "id": "W3133440344",
+   "baslik": "INFLUENCE OF INVENTORY MANAGEMENT PRACTICES ON PROCUREMENT PERFORMANCE OF JUDICIARY; A CASE OF LAW COURTS IN KAKAMEGA COUNTY",
+   "yil": 2021,
+   "yazarlar": "FREDRICK KIGADA NYAWANGA, DR. HESBON N. OTINGA",
+   "doi": "https://doi.org/10.61426/sjbcm.v8i1.1920",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Independent variables Dependent Variable Figure 1: Conceptual Framework Just in Time  Production on demand  Eliminate non-value added costs  Increased quality Vendor-Managed-Inventory  Reduction in number of expired items  Efficient delivery process  Reduction in stock-out incidents  Reduction in inventory management costs Economic Order Quantity  Optimal Re-order quantity  Frequency of stock replenishment  Order Quantity  Costs associated with inventory (Holding, cost of ordering)",
+    "From Table 3, slight majority of the sampled respondents (48.4%) agreed that the Judiciary orders inventory when current inventory level has reached a certain defined level while 6.5% strongly agreed. However, 30.6% of the respondents were undecided whether the Judiciary orders inventory when current inventory level has reached a certain defined level. The results further revealed that 32.3% of the respondents strongly agreed that the Judiciary maintains that level of inventory that minimizes the total inventory holding costs and further 24.2% agreed on the same. However, 33.9% of the respondents were undecided whether the Judiciary maintains that level of inventory that minimizes the total inventory holding costs. In regard to the Judiciary orders amounts of inventory that minimizes the total ordering costs, 43.5% agreed and 6.5% strongly agreed on the same. However, 32.3% of the respondents were undecided whether the Judiciary orders amounts of inventory that minimizes the total ordering costs. The results also revealed that 45.2% and 24.2% of the sampled respondents agreed and strongly agreed respectively that the Judiciary observes periodical replenishment of stocks. A mean of 3.8 indicated that the Judiciary observes periodical replenishment of stocks.",
+    "The results from the model summary in Table 6 give us information on the overall summary of the model. Looking at the R square column, we can deduce that inventory management practices accounted for 60.1% significant variance in performance (R square =.601, P=0.000) implying that 39.9% of the variance in procurement performance of Judiciary in Kenya is accounted for by other variables not captured in this model. In order to assess the significance of the model, simply"
+   ]
+  },
+  {
+   "id": "W1573314590",
+   "baslik": "INFLUENCE OF WORK LIFE BALANCE ON EMPLOYEE PRODUCTIVITY IN KENYA; A CASE OF MILIMANI LAW COURTS NAIROBI",
+   "yil": 2015,
+   "yazarlar": "EVERLYNE MINAYO MUCHITI",
+   "doi": "https://doi.org/10.61426/sjbcm.v2i2.120",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Kenya. The test of significance involved the use of squared moment correlation coefficient, the R square, as a measure of significance. The coefficient is a standard measure of an assumed linear relationship between variables. A coefficient of value between (+ve) 0.5 and (-ve) 0.5 or higher indicates a strong relationship and by extension a significant variable in influencing the trend of the dependent variable. The findings were presented using tables, charts and graphs for further analysis and to facilitate comparison. This generated quantitative reports through tabulations, percentages, and measure of central tendency. Descriptive statistics such as measures of central tendency and dispersion along with percentages were used to organize and summarize numerical data whose results were presented in tables, pie charts, column and bar graphs for easy interpretation of the findings (Kothari, 2008). FINDINGS AND DISCUSSION Response Rate The study targeted a sample size of 67 respondents from which 53filled in and returned the questionnaires making a response rate of 79.10 % while 14 that is 20.90 % did not return or returned partially filled questionnaires. Reliability analysis The standard minimum value of alpha of 0.7 is recommended (Amin, 2005) as the minimum level for item loadings. The findings were as shown in table 4.2;",
+    "Duration of service From the findings most of the respondents (45.55%) had worked for 10 - 20 years, 15.55% for 1 – 10 years, and 38.90% for more than 20 years. This implies that the respondents had worked for a relatively considerable period to give credible information in Judiciary relating to this study. Analysis of the variables a) Flexible working schedules The first objective of the study was to examine the influence of flexible working schedules on employee productivity in Kenya.",
+    "Flexible working schedules on employee productivity in Judiciary The study sought to establish influence of examine the influence of flexible working schedules on employee productivity in Kenya. The findings were as shown in table 4.8; Table 3: Flexible working schedules on employee productivity in Judiciary Frequency Percentage Yes 15 28.30 No 38 71.70 Total 53 100 From the study findings in Table 3; the majority (71.70%) of the respondents agreed that flexible working scheduleswerenot applicable in judiciary while 28.30% cited that flexible working schedules were applicable in judiciary. This infers that flexible working schedules were not applicable in judiciary."
+   ]
+  },
+  {
+   "id": "W2999192442",
+   "baslik": "LAW AND JUSTICE IN THE IMPLEMENTATION OF THE COURT IN EMPIRICAL PERSPECTIVE",
+   "yil": 2019,
+   "yazarlar": "ijar, Revency Vania Rugebregt",
+   "doi": "https://doi.org/10.21474/ijar01/10186",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "In article 11 of Law Number 4 of 2004 it says \"The Supreme Court is the highest state court of the judicial environment under which the authorities: 1. adjudicate at the level of appeal against decisions rendered at the final level by the Courts in all judicial environments which are under the Supreme Court. 2. examine the statutory provisions under the law against the law. 3. other authorities granted by law.",
+    "In addition to the aforementioned authority, the Supreme Court exercises the highest supervision of court actions within the judiciary below it under the provisions of the law. Meanwhile in Article 12 of Law Number 4 Year 2004 it is said \"The Constitutional Court has the authority to adjudicate at the first and last levels whose decisions are final to: 1. examine the law against the 1945 Constitution of the Republic of Indonesia. 2. decide on a dispute over the authority of a state institution, the authority of which is granted by the 1945 Constitution of the Republic of Indonesia. 3. decide upon the dissolution of political parties 4. decide upon disputes over the results of general elections.",
+    "In addition, the position and obligations of judges are also regulated in the Honorary Code of Judges. The main principle of the position and obligations as well as the code of honor of the judge is that in carrying out their duties, the judge must provide an impartial solution (not based on objective benchmarks based on applicable law, be independent and free from the influence of any party including from the government 1. In this connection the French opinion of Bacon in Essays or Counsels of Civil and Moral2 that judges should be better educated (scholarly) than cleverly speaking, more useful than just being natural, and more aware of and knowing various relevant factors of the problems they face than beliefs. Above all they must have integrity and dignity, an important moral message that can be upheld in the performance of judges' duties. Thus, the judge has a great power over the parties with regard to problems or conflicts that are faced by him to decide3."
+   ]
+  },
+  {
+   "id": "W3201656325",
+   "baslik": "ENFORCEMENT OF THE EUROPEAN UNION LAW BEFORE THE ALBANIAN CONSTITUTIONAL COURT AND THE HIGH COURT",
+   "yil": 2021,
+   "yazarlar": "Gentjan Skara, Bojana Hajdini",
+   "doi": "https://doi.org/10.47305/jlia2137229s",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "234 international organization have superiority even over the constitution, unlike ratified international agreements which have supremacy over the domestic legal system. At the same time, article 123 regulates the delegation of sovereignty to international organizations based on specific agreements. The law that ratifies an international agreement for delegation of sovereignty is approved by a majority of all members of the Assembly (The Constitution of Albania 1998 as amended, article 123/2). The Assembly may decide that the ratification of such an agreement be done through a referendum (article 123/3). Article 123 did not regulate to what extent such delegation of sovereignty can be permitted. In the case of compatibility of the Albanian Constitution with the Rome Statute for the International Criminal Court, the Albanian Constitutional Court ruled that the transfer of state power to the International Organization cannot undermine the country‟s constitutional identity.3 In other words, the transfer of sovereignty to the international organization is limited to “the extent that does not deform the constitutional and sovereign identity of the Albanian polity” (Korenica and Doli 2012, 109).",
+    "4 The Parliament is the main body responsible vested with the power for ratification of the international agreement. Article 121 (1) provides an exhaustive list of agreements that can be exclusively ratified or denounced by law from the Parliament. With regard to publication, no special procedure is laid down in the Constitution. Article 117 (3) provides that “international agreements that are ratified by law are promulgated and published according to the procedures that are provided for laws”. 5 Judgment of 5 February 1963, Van Genden Loos v Administratie der Belastingen, C-26/62, ECLI:EU:C:1963:1",
+    "Proceeding from well-known established formula of direct effects in Demirel, in several cases such as Gloscuk,7Kondova,8Jany,9Barkociand Malik,10 the ECJ has ruled that provisions of the EA on the right of the establishment have direct effect, and the nationals of the respective countries can rely on those provisions in the EU Member States courts even in the period of pre-accession. In all four cases, the ECJ found that"
+   ]
+  },
+  {
+   "id": "W2904616002",
+   "baslik": "Artificial Intelligence and Big Data in Public Health",
+   "yil": 2018,
+   "yazarlar": "Kurt K. Benke, Geza Benke",
+   "doi": "https://doi.org/10.3390/ijerph15122796",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Int. J. Environ. Res. Public Health 2018, 15, 2796 7 of 9 data using commercial software, noting that the very limited statistical data would produce indicative results sufﬁcient for illustration [35]. Both MLR and ANN produced correlation coefﬁcients r > 0.90 on training data, thus demonstrating the potential of this approach for predictive analytics. For improved conﬁdence, a future study would need more extensive experiments and greater statistical power using Big Data. For data visualization, the original tabulated data was modeled using a hybrid 2D polynomial function z = f(x,y) by regression analysis, depicted as a response surface in Figure 2, which was produced using commercial software [36]. An alternative function approximation is possible by ANN but was not used on this occasion due to the small sample size. This would have involved a least-squares error regression analysis with model predictions plotted incrementally along each axis. In the present case, data visualization was accomplished by color coding (where the numerical scale was mapped linearly onto a color scale) followed by a 90 Deg clockwise rotation, revealing two hidden areas of zero-fear response under certain combinations of appearance and perception of threat (e.g., animals that are perceived to be dangerous but are dead or disabled). Int. J. Environ. Res. Public Health 2018, 15, x 7 of 9"
+   ]
+  },
+  {
+   "id": "W2994691843",
+   "baslik": "On the coloniality of global public health",
+   "yil": 2019,
+   "yazarlar": "Eugene T Richardson",
+   "doi": "https://doi.org/10.17157/mat.6.4.761",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "3 These include the large-scale atrocities committed by King Leopold and Belgium in the late nineteenth and early twentieth centuries (Hochschild 1998), Cold War clientelism and resource theft (Nzongola-Ntalaja 2013), and regional genocidal wars whose roots lie deep in the colonial history of ethnic identity construction and mobilization (Stearns 2011), to name but a few. 4 ‘The question is no longer the positivist question of whether representation is accurate, copying a reality that is extrasymbolic … but what reality is being constructed, by whom, for whom, for what political purpose, and to what political effect’ (Biersack and Greenberg 2006).",
+    "106 and  is an error term. I then added a variable (not included in the JAMA analysis) for Illicit Financial Flows (IFFs), which can be defined as illegal movements of money or resources from one country to another that reduce the amount of capital and revenue available within a country to develop public services such as health care systems (Jubilee Debt Campaign 2017). Subsequent linear regression models demonstrated that decreases in under-five mortality associated with DAH were nearly offset by increases in under-five mortality associated with IFFs. I further found that the log of total health aid was highly correlated with the log of IFFs (r = 0.65), raising the question of whether DAH is used to disguise illicit financial flows.5 Symbolic violence",
+    "9 As Mignolo (2012, 11) teaches, ‘Border gnosis as knowledge from a subaltern perspective is knowledge conceived from the exterior borders of the modern/colonial world system. … [It] is conceived at the conflictive intersection of the knowledge produced from the perspective of modern colonialisms (rhetoric, philosophy, science, [epidemiology]) and knowledge produced from the perspective of colonial modernities in Asia, Africa, and the Americas/Caribbean’."
+   ]
+  },
+  {
+   "id": "W2514898836",
+   "baslik": "Public Health Adaptation to Climate Change in OECD Countries",
+   "yil": 2016,
+   "yazarlar": "Stephanie E. Austin, Robbert Biesbroek, Lea Berrang‐Ford",
+   "doi": "https://doi.org/10.3390/ijerph13090889",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Int. J. Environ. Res. Public Health 2016, 13, 889 10 of 20 centralization in the UK. Likewise, Belgium and France show similarity in adaptation types being planned or implemented (Figure 1), despite contrasting administrative structures. Indeed, some of the sampled countries with federal, decentralized administrative structures are taking central roles in coordinating adaptation across jurisdictional levels, such as Belgium and Switzerland, through legislation and coordinated adaptation planning. Int. J. Environ. Res. Public Health 2016, 13, 889 10 of 20",
+    "initiatives to adapt the techniques used in building health facilities (France) and eradicate the Aedes japonicus mosquito vector (Belgium). See Table 1 and Table S4 of Supplementary Materials for further examples of each adaptation type. Countries of contrasting administrative structure (federal and decentralized, or unitary and centralized) (Table 2) report similar adaptation approaches. The UK and the US, for example, report similar groundwork vs. adaptation initiatives (Figure 2) despite greater centralization in the UK. Likewise, Belgium and France show similarity in adaptation types being planned or implemented (Figure 1), despite contrasting administrative structures. Indeed, some of the sampled countries with federal, decentralized administrative structures are taking central roles in coordinating adaptation across jurisdictional levels, such as Belgium and Switzerland, through legislation and coordinated adaptation planning."
+   ]
+  },
+  {
+   "id": "W2806174401",
+   "baslik": "Extensive use of monosodium glutamate: A threat to public health?",
+   "yil": 2018,
+   "yazarlar": "Kamal Niaz, Elizabeta Zaplatić, Jonathan Spoor",
+   "doi": "https://doi.org/10.17179/excli2018-1092",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Table 1: Different sources of MSG in commercial products Ingredients containing free glutamic acid Ingredients containing MSG Ingredients that trigger MSG-toxicity in sensitive individuals -Glutamic acid (E 620) -Glutamate (E620) -Monopotassium glutamate (E 622) -Calcium glutamate (E 623) -Monoammonium glutamate (E 624) -Magnesium glutamate (E 625) -Natrium glutamate -Hydrolysed protein -Calcium caseinate -Sodium caseinate -Yeast extract -Torula yeast -Yeast food -Yeast nutrient -Autolyzed yeast -Gelatin -Textured protein -Whey protein and other related products -Soy protein and other products -Fortified protein -Fermented foods -Protease -Vetsin -Ajinomoto -Umami -Carrageenan (E 407) -Bouillon and broth -Stock -Flavouring products -Natural flavour -Maltodextrin -Oligodextrin -Citric acid, Citrate (E 330) -Ultra-pasteurized products -Barley malt -Malted barley -Brewer’s yeast -Pectin (E 440) -Malt extract -Seasonings -Corn starch -Corn syrup -Modified food starch -Lipolyzed butter fat -Dextrose -Rice syrup -Brown rice syrup -Milk powder -Reduced fat milk (skim; 1 %; 2 %) -Low fat products -Vitamin enriched products -Vinegar -Specific amino acid chelates such as citrate, aspartate and glutamate act as chelat- ing agents with minerals supplements E: European numbering system for registered food-additives",
+    "277 to be undertaken in order to assess the con- nection between MSG and cardiovascular disorders, headache, and hypertension in human models. MSG is a controversial food-additive used in canned food, crackers, meat, salad dressings, frozen dinners and a myriad of other products. It is found in local supermarkets, restaurants and school cafete- rias alike. While MSG probably has huge benefits to the food industry, the ubiquitous use of this food-additive could have negative consequences for public health. If more sub- stantive evidence of MSG-toxicity would be provided, a total ban on the use of MSG as a flavour enhancer would not be unwise to consider."
+   ]
+  },
+  {
+   "id": "W3122120372",
+   "baslik": "Scabies in Indonesia: Epidemiology and Prevention",
+   "yil": 2021,
+   "yazarlar": "Reqgi First Trasia",
+   "doi": "https://doi.org/10.20884/1.iphj.2020.1.2.3071",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "27. Rosandi M. The level of knowledge on skabies amongst student in a pesantren in East Jakarta, before and after skabies lecture [thesis]. Jakarta: Universitas Indonesia; 2014. 28. Sari TK. Pengaruh penyuluhan terhadap tingkat pengetahuan santri pesantren X, Jakarta Timur mengenai penyebab skabies [skripsi]. Jakarta: Universitas Indonesia; 2011. 29. Thamrin F. Pengaruh penyuluhan terhadap tingkat pengetahuan santri Pesantren X, Jakarta Timur mengenai pengobatan skabies. [skripsi]. Jakarta : Universitas Indonesia; 2011.122 30. Adriansyah IA. Effectiveness of health promotion on level of knowledge of scabies etiology and clinical features among X Boarding School students in East Jakarta [skripsi]. Jakarta: Universitas Indonesia; 2013. 31. Landika AE. Efektifitas penyuluhan terhadap pengetahuan santri mengenai penularan dan pencegahan skabies di Pesantren X, Jakarta Timur [skripsi]. Jakarta: Universitas Indonesia; 2012. 32. Nugraheni DN. Pengaruh sikap tentang kebersihan diri terhadap timbulnya skabies (gudik) pada santriwati di Pondok Pesantren Al-Muayyad [skripsi]. Surakarta: Universitas Muhammadiyah Surakarta; 2008. 33. Sarayar R.Hubungan antara prevalensi skabies dengan perilaku kebersihan santri Pesantren X, Jakarta Timur [skripsi]. Jakarta: Universitas Indonesia; 2013. 34. Kementerian Kesehatan Republik Indonesia. Profil Kesehatan Indonesia 2013. Jakarta: Kementerian Kesehatan RI; 2014. 35. Sianturi I, Sungkar S. The relationship between hygienic practices towards scabies infestation in a boarding school of East Jakarta.EJKI. 2014;2(2):357-41."
+   ]
+  },
+  {
+   "id": "W7220608209",
+   "baslik": "Power of a Clinical Study",
+   "yil": 2015,
+   "yazarlar": "M.Yusuf Celik",
+   "doi": null,
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Researchers are often disregard the power of his research. However, the results of researchers with little power is not reliable. Statistical methods and techniques are a tool. Making the wrong decisions can have serious results and risks. It is essential that the results of the analysis are prepared in a consistent and standard way so that the comparison of the information is meaningful and leads to the right decision. Underestimation of sample size may result in drug turning out to be statistically non-significant even though clinical significance exists. There are two main reasons why a study may not show a significant difference between groups being studied (e.g. in a randomized trial of a new drug, or a case-control study testing the effect of an exposure on a disease). 1)There really was no significant difference (hence a true negative result),",
+    "The probability f not committing a Type II error is called he power of a hypothesis test. Increasing beta, the probability of a Type II error will reduce the power of a hypothesis test (Figure 1). Increasing sample size makes the hypothesis test more sensitive - more likely to reject the null hypothesis when it is, in fact, false. Increasing the significance level reduces the region of acceptance, which makes the hypothesis test more likely to reject the null hypothesis, thus increasing the power of the test. Since, by definition, power is equal to one minus beta, the power of a test will get smaller as beta gets bigger. Increasing sample size makes the hypothesis test more sensitive - more likely to reject the null hypothesis when it is, in fact, false. Thus, it increases the power of the test. The effect size is not affected by sample size. And the probability of making a Type II error gets smaller, not bigger, as sample size increases.",
+    "β depends on additional factors from your sample, like the standard error and the effect size. Effect size is the raw distance from the null hypothesis you’re considering when you set the type II error rate. In the coin flipping scenarios, the farther we got from 5 heads out of 10, the larger the effect size. β decreases when effect size increases. If a new medicine causes someone’s heart to explode (large effect size), that’s easier to notice than a small increase in blood pressure (small effect size). 1 – β is called the power of the test. If"
+   ]
+  },
+  {
+   "id": "W2809967184",
+   "baslik": "CRYPTOCURRENCIES LEGAL REGULATION",
+   "yil": 2018,
+   "yazarlar": "Irina Cvetkova",
+   "doi": "https://doi.org/10.21684/2412-2343-2018-5-2-128-153",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "“Blockhive oÜ,” owned by Japanese investors, installed equipment for cryptocurrency mining and since the autumn of 2017 has been engaged in the production of cryptocurrency in the industrial park of estonia Pakri, and it is already expanding its production. Lithuania and Latvia, when choosing a method for regulating cryptocurrency, are europe-oriented. in october 2017, the Central Bank of lithuania outlined the legislative framework that can regulate the cryptocurrency turnover. The laws are applied by proceeding from the features of the project and the currency itself. in addition, the regulations relating to securities, money transfers, collective investments and a number of other financial transactions can also be used for blockchain. 54",
+    "IRINA CVETKOVA 149 via cryptocurrencies and aims to become a leading center for offerings in bitcoin- style digital currencies. 64 Greece. The Bank of greece adopted the eBa’s warnings to consumers regarding virtual currencies. greek payment services law cannot be applied to virtual currencies, given that virtual currency exchange services do not fall under the definition of payment services. 65 Ireland. ireland’s Department of Finance has proposed the creation of a new blockchain working group to help create cohesive regulation across government agencies. revealed in a new report, titled “virtual Currencies and Blockchain Technology,” the working group would aim to help bring a coordinated approach to rules around cryptocurrencies and monitor developments in blockchain technology, “addressing considerations raised by consumers, industry, the eu, and governments worldwide.” 66 ireland has a national cryptocurrency irishCoin which works with organizations associated with the tourism, hospitality and pubs & entertainment sector, acting as a discount voucher, and for payment remittance. 67 Iceland regulates virtual currencies as electronic currency through the icelandic exchange act, which effectively prohibits entities from engaging in the exchange of virtual currency. 68"
+   ]
+  },
+  {
+   "id": "W2593088329",
+   "baslik": "On the concept of relevance in legal information retrieval",
+   "yil": 2017,
+   "yazarlar": "Marc van Opijnen, Cristiana Teixeira Santos",
+   "doi": "https://doi.org/10.1007/s10506-017-9195-8",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "to each of them, in the user interface, the retrieval engine and the document collection. It will deﬁnitely improve the user’s perception of the system’s performance on retrieving the most relevant information. This perception—or ‘criterion for success’—depends on the relevance dimension(s) invoked. These criteria are, together with the nature of the respective dimensions, summarized in Table 2. In the following subsections we will elaborate these six relevance dimensions of LIR and discuss how these dimensions may help to classify the past and current spectrum of approaches, how they correspond to information-seeking behaviour of legal professionals and how they might help bridging the conceptual gap between lawyers and informaticians. 3.2.1 Algorithmic relevance Algorithmic relevance concerns the computational core of information retrieval. As expressed in Fig. 1 it is the relation between the information objects and the query; Fig. 1 Interplay between user, information retrieval system and legal domain 72 M. van Opijnen, C. Santos 123"
+   ]
+  },
+  {
+   "id": "W2489930208",
+   "baslik": "Legal Language and The Legal Translator",
+   "yil": 2015,
+   "yazarlar": "Hanne Grøn",
+   "doi": "https://doi.org/10.7146/hjlcb.v5i9.21508",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "5 Most “markers” can be found in succession and land law which represent the provinces of English law with the longest record of “unbroken continuity” which is often said to be a characteristic of English law generally. Whereas commercial law, including contract law, was influenced by continental concepts and ideologies at an early stage, land law has been allowed to develop along its own “common law” lines for centuries. The situation is, however, changing as a result og the UK’s EC membership which does not leave many areas of law untouched and will no doubt eventually reach the couching of land documents as well. 6 Sometimes an ambiguity is planned by the draftsman to allow for “flexibility of operation” and where such considerations have been at work the translator should probably not interfere with the lay-out.",
+    "The ruling does not seem to support the practioners’ fear of judicial disapproval when they are urged to cut down some of the redundant legalese. 3.3. Lexical markers One immediately obvious characteristic is the highly \"nominal\" style of most legal writings. It is indeed the most striking feature in the variety at all and as such it has been treated by analysts both within the profession itself (e.g. Mellinkoff/1963) and by linguists. Noun groups are not only dominant in terms of quantity but also tend to be long and complicated especially by contrast with verbal groups. There is still a marked preference for postmodication which contributes to the complexity especially where the POM-element is expounded by an infinite clause or by subordinate embeddings, involving \"whiz-deletion\", i.e. the use of passives appearing in past participle phrases e.g. \"the option to purchase hereby given\" \"the policy hereby assigned\" \"hereinafter referred to/called/described etc\" \" the sum now paid\" (The effect, apart from added complexity, is of course again a high amount of precision.) The English legal vocabulary is characterized by (Mellinkoff/ 1963/4-24): a) Frequent use of common words with \"uncommon\" meanings Examples are almost too numerous to single out, e.g. the word \"avoid\" meaning in a legal sense \"invalidate\" as in \"mistake avoids the contract in the following",
+    "f) Use of \"argot\" In this sense argot represents a specialized vocabulary common to the profession, untainted by negative connotations, e.g. allege (maintain); without prejudice (data which cannot be used in evidence unless by consent); putative (reputed) connivance (knowledge that a wrong is being done); Blackacre (or Whiteacre/Greenacre etc) to denote a hypothetical piece of land for illustrative purposes etc. g) Frequent use of \"formal\" words - eg. whereas, know all men by these presents; submit (think, i.e. it is my opinion that... used in the courtroom for at least one good reason: Counsel are not allowed to proffer an opinion to the court - they can in fact only \"submit\". h) Deliberate use of words and expressions with \"flexible\" meanings e.g. adequate (consideration, compensation, cause etc.) used e.g. in contract context in preference to sufficient to avoid undue interference with parties’ intentions. (\"Adequate\" is to the legal mind a neutral concept). gbh (grivous bodily harm) leaving it for the court to decide what amounts to \"serious\" harm in a criminal context. reasonable (the yardstick in e.g. tort relations) etc. i) Attempts at extreme precision of expression - choice of absolutes: all, none, unavoidable, unbroken, irrevocable, outright or the opposite: including, but not limited to,... or other similar or dissimilar causes. 3.3.1. The Modern use of Latin"
+   ]
+  },
+  {
+   "id": "W3102860860",
+   "baslik": "Comparative Legal Research-Building a Legal Attitude for a Transnational World",
+   "yil": 2020,
+   "yazarlar": "Muhammad Imran Ali",
+   "doi": "https://doi.org/10.2478/jles-2020-0012",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "4.2. Underlying general and professional legal cultures or traditions At a deeper level, there are also comparisons between legal culture, legal reasons, and judicial decision-making, legal styles (Bomhoff, 2012), different ways to deal with lawful sources and lawful understanding, the utilization of legal interpretation, the role of the lawful hypothesis (Komárek, 2012), respectively roles of the legal professions and the role of the legal form with respect to content. This CLR has a solid hypothetical measurement and tries to depict the setting where legal frameworks are comprehended and utilized by those working in these lawful societies. The methodology to be thought about at this level is to a great extent analytical and historical.",
+    "71 some circumstances, for example, due to recent legislation or the availability of other sources in an available language, the comparison is limited to the legislative level. Any substantive analysis of comparative law requires that law and jurisprudence have to study jointly since it is important to know the law in all legal and civil justice systems. It can show how deviations from rules and doctrines can lead to similar decisions or how similar rules and doctrines can lead to diverse practical solutions.",
+    "4.4. Surface level vs deep level A more profound glance at the similitudes and surface contrasts between legal frameworks can show that a more profound degree of the doctoral or paradigmatic structure should be appropriately thought about. If we compare the law in unique lawful societies, plainly an important examination must be made at the lower level of principal societies and not at the shallow degree of rules and ideas. Here, the right to confront the surface inevitably becomes the right to confront at the highest level and becomes especially legal anthropology."
+   ]
+  },
+  {
+   "id": "W2817313800",
+   "baslik": "The Role of EU Legal English in Shaping EU Legal Culture",
+   "yil": 2018,
+   "yazarlar": "Martina Bajčić",
+   "doi": "https://doi.org/10.14762/jll.2018.008",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "* Martina Bajčić: Faculty of Law, University of Rijeka (Croatia), martina@pravri.hr. The author expresses her gratitude to the editors and reviewers for their helpful comments on this article, and acknowledges support of the Croatian Science Foundation under the project no. IP-2013-11- 5709 ‘‘Perspectives of maintaining the social state: towards the transformation of social security systems for individuals in personalized medicine’’.",
+    "4 ‘‘They have a double function since they are rooted in the legal culture and language of international law, but they create the legal system and culture of EU law’’ (Robertson, 2015: 35). 5 Note that Goźdź-Roszkowski (2011: 3) points out how the term ‘‘legal language’’ has been often used as a convenient label for a generalized functional variety or register of modern English, ignoring the great variety of",
+    "legal language and its constant evolution. Despite the fact that the nature of legal language has been recog- nized as heterogeneous, comprehensive and empirically-grounded studies of variation in legal language remain scarce (Goźdź-Roszkowski, 2011: 5). Preference is here given to the term ‘‘law and language studies’’, rather than legal language, legal linguistics. Linguistique juridique, also known as jurilinguistique, designates research into legal language based on modern linguistics, while the corresponding German term, Rechtslinguistik is sometimes as- sociated with research involving philosophy of language (see Mattila, 2006: 8). 6 In Justice as Translation (1990: 267), White posited that law is a place for reciprocal exchange and engage- ment: ‘‘Human community and language lives through this process of reciprocal interaction, response, and translation.’’"
+   ]
+  },
+  {
+   "id": "W3134806224",
+   "baslik": "The linked legal data landscape: linking legal data across different countries",
+   "yil": 2021,
+   "yazarlar": "Erwin Filtz, Sabrina Kirrane, Axel Polleres",
+   "doi": "https://doi.org/10.1007/s10506-021-09282-8",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "The linked legal data landscape 527 Table 7 Overview of used ECLI properties of countries providing metadata using ECLI ECLI Property Austria Finland Germany Netherlands Data based on LKG Finlex SPARQL Endpoint RDFa RDFa dcterms:abstract ✓✓ dcterms:accessRights ✓✓ dcterms:contributor ✓✓ dcterms:coverage ✓✓ dcterms:creator ✓✓ ✓ ✓ dcterms:date ✓✓ ✓ dcterms:description ✓ dcterms:identifier ✓✓✓ dcterms:isReplacedBy dcterms:issued ✓✓ dcterms:isVersionOf ✓✓ ✓ dcterms:language ✓✓ ✓ ✓ dcterms:publisher ✓✓ ✓ ✓ dcterms:references ✓ dcterms:subject ✓✓ dcterms:title ✓ dcterms:type ✓✓✓ A.2Overviewofusednamedauthoritylists Table 8 shows for which properties NAL are used by different countries. We only list countries which provide metadata in RDF or RDFa format and are using NAL for legislative and judiciary documents. Furthermore, not all countries do provide a dedicated NAL information page although they use NAL and they cannot be retrieved from the internet. 123"
+   ]
+  },
+  {
+   "id": "W3101171408",
+   "baslik": "Motivation and Learning Strategies: Student Motivation Affects Student Learning Strategies",
+   "yil": 2021,
+   "yazarlar": "Hasan Hariri, Dedy Hermanto Karwan, Een Yayah Haenilah",
+   "doi": "https://doi.org/10.12973/eu-jer.10.1.39",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Figure 2 Histogram of standardized residuals of learning strategies Figure 2 displays symmetrical histogram, indicating normally distributed residuals (Field, 2005). (4) Residual independence. All the values of the outcome variable in this article were assumed to be independent due to the use of cross-sectional data (Field, 2005). All the assumptions of multiple regressions for the data for this article were met to ensure the fitting between the model produced from the analysis and the data. Thus, the data analyses proceed to answering the research questions using multiple regression analysis. Results of RQ1 RQ 1 is: What are the relationships between student motivation (value, expectancy, affective components) and learning strategies?"
+   ]
+  },
+  {
+   "id": "W3153265052",
+   "baslik": "Teaching Strategies for Enhancing Student’s Learning",
+   "yil": 2021,
+   "yazarlar": "Zeinab Abulhul",
+   "doi": "https://doi.org/10.46809/jpse.v2i3.22",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "based on Socratic dialogue stimulating students’ critical thinking. The teacher's role is as a guide for students in the classroom to facilitate their curiosity in learning. The instructor stimulates students by asking leading questions to help them looking for more knowledge (Gutek, 2013; Saritaş, 2016). Thus, the instructor’s role is to facilitate the learning procedure for learners to motivate them to have critical thinking, engagement, and independent learning.",
+    "Using a brief presentation through PowerPoint at the end of the lesson can help the teacher to save class time and present the main ideas of the lesson in an organized way. This kind of presentation makes it easy for students to understand the lesson and review lesson key points (Susskind, 2004). Students can compare what they have learned during the class with what they find on the PowerPoint slides (Turner, 2010; Alkash & Al-Dersi, 2013). A study showed using PowerPoint presentation in the classroom increases students' attentiveness and encourages them to be active in the learning process. Moreover, it allows both teacher and students to review the class materials in a short time (Lari, 2014).",
+    "The present paper presented a brief introduction of paradigm triangular in the teaching process. It also presented the teaching techniques and classroom activities that can improve and promote students learning. The paper addressed five strategies that effectively facilitate students' learning and meet their educational needs and stimulate their brains to expand their knowledge and learning. These strategies are: Giving short lecture as an introduction to the class topic, brainstorming that motivates students to involve in group discussion, group reports that help students summarize the class meeting, online resources that broaden students' knowledge, and using PowerPoint as a final review and conclusion of the class."
+   ]
+  },
+  {
+   "id": "W2795288190",
+   "baslik": "EXPLORING STUDENTS’ LEARNING STRATEGIES IN SPEAKING PERFORMANCE",
+   "yil": 2018,
+   "yazarlar": "Ahmad Wael, Muhammad Nur Ashar Asnur, Ibrahim Ibrahim",
+   "doi": "https://doi.org/10.26858/ijole.v2i1.5238",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Setting and Participants This research was conducted in the third semester of English department at the University of Muhammadiyah Sorong. This research was held in November 2015 – January 2016 which was only taken from speaking class. The participants were students of English department on the third semester. The participants consist of 12 students from a different class; there were two classes than six students were represented from each class. This research only focused on speaking subject which took their grade to classify the participants.",
+    "Data Analysis The data from the students’ journal were collected and analyzed qualitatively through some procedures. First, the students’ journals were collected at the end of each meeting. Second, data were tabulated in accordance and analyzed them systematically concerning the objective of the first research question which contains students’ learning strategies as their own learning that is done by the students in speaking class. The data from interview guidelines were transcribed and sort them into Microsoft sheet,",
+    "and then the researcher classified them into each item to discover the objective of second and third research question concerning the factors that influenced the students’ learning strategies and the roles that lecturer does in speaking performance. Also, the data from the questionnaire were also tabulated and sort them to each item to support the data from an interview of third research question concerning the roles that lecturer does in enhancing students’ speaking performance. The data from those instruments were put forward systematically and accordingly to gain the comprehensive result of this research."
+   ]
+  },
+  {
+   "id": "W1531515766",
+   "baslik": "The role of teacher's authority in students' learning",
+   "yil": 2015,
+   "yazarlar": "Zohreh Esmaeili, Hosein Mohamadrezai, Abdolah Mohamadrezai",
+   "doi": null,
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "5 Validity and reliability of research tools In order to collecting information and data for analysis, researcher-made authority and learning questionnaire has been used. In this step some dimensions obtained by consulting with advisor professor and consultant as well as experts of the field of examining the relation of role of teachers' authority in the students' learning of secondary school of district 9 of Tehran have been exerted in design of questionnaire and by this token, one ensures that the questionnaire evaluates the very traits desired by the researcher. In this study for determining reliability of the test the Cronbach's alpha method has been used and its result was 0.86 that suggests high validity of the questionnaire. A set of statistical operations of research data analysis have taken place in two descriptive and inferential levels due to the nature of this research. Among descriptive statistics one has used frequency statistics, central tendency (mean, median, mode), and one has used Pearson correlation and regression for analyzing hypothesis. Research findings Descriptive findings Frequency description of responders in terms of gender Based on table (1) findings one observe that women and men are forming 55% and 45% of respondents respectively. Table 1. Distribution of frequency of respondents in terms of gender Gender Frequency Percentage Male 90 45 Female 110 55 Total 200 100",
+    "Figure 1. The ratio of respondents in terms of gender Distribution of frequency of responders in terms of marital status As it is shown in figure 2, marital status of responders is evaluated within nominal measurement scale and it has been placed in two classes. Most of respondent i.e. 75.5 percent are married and 24.5 percent are single. Marital status Frequency Percentage Married 151 75.5 Single 64 24.5 Total 200 100"
+   ]
+  },
+  {
+   "id": "W1591988541",
+   "baslik": "Leadership Effects on Student Learning Mediated by Teacher Emotions",
+   "yil": 2015,
+   "yazarlar": "Jingping Sun, Kenneth A. Leithwood",
+   "doi": "https://doi.org/10.3390/soc5030566",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "2 Step 4 was not used in this study due to the limited numbers of the studies involved in the series of the meta-analyses in this review. 3 We estimate the “extent” by averaging effect sizes (i.e., in most cases, the correlational coefficients reported by the studies). If the effect sizes reported are in different nature, we will convert them into correlational coefficients when possible."
+   ]
+  },
+  {
+   "id": "W3004010293",
+   "baslik": "Bricolage and Student Learning",
+   "yil": 2020,
+   "yazarlar": "Bethany Blankenship",
+   "doi": "https://doi.org/10.5204/ssj.v11i3.1442",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Explore the concept of bricolage by creating something of value by just using plain sheets of paper. For this assignment you can create something that is, for instance, provocative or functional. You have to start out with an idea. You have to allow for the idea to change. If this idea does not work out, another idea will transplant it. This is an attempt to access your creativity and maybe your critical thinking skills.",
+    "This exercise was facilitated during a unit that explored the new-product development process, an intellectual and physical process that involves multiple steps from new-product strategy and idea generation to commercialization. Using bricolage to illustrate this process showed students the pitfalls of relying too much on ideas and not enough on the resources at hand. While students were meant primarily to explore the concept of value by physically manipulating paper, they were also encouraged to think creatively about their resources. Just as Jim Lovell and his crew on the Apollo 13 had to think creatively with their limited physical options, these marketing students had to employ similar creative thinking.",
+    "Students in a general education mythology class read a selection of creation myths from Greece, Rome, Mesopotamia, and North America. These myths tell the story of how a particular culture came into being, and at their heart, creation myths are products of bricolage: “many … creation myths … represent the world as being made from the arrangement or rearrangement of already-existing elements” (Thury & Devinney 2017, p. 27). Limited by their understanding of nature and of the physical world itself, people created stories using the elements around them (water, dirt, mud, etc.)"
+   ]
+  },
+  {
+   "id": "W3006234632",
+   "baslik": "The Effects of Problem Posing Learning Model on Students’ Learning Achievement and Motivation",
+   "yil": 2020,
+   "yazarlar": "Agatha Puri Christidamayani, Yosep Dwi Kristanto",
+   "doi": "https://doi.org/10.23917/ijolae.v2i2.9981",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Table 3 showed the results of one-tailed Mann-Whitney U test on students’ achieve- ment post-tests scores. Based on the Table 3, it can be said that students’ learning achieve- ment in experimental group is not signifi- cantly higher than in control group. Therefore, although the problem posing learning model seems to have a positive effect on the student learning achievement, but the effect is not significant. This result does not support hypothesis 1.",
+    "c. Results of Students’ Learning Motiva- tion The two-tailed independent samples t- test of students’ learning motivation scale be- fore the implementation and the one-tailed in- dependent samples t-test of the corresponding scale after the implementation were given in the Table 4. Based on Table 4, there were no significant difference between the students’ learning motivation in experimental and con- trol groups before the implementation. There- fore, the students came with equal motivation at the beginning of the study. Furthermore, it can be concluded from Table 4 that students’ learning motivation in experimental group was significantly higher than the students in control group after the implementation. Therefore, the problem posing model has a significant positive effect on students’ learn- ing motivation. This result support hypothesis 2.",
+    "According to the Table 5, there were no significant difference between students’ learning motivation scale before the imple- mentation in experimental and control groups for aspect 1, 3, 4, and 5. However, there were significant difference for aspect 2. Therefore, students had equal interest, diligence, identity, collaboration, and self- control at the beginning of the study, but with different enthusiasm. Table 6 gives the results of one-tailed in- dependent samples t-test and Mann-Whitney U test of students’ learning motivation scale after the implementation for aspect 1, 3, 4, and 5. Based on the Table 6, it can be concluded that the students’ motivation on aspect 1, 3, 4, and 5 in experimental group were signifi- cantly higher than the students’ in control group. Thus, the problem posing model has a significant and positive effect on students’ in- terest, diligence, identity, collaboration, and self-control."
+   ]
+  },
+  {
+   "id": "W3155360729",
+   "baslik": "Is Sustainable Online Learning Possible with Gamification?—The Effect of Gamified Online Learning on Student Learning",
+   "yil": 2021,
+   "yazarlar": "Sungjin Park, Sang‐Kyun Kim",
+   "doi": "https://doi.org/10.3390/su13084267",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Gamification has begun to attract attention as one of the ways to solve educational problems caused by COVID-19. In this technique, game elements, including badges, points, leaderboards, virtual currencies, and other game mechanics are used in non-gam- ing contexts, such as in the fields of business administration, marketing, health care, and education [6]. The application of gamification in education enhances learner motivation and participation and also improves the learner’s attitude [7]. According to Park and Kim [8], gamification is most actively applied in the fields of education and training. Applying gamification to online learning programs encourages knowledge sharing activities by pro- moting learner-to-learner interactions [9]. Also, gamification is used more than other tech- niques that also use the principle of the game and has been used in many contexts (Figure 1). For example, according to Park and Kim [8], it has been used in marketing to improve customer loyalty and manage business. In the field of human resource management, it has been effective in reducing costs by improving employees’ professional abilities and atti- tudes towards work. When applied to our lives, gamification can have a positive impact on time management, cost management, and health care. Furthermore, it has a positive impact by helping to improve social issues, such as providing for those in need and hun- ger.",
+    "Figure 2. The basic structure of gamification [12]. 2. Methods Science Level Up—Online Learning Gamification for Science Learning This study attempted to identify a gamified online learning program to conduct an experiment. A program that is accessible by computers and smartphones, and is suitable for use in schools had to be identified. Science Level Up, an online learning platform, met the criteria and was offered free of charge by public institutions in South Korea. Science Level Up offers gamified learning programs for science education for elementary, middle, and high school students (Figures 3 and 4). The platform was suitable for this study as learners were able to access and use it in real time and could access it online while at home or in school. Figure 3 presents a gamification called “Corona Challenge”. Participants who play the corona challenge try to avoid the coronavirus by moving their imaginary charac- ters. As they try to avoid the virus, players can learn about basic preventive measures such as wearing masks, hand washing, and the molecular structure of the corona virus.",
+    "Figure 3. The gamification content “Corona Challenge” on Science Level Up pages. Figure 2. The basic structure of gamiﬁcation [12]. 2. Methods Science Level Up—Online Learning Gamiﬁcation for Science Learning This study attempted to identify a gamiﬁed online learning program to conduct an experiment. A program that is accessible by computers and smartphones, and is suitable for use in schools had to be identiﬁed. Science Level Up, an online learning platform, met the criteria and was offered free of charge by public institutions in South Korea. Science Level Up offers gamiﬁed learning programs for science education for elementary, middle, and high school students (Figures 3 and 4). The platform was suitable for this study as learners were able to access and use it in real time and could access it online while at home or in school. Figure 3 presents a gamiﬁcation called “Corona Challenge”. Participants who play the corona challenge try to avoid the coronavirus by moving their imaginary characters. As they try to avoid the virus, players can learn about basic preventive measures such as wearing masks, hand washing, and the molecular structure of the corona virus. Sustainability 2021, 13, x FOR PEER REVIEW 3 of 11"
+   ]
+  },
+  {
+   "id": "W3103166103",
+   "baslik": "Development of Students’ Learning to Learn Competence in Primary Science",
+   "yil": 2020,
+   "yazarlar": "Alena Letina",
+   "doi": "https://doi.org/10.3390/educsci10110325",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Figure 2. Interaction of group and learning to learn competence (total results). 4. Discussion Whereas many studies investigate the effects of inquiry-based versus traditional lecture-based teaching on the students’ academic achievements in primary science classes [30], few studies have considered its effect on the development of the students’ learning to learn competence [4,31]. Such research is especially rare in the first educational stages. In addition, previous researches into the learning to learn competence have shown the possibility of its development during the educational process through the implementation of specific teaching strategies and active learning methods. Thus, this work focuses on how inquiry-based teaching, as opposed to traditional teaching, affects students’ perception of learning, their motivation to learn, their process of learning in different circumstances, and the impact it has on the application of different learning strategies. 93.3 92.8 94.3 98.0 80 85 90 95 100 105 110 Kontrolna skupina Eksperimentalna skupinaControl group Experimental group Figure 2. Interaction of group and learning to learn competence (total results)."
+   ]
+  },
+  {
+   "id": "W2901230262",
+   "baslik": "Improving students learning motivation through mobile learning",
+   "yil": 2018,
+   "yazarlar": "Alfiana Monika Sari, Heru Nurcahyo",
+   "doi": "https://doi.org/10.22219/jpbi.v4i3.6859",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "ABSTRACT One of the obstacles to achieving learning objectives is the low motivation of student learning. This study aimed to determine the improvement of students learning motivation through mobile learning. This pre- experimental study consisted of 35 students of X IPA 1 as a subject while the population is all the students of State Senior High School 1 of Banguntapan – Yogyakarta. The sampling technique used purposive sampling. Data collection used questionnaires were given before and after learning. Data analysis used paired t-test and N-gain score to see the effectiveness of mobile learning in increasing students learning motivation. The results showed that by using the mobile learning had a significant effect on students' learning motivation with a significance value (α) of 0.00 <0.05 while the N-gain score was included in the medium category, which was 0.64. The conclusions from this study indicate that mobile learning can increase learning motivation."
+   ]
+  },
+  {
+   "id": "W2796277484",
+   "baslik": "The Influence of Cognitive Learning Style and Learning Independence on the Students’ Learning Outcomes",
+   "yil": 2018,
+   "yazarlar": "Prayekti",
+   "doi": "https://doi.org/10.5539/hes.v8n2p37",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Based on the above output, the significance value of the learning independence variable was 0.184 > α = 5% so it can be concluded that significantly the learning independence variable had no influence on the learning outcomes, while the significance value of cognitive styles variable was 0.000 < α = 5% so it can be concluded that cognitive styles variable strongly influenced the learning outcomes. 4.1.1 Regression Analysis I (Learning Independence and Dependent Cognitive Styles on the Final Exam Scores/Learning Outcomes) A. F-test",
+    "Based on the output above, the obtained significant value of learning independence was 0.009 < α =5%, so it can be concluded that the learning independence variable significantly influenced the students’ learning outcomes, while the obtained significant value of independent cognitive style was 0.001 < α =5%, so it can be concluded that independent cognitive style also influenced the students’ learning outcomes. 5. Interviews Based on the interview results with several students regarding answering the questionnaires on cognitive styles especially for the difficulties found when filling in the questionnaires, the following points are noted. Questions Yes (%) No (%) For Part 1 Did you find any difficulties in answering them?",
+    "From the table above, it can be concluded that in answering the cognitive style questionnaires required some time to think before blocking the boxes, and this questionnaire was considered to be quite difficult for the participants. This may be the reason why there was only one participant who returned the questionnaire to the researcher through mail post, due to the fact that it took time for the participants to answer the questionnaire items and they might find difficulties in answering them."
+   ]
+  },
+  {
+   "id": "W2908055620",
+   "baslik": "Multi-Material Additive Manufacturing of Sustainable Innovative Materials and Structures",
+   "yil": 2019,
+   "yazarlar": "Rupinder Singh, Ranvijay Kumar, Ilenia Farina",
+   "doi": "https://doi.org/10.3390/polym11010062",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Figure 1. 3D benchmark of samples on the printing interface. Based upon Table 2, 9 specimens (with three repetitions on each setting) of multi-material components were printed (as per Taguchi L9 orthogonal on commercial FDM setup as per ASTM D 638 type IV). The samples composed of single materials (ABS, PLA, and HIPS) were also printed with ﬁxed parametric settings of FDM to analyze the changes in the mechanical strength and the interconnectivity of layers. Figure 2 shows the 3D-printed parts with multi-material layers. Table 2. Input process variables for multi-material 3D printing on FDM. Parameters Level 1 Level 2 Level 3 Material Combination APH PHA HAP Inﬁll percentage (%) 60 50 100 Printing Speed (mm/sec) 50 60 70",
+    "Figure 2.3D-printed multi-material component of ASTM 638 type IV. 4. Results and Discussion It was observed that the extruded feedstock of recycled ABS, PLA, and HIPS resulted in significant differences in mechanical properties. The experimental observations (average of three repeated trails) outlined that, as virgin material, ABS had the greatest Young’s modulus, PLA had the greatest peak load, peak strength, peak elongation, and lowest Young’s modulus and yield stress, whereas HIPS had the lowest peak load, peak elongation, peak strength, and greatest yield stress (See Table1). Figure 3 shows the load vs. deflection curves of ABS, PLA, and HIPS materials under tensile failure.",
+    "Figure 2.3D-printed multi-material component of ASTM 638 type IV. 4. Results and Discussion It was observed that the extruded feedstock of recycled ABS, PLA, and HIPS resulted in significant differences in mechanical properties. The experimental observations (average of three repeated trails) outlined that, as virgin material, ABS had the greatest Young’s modulus, PLA had the greatest peak load, peak strength, peak elongation, and lowest Young’s modulus and yield stress, whereas HIPS had the lowest peak load, peak elongation, peak strength, and greatest yield stress (See Table1). Figure 3 shows the load vs. deflection curves of ABS, PLA, and HIPS materials under tensile failure."
+   ]
+  },
+  {
+   "id": "W3010375419",
+   "baslik": "Environmental Risk Perception, Risk Culture, and Pro-Environmental Behavior",
+   "yil": 2020,
+   "yazarlar": "Jingjing Zeng, Meiquan Jiang, Meng Yuan",
+   "doi": "https://doi.org/10.3390/ijerph17051750",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "correlation between risk perception and pro-environmental behavior, which is consistent with existing studies [8]. It supports Hypothesis 3b that the increase in environmental risk perception will increase individuals’ pro-environmental behavior. Finally, culture and environmental risk perception were included in the Model 4 and the results suggested that environmental risk perception is positively correlated with pro-environmental behavior at a significant level. However, the correlations between all cultural types and pro-environmental behaviors were significantly reduced when compared with Model 3. It suggests that that risk perception plays a mediating role for the relationship between culture and pro-environment behavior. Path analysis is displayed in Figure 6. Hierarchy and egalitarianism are not only directly related to pro-environmental behavior, but also may increase pro-environmental behavior by increased environmental risk perception, showing that risk perception plays partial mediating role in this process (Figure 6)."
+   ]
+  },
+  {
+   "id": "W3189493874",
+   "baslik": "The Influence of Environmental Strategy, Environmental Reporting and Environmental Management Control System on Environmental and Economic Performance",
+   "yil": 2021,
+   "yazarlar": "Petr Petera, Jaroslav Wagner, Renáta Pakšiová",
+   "doi": "https://doi.org/10.3390/en14154637",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Energies 2021, 14, 4637 4 of 20 Hypotheses 8 (H8). Environmental reporting has a positive indirect effect on economic perfor- mance through the environmental management control system and environmental performance. A model comprising constructs EnvStrategy, EnvReporting, Size, EMCS, EnvPerf, and EconPerf is depicted in Figure 1. All variables (indicators) used for the measurement of the constructs mentioned can be found in Appendix A, and all constructs in the model are measured reﬂectively. Figure 1 depicts only direct relationships, however, indirect relationships have also been analysed and evaluated. Energies 2021, 14, 4637 4 of 21",
+    "Our article is inspired by a group of studies combining research on the relationship between environmental performance and economic performance with research regarding mediating and moderating variables. These studies mostly predict a positive relationship between environmental performance and economic performance. It is, therefore, possible to hypothesise: Hypotheses 7 (H7). Environmental strategy has a positive indirect effect on economic perfor- mance through the environmental management control system and environmental performance. Hypotheses 8 (H8). Environmental reporting has a positive indirect effect on economic perfor- mance through the environmental management control system and environmental performance. A model comprising constructs EnvStrategy, EnvReporting, Size, EMCS, EnvPerf, and EconPerf is depicted in Figure 1. All variables (indicators) used for the measurement of the constructs mentioned can be found in Appendix A, and all constructs in the model are measured reflectively. Figure 1 depicts only direct relationships, however, indirect re- lationships have also been analysed and evaluated."
+   ]
+  },
+  {
+   "id": "W3108869421",
+   "baslik": "Eco-Anxiety and Environmental Education",
+   "yil": 2020,
+   "yazarlar": "Panu Pihkala",
+   "doi": "https://doi.org/10.3390/su122310149",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "Sustainability 2020, 12, 10149 5 of 38 The situation is both complicated and made more descriptive by the many connotations inherent in the concept of anxiety itself. Roughly deﬁned, anxiety is usually described as a feeling of unease because of future-related uncertainty. Anxiety is closely related to fear, but fear is usually characterized by a clearer threat and a stronger physical response of ﬁght/ﬂight/freeze [47–49]. However, the concept of anxiety is often used by diﬀerent authors in a singular form with some special connotation, and these connotations diﬀer signiﬁcantly. Many health professionals have problematic forms of anxiety in mind when they use the concept: for them, anxiety refers to anxiety states, anxiety disorders and other strong or even pathological forms of anxiety [50]. Researchers of emotion and neuroscience often use anxiety to mean the speciﬁc processes that occur in the mind when problematic uncertainty is experienced [49,51]. In these views, it is easier to emphasize the adaptive and practical potential in anxiety. Furthermore, there is a long tradition of philosophy and psychology where anxiety is used either in the psychodynamic sense—arising from repressed emotions and experiences—or in the existentialist sense, referring to a fundamental human condition of wrestling with “existential anxiety” [52]. Figure 1 shows these key aspects of anxiety. Sustainability 2020, 12, x FOR PEER REVIEW 5 of 39",
+    "The situation is both complicated and made more descriptive by the many connotations inherent in the concept of anxiety itself. Roughly defined, anxiety is usually described as a feeling of unease because of future-related uncertainty. Anxiety is closely related to fear, but fear is usually characterized by a clearer threat and a stronger physical response of fight/flight/freeze [47–49]. However, the concept of anxiety is often used by different authors in a singular form with some special connotation, and these connotations differ significantly. Many health professionals have problematic forms of anxiety in mind when they use the concept: for them, anxiety refers to anxiety states, anxiety disorders and other strong or even pathological forms of anxiety [50]. Researchers of emotion and neuroscience often use anxiety to mean the specific processes that occur in the mind when problematic uncertainty is experienced [49,51]. In these views, it is easier to emphasize the adaptive and practical potential in anxiety. Furthermore, there is a long tradition of philosophy and psychology where anxiety is used either in the psychodynamic sense—arising from repressed emotions and experiences—or in the existentialist sense, referring to a fundamental human condition of wrestling with “existential anxiety” [52]. Figure 1 shows these key aspects of anxiety."
+   ]
+  },
+  {
+   "id": "W2766156235",
+   "baslik": "The Psychology of Cows",
+   "yil": 2017,
+   "yazarlar": "Lori Marino, Kristin Allen",
+   "doi": "https://doi.org/10.26451/abc.04.04.06.2017",
+   "lisans": "CC-BY",
+   "paragraflar": [
+    "List of Major Peer-Reviewed Journals Searched Animal Behaviour Animal Behavior and Cognition Animal Cognition Animal Welfare Applied Animal Behavior Science Behaviour Behavioural Brain Research Behavioural Processes Brain, Behavior & Evolution Current Biology Domestic Animal Endocrinology Hormones & Behavior International Journal of Comparative Psychology Journal of Animal Science Journal of Comparative Psychology Journal of Dairy Science Journal of Mammalogy Nature Physiology and Behavior Public Library of Science (PLoS) Biology Public Library of Science (PLoS) ONE Science",
+    "Moreover, housing studies like those reviewed above (see “Bonding and Alliances”) have also suggested potential psychological benefits for cows that have the opportunity for social learning. Summary of social complexity. Given a general definition of social complexity as the number of differentiated relationships, the knowledge about conspecifics, and the knowledge of one’s own and other animals' social interactions and relationships, cows display broad parameters of social complexity in empirical studies. They have demonstrated knowledge about conspecifics and the exchange of relevant social knowledge with conspecifics. Through dominance hierarchies and affiliative bonds, they have demonstrated knowledge about conspecifics and of their own social interactions with them.",
+    "In this paper we have identified a number of findings from the scientific literature on cow learning, memory, emotions, personality, and social complexity (collectively cow psychology) showing that cows are far more sophisticated and sensitive than the simple grazers they are perceived to be by many members of our own species (Herzog, 2010; Joy, 2009). These ideologies held by humans, which are incongruent with extant scientific understanding, have been largely maintained by powerful economic and political forces. Moreover, the body of scientific knowledge has been similarly shaped and limited by this ideology. The current literature demonstrates that cows:"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "surum": 1,
+ "kaynak": "turnitin-ai-raporu",
+ "ad": "proje-onerisi",
+ "dil": "tr",
+ "turnitin_genel_yuzde": null,
+ "turnitin_yuzde_gizli": true,
+ "kelime": 4719,
+ "gercek_etiket": "insan-agirlikli",
+ "not": "Kullanıcının yayımlanmamış proje önerisi; metin pakete girmez, yalnız Turnitin sonucu."
+}

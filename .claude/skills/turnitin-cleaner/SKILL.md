@@ -9,13 +9,14 @@ Gemini'deki `turnitin-cleaner` skill'i ve kuralının Claude karşılığıdır.
 
 ## Önce: koruma kuralları
 - Sayı, yüzde, birim, istatistik, ilaç adı, doz, atıf numarası ve Tablo/Şekil referansı değişmez. Kaynakta olmayan bilgi eklenmez.
-- Çalışmaya özel ve alan kural dosyalarındaki terim ve hat kuralları (ör. anket/ölçek ayrımı) korunur.
+- Çalışmaya özel ve konu kural dosyalarındaki terim ve hat kuralları (ör. anket/ölçek ayrımı) korunur.
 
 ## Adımlar
 1. **Ön ölçüm:** Metni dosyaya al (bölüm dosyasıysa doğrudan) ve çalıştır:
    ```bash
    python3 ortaklar/araclar/detect_tr_ai.py <dosya> --register akademik-resmi --json
    ```
+   Kullanıcının elinde Turnitin yapay zekâ raporu varsa önce `ortaklar/araclar/turnitin <rapor.pdf>` ile işaretli paragrafları çıkar; temizliği onlardan başlat.
    Tüm hat için: `ortaklar/araclar/kontrol <dosya>` (kalıp + AI dedektörü + intihal; rapor `raporlar/kontrol-ozet.md`).
 2. **Yeniden yazım** (yalnız işaretli paragraflarda):
    - **Kalıp sinyali → 0:** "hayati önem taşımaktadır", "önem arz etmektedir", "bu bağlamda", "ışık tutmaktadır", "gözler önüne sermektedir", "büyük bir titizlikle", "çetrefilli süreç", "madalyonun diğer yüzü" ve benzeri dolgu/çeviri deyimleri ayıklanır.

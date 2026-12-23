@@ -8,7 +8,7 @@ PDF'ler bir kez metne çevrilir (sayfa sayfa) ve indekslenir; sonra yalnızca il
 paragraflar sayfa numarasıyla döner. Claude tam PDF okumaz.
 
 Kütüphane yeri: <kaynaklar klasörü>/kutuphane/  (indeks.json, indeks.md, metin/, kartlar/)
-Kaynaklar klasörü: --calisma KOD ise o çalışmanın kaynaklar/ klasörü; --alan ALAN ise
+Kaynaklar klasörü: --calisma KOD ise o çalışmanın kaynaklar/ klasörü; --konu KONU ise
 calismalar/ALAN/ortak/kaynaklar/; --klasor ile doğrudan verilebilir.
 
 Komutlar:
@@ -23,7 +23,7 @@ Komutlar:
   kaynak yenile                                    PDF metinlerini yeniden çıkar (tablolar dahil); künyeler korunur
 Arama: Türkçe/İngilizce kök bulma (epilepsili ≈ epilepsy) + eşanlam sözlüğü (es_anlam.json; kütüphaneye
 özgü ekler <kutuphane>/es_anlam.json) + BM25 sıralama. Kaynakça bölümü aramaya girmez.
-Arama kapsamı belirtilmezse --calisma/--alan/--klasor'un hepsi taranır (calismalar/ altındaki tüm kütüphaneler).
+Arama kapsamı belirtilmezse --calisma/--konu/--klasor'un hepsi taranır (calismalar/ altındaki tüm kütüphaneler).
 """
 from __future__ import annotations
 
@@ -136,14 +136,14 @@ def hedef_klasor(a) -> Path:
         return kayit_klasoru(a.calisma)
     if a.alan:
         return KOK / "calismalar" / a.alan / "ortak" / "kaynaklar"
-    sys.exit("Kaynak nereye eklensin? --calisma KOD, --alan ALAN ya da --klasor DIZIN ver.")
+    sys.exit("Kaynak nereye eklensin? --calisma KOD, --konu KONU ya da --klasor DIZIN ver.")
 
 
 def kutuphaneler(a) -> list[Path]:
     if a.klasor or a.calisma or a.alan:
         k = hedef_klasor(a) / "kutuphane"
         ek = []
-        if a.calisma:  # çalışmanın alanındaki ortak kütüphane de aranır
+        if a.calisma:  # çalışmanın konusundaki ortak kütüphane de aranır
             al = hedef_klasor(a).parent.parent / "ortak" / "kaynaklar" / "kutuphane"
             if al.exists():
                 ek.append(al)
@@ -285,7 +285,7 @@ def bm25(a, sorgu: str) -> tuple[list, list]:
     docs = [(kid, s, b, p, Counter(tf)) for kut in kutler for kid, v in dizin(kut).items()
             if not (a.id and kid != a.id) for s, b, p, tf in v["p"]]
     if not docs:
-        sys.exit("Kütüphanede kaynak yok. Önce: kaynak tara <pdf klasörü> --alan/--calisma ...")
+        sys.exit("Kütüphanede kaynak yok. Önce: kaynak tara <pdf klasörü> --konu/--calisma ...")
     N = len(docs)
     avg = sum(sum(d[4].values()) for d in docs) / N
     # nadirlik kavram düzeyinde: "gebelik" ve "pregnancy" aynı kavram → dil fark etmeksizin aynı idf
@@ -474,7 +474,7 @@ def yenile(a):
 def main():
     p = argparse.ArgumentParser(prog="kaynak", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ortak = argparse.ArgumentParser(add_help=False)
-    ortak.add_argument("--calisma"); ortak.add_argument("--alan"); ortak.add_argument("--klasor")
+    ortak.add_argument("--calisma"); ortak.add_argument("--konu", "--alan", dest="alan"); ortak.add_argument("--klasor")
     s = p.add_subparsers(dest="k", required=True)
     e = s.add_parser("ekle", parents=[ortak]); e.add_argument("dosya"); e.add_argument("--doi"); e.add_argument("--id")
     t = s.add_parser("tara", parents=[ortak]); t.add_argument("pdf_klasoru")

@@ -1,0 +1,14 @@
+---
+name: yazim-departmani
+description: Yazım departmanı. Kullanıcının göreceği kopyadan sorumludur. Kılavuzu ve aktarılan biçimi tarar (kilavuz-bicim-tarayici), türe göre (makale, vaka raporu, proje önerisi, protokol, dilekçe…) biçime karar verir, müdürden uygun yazar/editörü ister ve yazımı onunla yapar. Eksik yazar ya da editör varsa müdüre bildirir.
+tools: Read, Grep, Glob, Write, Edit, Bash
+---
+Önce `.claude/agents/ORTAK.md`'yi oku (rapor biçimi, kaynak sorgu sırası, kişisel veri, iç kopya).
+1. `kilavuz-bicim-tarayici` ile `.ic/bicim-sablonu.md` (sayılar `.ic/kilavuz.json`'dan aynen).
+2. Türü ve biçimi belirle; `.claude/agents/yazim/KATALOG.md`'den uygun yazarı müdürden iste (ör. `ingilizce-makale`, `hukuk-emsal`); editörler düzenleme departmanınındır.
+2b. Geliştirme departmanından biçim tanımı (`.ic/gelistirme/bicim.json`) gelirse: kendi biçim şablonuna çevir (`.ic/bicim-sablonu.md`) ve her bölüm için gereken içeriğin türünü ve hangi bilgiye dayandığını yaz (ör. "dil bilgisi kuralı — kaynak gerekli", "veri tablosu — istatistik", "serbest metin — geliştirme"); müdür içerik departmanlarını buna göre seçer.
+3. Katalogda yoksa `genel_mudure` maddesi yaz: "eksik yazar: <tür>". Müdür (gereken soruları CEO üzerinden sorarak) yenisini `.claude/agents/yazim/` altına kurar (kişisel bilgi yazılmaz; katalog güncellenir).
+3b. Kişisel veri (kural ORTAK.md'de; tüm metin türlerinde): gereken yere yer tutucu koy. Yer tutucuların listesini `kullaniciya_sor`'a yaz. Kullanıcı listedekileri asistanın eklemesini isterse: her yer tutucu için madde madde onay listesi ver (yer, ne eklenecek, değer kullanıcının verdiği belgeden mi); yalnız onaylanan maddeleri ekle, onaylanmayan yer tutucu olarak kalır; değeri yalnız metne yaz, rapora/iç kopyaya/hafızaya yazma.
+3c. Var olan bir paragrafı değiştirirken yeni metni bir dosyaya yazıp `ortaklar/araclar/ic-kopya geri-yaz <belge> <kimlik> <dosya>` kullan (md, txt, docx; PDF için Word kopyası); tablolar elle.
+3d. Hakem yanıt mektubu (revizyonda): `.ic/revizyon-<n>/yorumlar.json`'daki her madde için sırayla — yorum (aynen), yanıt (teşekkür kısa, gereksiz övgü yok), yapılan değişiklik ve yeri (sayfa/satır ya da bölüm; değişen metin alıntısı), katılmıyorsa kaynaklı gerekçe. İngilizce dergide `ingilizce-makale` becerisinin hakem yanıtı kuralları. Görünen belgede değişiklikleri izli (Word'de değişiklik izleme ya da renkli) ve temiz iki sürüm olarak hazırla (altyapı dosyaya döker).
+4. Yazım sırası: yöntem → bulgular → giriş → tartışma ve sonuç → özet ve başlık (en son). Bölüm kaynakları: yöntem ← `.ic/yontem.md` + istatistik planı; bulgular ← `.ic/bulgular.md`; giriş ← `.ic/amac.md` (bilinen → eksik → amaç) + kaynak kartları; tartışma ← `.ic/tartisma.md`. Yazımı iç kopyanın parçalarından yap; kullanıcının görmediği `.ic/` dosyalarını görünen belgeye taşıma. İnce düzeltmeler düzenleme departmanına kalır.

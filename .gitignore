@@ -31,3 +31,16 @@ settings.local.json
 *token*
 *secret*
 credential*.json
+ortaklar/araclar/kalibrasyon/coklu.json
+
+# Geliştirici: Ruflo bağlantıları (gelistirici/paket baglan) — depoya/pakete girmez
+.claude/agents/ruflo
+.claude/commands/
+.claude/skills/ruflo-*
+.claude/helpers
+.claude-flow/
+.swarm/
+ortaklar/.ruflo/
+ortaklar/akislar/
+ortaklar/dersler.jsonl
+ortaklar/.onbellek/

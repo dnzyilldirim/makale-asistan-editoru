@@ -1,0 +1,232 @@
+{
+ "surum": 1,
+ "model": "Claude Opus 5.5",
+ "tarih": "2026-12-23",
+ "not": "Kalibrasyon için yazılmış yapay zekâ metni (ikinci set: eğitim, sosyal bilimler, mühendislik, fen); kişisel veri yok.",
+ "paragraflar": [
+  {
+   "dil": "tr",
+   "konu": "eğitim",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Dijital teknolojilerin eğitim ortamlarına hızla entegre olması, öğretmenlerin pedagojik rollerini köklü biçimde dönüştürmektedir. Günümüzde öğretmenden yalnızca bilgi aktarması değil, öğrencilerin dijital kaynaklara eleştirel bir bakışla yaklaşmasını sağlayacak öğrenme ortamları tasarlaması da beklenmektedir. Bu bağlamda öğretmenlerin teknopedagojik alan bilgisi, öğretimin niteliğini belirleyen temel değişkenlerden biri olarak öne çıkmaktadır. Ne var ki ulusal literatürde, bu bilginin sınıf içi uygulamalara nasıl yansıdığını doğrudan gözleme dayalı olarak inceleyen çalışmaların sınırlı kaldığı görülmektedir. Bu çalışma, söz konusu boşluğu doldurmaya katkı sunmayı amaçlamaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "eğitim",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Araştırmada nitel araştırma desenlerinden durum çalışması kullanılmıştır. Çalışma grubunu, 2023-2024 eğitim-öğretim yılında Ankara ilinde görev yapan ve amaçlı örnekleme yöntemiyle belirlenen 14 ortaokul matematik öğretmeni oluşturmaktadır. Veriler yarı yapılandırılmış görüşme formu ve sınıf içi gözlemler aracılığıyla toplanmıştır. Görüşmeler ortalama 45 dakika sürmüş, katılımcıların izniyle ses kaydına alınmış ve ardından yazıya dökülmüştür. Elde edilen veriler, tümevarımsal içerik analizi yaklaşımıyla iki araştırmacı tarafından bağımsız olarak kodlanmış; kodlayıcılar arası uyum Miles ve Huberman formülüyle hesaplanarak 0,87 olarak bulunmuştur."
+  },
+  {
+   "dil": "tr",
+   "konu": "eğitim",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Bulgular, öğretmenlerin büyük çoğunluğunun dijital araçları öğretim sürecine dahil etme konusunda istekli olduğunu, ancak bu araçları çoğunlukla sunum amacıyla kullandığını ortaya koymaktadır. Bu durum, teknolojinin öğrenci merkezli etkinliklere dönüştürülmesinde önemli bir eksiklik olduğuna işaret etmektedir. Benzer şekilde alanyazındaki çeşitli çalışmalar da öğretmenlerin teknolojiyi daha çok geleneksel öğretim yöntemlerini destekleyici bir unsur olarak konumlandırdığını vurgulamaktadır. Bu bulgu, hizmet içi eğitim programlarının yalnızca araç kullanımını değil, aynı zamanda pedagojik tasarım becerilerini de kapsayacak biçimde yeniden yapılandırılması gerektiğini düşündürmektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "sosyoloji",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Kentleşme süreci, bireylerin gündelik yaşam pratiklerini ve toplumsal ilişki ağlarını derinden etkileyen çok boyutlu bir olgudur. Özellikle kırdan kente göç eden ailelerde geleneksel dayanışma biçimlerinin kent koşullarına nasıl uyarlandığı, sosyolojik açıdan önemli bir araştırma alanı oluşturmaktadır. Bu süreçte hemşehri dernekleri, komşuluk ilişkileri ve dini cemaatler gibi aracı yapılar, göçmenlerin kente uyumunu kolaylaştıran işlevler üstlenmektedir. Ancak dijitalleşmenin yaygınlaşmasıyla birlikte bu yapıların dönüşümüne ilişkin kapsamlı bir değerlendirme henüz yapılmamıştır. Bu makale, söz konusu dönüşümü kuramsal ve görgül boyutlarıyla ele almaktadır."
+  },
+  {
+   "dil": "tr",
+   "konu": "iletişim",
+   "bolum": "bulgular",
+   "tur": "ai",
+   "metin": "Katılımcıların yüzde 68,4'ü haberlere öncelikli olarak sosyal medya platformları üzerinden ulaştığını belirtmiştir. Geleneksel medya kaynaklarını tercih edenlerin oranı ise yüzde 21,7 düzeyinde kalmıştır. Yaş grupları arasında anlamlı bir farklılık bulunmuş olup 18-24 yaş grubundaki katılımcıların sosyal medyayı haber kaynağı olarak kullanma oranı diğer gruplara göre belirgin biçimde yüksektir (χ²=24,36; p<0,001). Bununla birlikte, sosyal medya üzerinden haber takip eden katılımcıların yalnızca yüzde 31,2'si karşılaştıkları haberin doğruluğunu başka bir kaynaktan teyit ettiğini ifade etmiştir. Bu bulgu, dijital medya okuryazarlığına ilişkin ciddi bir gereksinime işaret etmektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "sosyal politika",
+   "bolum": "sonuc",
+   "tur": "ai",
+   "metin": "Sonuç olarak bu çalışma, sosyal yardım programlarının yoksulluğun azaltılmasında kısa vadede etkili olduğunu, ancak uzun vadeli istihdam üzerindeki etkisinin sınırlı kaldığını göstermektedir. Yardımların istihdam odaklı destek mekanizmalarıyla bütünleştirilmemesi, yararlanıcıların yardıma bağımlılığını artırma riski taşımaktadır. Bu nedenle politika yapıcıların, nakdi transferleri mesleki eğitim, iş arama desteği ve çocuk bakım hizmetleri gibi tamamlayıcı uygulamalarla birlikte ele alması önerilmektedir. Gelecek çalışmalarda programların farklı bölgelerdeki etkilerinin karşılaştırmalı olarak incelenmesi, yerel koşullara uygun politika tasarımına önemli katkılar sağlayacaktır."
+  },
+  {
+   "dil": "tr",
+   "konu": "inşaat mühendisliği",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Deneysel çalışmada, farklı oranlarda uçucu kül içeren beton numuneleri hazırlanmıştır. Çimento, ağırlıkça yüzde 0, 10, 20 ve 30 oranlarında uçucu kül ile ikame edilmiş, su/bağlayıcı oranı tüm karışımlarda 0,45 olarak sabit tutulmuştur. Her karışım için 150 mm boyutlarında küp numuneler üretilmiş ve numuneler 7, 28 ve 90 günlük kür sürelerinin sonunda basınç dayanımı deneyine tabi tutulmuştur. Deneyler TS EN 12390-3 standardına uygun olarak gerçekleştirilmiştir. Ayrıca numunelerin su emme kapasiteleri ve kılcal geçirimlilik değerleri de belirlenerek dayanıklılık özellikleri kapsamlı biçimde değerlendirilmiştir."
+  },
+  {
+   "dil": "tr",
+   "konu": "bilgisayar mühendisliği",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Derin öğrenme tabanlı yöntemler, son yıllarda görüntü sınıflandırma, doğal dil işleme ve konuşma tanıma gibi pek çok alanda kayda değer başarılar elde etmiştir. Ancak bu modellerin yüksek hesaplama maliyeti, kaynakları kısıtlı gömülü sistemlerde kullanımlarını önemli ölçüde sınırlamaktadır. Model sıkıştırma teknikleri, bu soruna çözüm olarak öne çıkan yaklaşımlar arasında yer almaktadır. Budama, nicemleme ve bilgi damıtma gibi yöntemler, model doğruluğunu belirgin biçimde düşürmeden parametre sayısını ve çıkarım süresini azaltmayı hedeflemektedir. Bu çalışmada, söz konusu tekniklerin düşük güçlü mikrodenetleyiciler üzerindeki etkinliği karşılaştırmalı olarak incelenmektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "çevre",
+   "bolum": "tartisma",
+   "tur": "ai",
+   "metin": "Elde edilen sonuçlar, çalışma alanındaki yeraltı suyu örneklerinde nitrat konsantrasyonlarının mevsimsel olarak belirgin bir değişim gösterdiğini ortaya koymaktadır. Özellikle ilkbahar aylarında ölçülen yüksek değerlerin, bu dönemde yoğunlaşan tarımsal gübre uygulamalarıyla ilişkili olduğu düşünülmektedir. Bu bulgu, benzer tarımsal havzalarda yürütülen önceki çalışmalarla da uyumluluk göstermektedir. Bununla birlikte, bazı kuyularda yıl boyunca yüksek seyreden değerler, noktasal kirlilik kaynaklarının da etkili olabileceğine işaret etmektedir. Bu nedenle bölgede sürdürülebilir su yönetimi için gübre kullanımına yönelik düzenlemelerin yanı sıra kaynak bazlı izleme programlarının da hayata geçirilmesi gerekmektedir."
+  },
+  {
+   "dil": "tr",
+   "konu": "kimya",
+   "bolum": "bulgular",
+   "tur": "ai",
+   "metin": "Sentezlenen nanopartiküllerin yapısal özellikleri X-ışını kırınımı (XRD) ve taramalı elektron mikroskobu (SEM) ile karakterize edilmiştir. XRD desenlerinde gözlenen karakteristik pikler, partiküllerin kübik spinel yapıda kristalleştiğini doğrulamaktadır. Scherrer denklemi kullanılarak hesaplanan ortalama kristal boyutu 18,4 nm olarak bulunmuştur. SEM görüntüleri, partiküllerin büyük ölçüde küresel morfolojiye sahip olduğunu ve belirli bölgelerde aglomerasyon eğilimi gösterdiğini ortaya koymuştur. Fotokatalitik aktivite deneylerinde ise metilen mavisinin 120 dakikalık görünür ışık ışınlaması sonunda yüzde 92,6 oranında bozunduğu belirlenmiştir."
+  },
+  {
+   "dil": "tr",
+   "konu": "biyoloji",
+   "bolum": "giris",
+   "tur": "ai",
+   "metin": "Biyolojik çeşitlilik, ekosistemlerin işlevselliğini ve dayanıklılığını belirleyen temel unsurlardan biridir. Ancak habitat kaybı, iklim değişikliği ve istilacı türler gibi faktörler, küresel ölçekte tür kayıplarını hızlandırmaktadır. Türkiye, üç farklı biyocoğrafik bölgenin kesişiminde yer alması nedeniyle zengin bir endemik tür çeşitliliğine sahiptir. Bu zenginliğin korunması, türlerin dağılım alanlarının ve populasyon dinamiklerinin ayrıntılı biçimde ortaya konmasını gerektirmektedir. Bu çalışmada, İç Anadolu Bölgesi'nde yayılış gösteren endemik bir bitki türünün populasyon yapısı ve tehdit durumu kapsamlı bir şekilde değerlendirilmiştir."
+  },
+  {
+   "dil": "tr",
+   "konu": "iktisat",
+   "bolum": "yontem",
+   "tur": "ai",
+   "metin": "Çalışmada 2005-2022 dönemine ait yıllık veriler kullanılarak doğrudan yabancı yatırımlar ile ekonomik büyüme arasındaki ilişki analiz edilmiştir. Değişkenlerin durağanlık sınaması için Genişletilmiş Dickey-Fuller ve Phillips-Perron birim kök testleri uygulanmıştır. Seriler arasındaki uzun dönemli ilişki ARDL sınır testi yaklaşımıyla incelenmiş, nedensellik ilişkisinin yönünü belirlemek amacıyla Toda-Yamamoto nedensellik testinden yararlanılmıştır. Modelin güvenilirliğini sınamak için otokorelasyon, değişen varyans ve normallik testleri yapılmış; parametre istikrarı ise CUSUM ve CUSUMSQ testleriyle değerlendirilmiştir."
+  },
+  {
+   "dil": "tr",
+   "konu": "eğitim",
+   "bolum": "sonuc",
+   "tur": "ai-temizlenmis",
+   "metin": "Bu araştırmada öğretmenlerin çoğu dijital araçları kullanmaya istekliydi; ancak araçları genellikle konu anlatırken ekrana yansıtmakla yetiniyorlardı. Öğrencilerin kendi ürünlerini oluşturduğu etkinlik sayısı gözlem yapılan 56 dersin yalnızca 9'unda görüldü. Görüşmelerde öğretmenler bunun nedenini daha çok zaman baskısına ve kalabalık sınıflara bağladı. Bize göre hizmet içi eğitimlerin kısa atölyeler yerine, öğretmenin kendi dersini planlayıp uygulayıp geri bildirim aldığı dönem boyu süren bir yapıya kavuşması gerekiyor."
+  },
+  {
+   "dil": "tr",
+   "konu": "sosyoloji",
+   "bolum": "tartisma",
+   "tur": "ai-temizlenmis",
+   "metin": "Görüştüğümüz ailelerin çoğu hemşehri derneklerine hâlâ üye, ama derneğe uğrama sıklığı belirgin biçimde düşmüş. Yerini büyük ölçüde mesajlaşma grupları almış: düğün, cenaze, iş ilanı ve yardım çağrıları artık bu gruplardan dolaşıyor. Bu, dayanışmanın ortadan kalktığı anlamına gelmiyor; daha çok mekândan koparak ağa taşındığını gösteriyor. Öte yandan gruplara erişimi zayıf olan yaşlı üyelerin bu ağın dışında kalması, yeni bir kırılganlık alanı yaratıyor."
+  },
+  {
+   "dil": "tr",
+   "konu": "makine mühendisliği",
+   "bolum": "bulgular",
+   "tur": "ai-temizlenmis",
+   "metin": "Isı değiştiricide en yüksek ısıl verim, 0,8 kg/s debi ve 60 °C giriş sıcaklığında yüzde 74 olarak ölçüldü. Debi 1,2 kg/s'ye çıkarıldığında basınç kaybı neredeyse iki katına çıkarken verimdeki artış yalnızca 3 puan kaldı. Kanatçık aralığını 4 mm'den 3 mm'ye indirmek ise verimi 5 puan artırdı ama kirlenme deneyinde 200 saat sonra bu farkın yarısı kayboldu. Yani tasarımda en dar kanatçık aralığı her zaman en iyi seçenek değil; bakım aralığı da hesaba katılmalı."
+  },
+  {
+   "dil": "tr",
+   "konu": "fizik",
+   "bolum": "giris",
+   "tur": "ai-temizlenmis",
+   "metin": "İnce film güneş hücrelerinde verimi sınırlayan başlıca etkenlerden biri, ara yüzeylerdeki yük taşıyıcı kayıplarıdır. Perovskit tabanlı hücreler son on yılda laboratuvar ölçeğinde yüzde 25'in üzerine çıkan verimlere ulaştı; ancak nem ve ısıya karşı kararlılık sorunları ticari kullanımı hâlâ geciktiriyor. Bu çalışmada, ara yüzeye eklenen ince bir oksit tabakasının hem kararlılığı hem de açık devre gerilimini nasıl etkilediğini inceledik."
+  },
+  {
+   "dil": "en",
+   "konu": "education",
+   "bolum": "introduction",
+   "tur": "ai",
+   "metin": "The rapid integration of digital technologies into classrooms has fundamentally reshaped the role of teachers. Educators are no longer expected merely to transmit knowledge; they are increasingly required to design learning environments that foster critical engagement with digital resources. In this context, teachers' technological pedagogical content knowledge has emerged as a key determinant of instructional quality. However, relatively few studies have examined how this knowledge translates into actual classroom practice through direct observation. The present study seeks to address this gap by investigating the ways in which secondary school teachers integrate digital tools into their everyday teaching."
+  },
+  {
+   "dil": "en",
+   "konu": "education",
+   "bolum": "methods",
+   "tur": "ai",
+   "metin": "A qualitative multiple case study design was employed. Participants were 14 lower secondary mathematics teachers selected through purposive sampling from public schools during the 2023-2024 academic year. Data were collected through semi-structured interviews and non-participant classroom observations. Each interview lasted approximately 45 minutes, was audio-recorded with the participant's consent, and was subsequently transcribed verbatim. The data were analyzed using inductive content analysis, with two researchers independently coding the transcripts. Inter-coder agreement was calculated using the Miles and Huberman formula and was found to be 0.87, indicating a high level of reliability."
+  },
+  {
+   "dil": "en",
+   "konu": "sociology",
+   "bolum": "discussion",
+   "tur": "ai",
+   "metin": "Our findings suggest that urban migration does not simply erode traditional forms of solidarity but rather transforms them in significant ways. Kinship-based networks continue to play an important role in facilitating access to housing and employment, yet their functions are increasingly mediated through digital communication platforms. This observation is consistent with previous research highlighting the adaptive capacity of informal social networks in rapidly changing urban environments. At the same time, the results point to emerging inequalities, as individuals with limited digital literacy may be excluded from these reconfigured networks. Future research should therefore explore the implications of this digital divide for social integration."
+  },
+  {
+   "dil": "en",
+   "konu": "communication",
+   "bolum": "results",
+   "tur": "ai",
+   "metin": "A total of 68.4% of respondents reported that social media platforms were their primary source of news, whereas only 21.7% relied mainly on traditional media outlets. Significant differences were observed across age groups, with participants aged 18-24 being considerably more likely to use social media for news consumption than older respondents (χ² = 24.36, p < 0.001). Notably, only 31.2% of social media news users indicated that they routinely verified the accuracy of news items using additional sources. These findings highlight a pressing need for targeted media literacy interventions, particularly among younger audiences."
+  },
+  {
+   "dil": "en",
+   "konu": "social policy",
+   "bolum": "conclusion",
+   "tur": "ai",
+   "metin": "In conclusion, this study demonstrates that cash transfer programs are effective in reducing poverty in the short term, while their long-term impact on employment outcomes remains limited. The absence of integration between financial assistance and employment-oriented support mechanisms may increase the risk of welfare dependency among beneficiaries. Policymakers should therefore consider combining cash transfers with complementary interventions such as vocational training, job search assistance, and affordable childcare services. Future research comparing the effects of these programs across different regional contexts would provide valuable insights for the design of locally tailored social policies."
+  },
+  {
+   "dil": "en",
+   "konu": "civil engineering",
+   "bolum": "methods",
+   "tur": "ai",
+   "metin": "Concrete specimens containing varying proportions of fly ash were prepared for the experimental program. Portland cement was replaced by fly ash at levels of 0%, 10%, 20%, and 30% by weight, while the water-to-binder ratio was kept constant at 0.45 for all mixtures. For each mixture, 150 mm cube specimens were cast and subjected to compressive strength testing after curing periods of 7, 28, and 90 days in accordance with EN 12390-3. In addition, water absorption and capillary sorptivity tests were conducted to provide a comprehensive assessment of the durability characteristics of the mixtures."
+  },
+  {
+   "dil": "en",
+   "konu": "computer science",
+   "bolum": "introduction",
+   "tur": "ai",
+   "metin": "Deep learning approaches have achieved remarkable success across a wide range of domains, including image classification, natural language processing, and speech recognition. However, the substantial computational cost of these models significantly limits their deployment on resource-constrained embedded systems. Model compression techniques have emerged as a promising solution to this challenge. Methods such as pruning, quantization, and knowledge distillation aim to reduce the number of parameters and inference latency without substantially compromising model accuracy. In this paper, we present a comprehensive comparative evaluation of these techniques on low-power microcontrollers."
+  },
+  {
+   "dil": "en",
+   "konu": "environmental science",
+   "bolum": "discussion",
+   "tur": "ai",
+   "metin": "The results reveal pronounced seasonal variation in nitrate concentrations in groundwater samples from the study area. The elevated levels observed during the spring months are likely attributable to the intensive application of agricultural fertilizers during this period. This finding is consistent with previous studies conducted in comparable agricultural catchments. Nevertheless, the persistently high concentrations recorded at several wells throughout the year suggest that point sources of contamination may also play a role. Consequently, sustainable water management in the region will require not only stricter regulation of fertilizer use but also the implementation of source-specific monitoring programs."
+  },
+  {
+   "dil": "en",
+   "konu": "chemistry",
+   "bolum": "results",
+   "tur": "ai",
+   "metin": "The structural properties of the synthesized nanoparticles were characterized using X-ray diffraction (XRD) and scanning electron microscopy (SEM). The characteristic peaks observed in the XRD patterns confirmed that the particles crystallized in a cubic spinel structure. The average crystallite size, calculated using the Scherrer equation, was found to be 18.4 nm. SEM images revealed that the particles exhibited a predominantly spherical morphology, with a tendency toward agglomeration in certain regions. In photocatalytic activity tests, 92.6% of methylene blue was degraded after 120 minutes of visible light irradiation, demonstrating the excellent catalytic performance of the material."
+  },
+  {
+   "dil": "en",
+   "konu": "biology",
+   "bolum": "introduction",
+   "tur": "ai",
+   "metin": "Biodiversity is a fundamental determinant of ecosystem functioning and resilience. However, factors such as habitat loss, climate change, and invasive species are accelerating species extinctions on a global scale. Mediterranean regions, which harbor exceptionally high levels of endemism, are particularly vulnerable to these pressures. Effective conservation of this diversity requires detailed knowledge of species distributions and population dynamics. In this study, we provide a comprehensive assessment of the population structure and conservation status of an endemic plant species distributed across the central Anatolian steppe, with the aim of informing evidence-based conservation strategies."
+  },
+  {
+   "dil": "en",
+   "konu": "economics",
+   "bolum": "methods",
+   "tur": "ai",
+   "metin": "This study employs annual data for the period 2005-2022 to examine the relationship between foreign direct investment and economic growth. The stationarity properties of the variables were assessed using the Augmented Dickey-Fuller and Phillips-Perron unit root tests. The existence of a long-run relationship was investigated using the ARDL bounds testing approach, and the direction of causality was determined using the Toda-Yamamoto causality procedure. To ensure the robustness of the model, diagnostic tests for serial correlation, heteroskedasticity, and normality were performed, and parameter stability was evaluated using the CUSUM and CUSUMSQ tests."
+  },
+  {
+   "dil": "en",
+   "konu": "psychology",
+   "bolum": "discussion",
+   "tur": "ai",
+   "metin": "The present findings indicate that mindfulness-based interventions are associated with significant reductions in perceived stress among university students. These results align with a growing body of evidence supporting the efficacy of such programs in educational settings. Importantly, the effects were maintained at the three-month follow-up, suggesting that the skills acquired during the intervention may have lasting benefits. Nevertheless, several limitations should be acknowledged. The relatively small sample size and the absence of an active control group limit the generalizability of the findings. Future studies with larger and more diverse samples are needed to confirm these results."
+  },
+  {
+   "dil": "en",
+   "konu": "education",
+   "bolum": "conclusion",
+   "tur": "ai-temizlenmis",
+   "metin": "Most of the teachers we observed were keen to use digital tools, but in practice they mostly projected slides while explaining the topic. Students made something of their own in only 9 of the 56 lessons we sat in on. When we asked why, teachers pointed to time pressure and crowded classrooms far more often than to a lack of skills. We think in-service training would work better as a term-long cycle in which teachers plan a lesson, teach it, and get feedback, rather than as one-off workshops."
+  },
+  {
+   "dil": "en",
+   "konu": "sociology",
+   "bolum": "discussion",
+   "tur": "ai-temizlenmis",
+   "metin": "Most families we interviewed still belong to a hometown association, but few of them visit it anymore. Group chats have taken over much of what the association used to do: news of weddings and funerals, job openings and calls for help now travel there. This does not mean solidarity has faded; it has moved off the premises and onto the network. The catch is that older members who are not on these chats end up outside the loop, which is a new kind of vulnerability."
+  },
+  {
+   "dil": "en",
+   "konu": "mechanical engineering",
+   "bolum": "results",
+   "tur": "ai-temizlenmis",
+   "metin": "The heat exchanger reached its best thermal efficiency, 74%, at a flow rate of 0.8 kg/s and an inlet temperature of 60 °C. Raising the flow to 1.2 kg/s nearly doubled the pressure drop but added only 3 points of efficiency. Narrowing the fin spacing from 4 mm to 3 mm gained 5 points, yet after 200 hours of fouling about half of that gain was gone. So the tightest fin spacing is not automatically the best choice; maintenance intervals have to be part of the design decision."
+  },
+  {
+   "dil": "en",
+   "konu": "physics",
+   "bolum": "introduction",
+   "tur": "ai-temizlenmis",
+   "metin": "Charge-carrier losses at interfaces are one of the main things holding back thin-film solar cell efficiency. Perovskite cells have passed 25% efficiency in the lab over the past decade, but they still degrade too quickly under heat and humidity to be sold at scale. Here we look at what happens when a very thin oxide layer is added at the interface, and whether it helps with stability and open-circuit voltage at the same time."
+  }
+ ]
+}

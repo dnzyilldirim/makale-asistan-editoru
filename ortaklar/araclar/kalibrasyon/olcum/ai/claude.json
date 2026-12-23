@@ -1,0 +1,122 @@
+{
+ "surum": 1,
+ "model": "Claude Opus 5.5",
+ "tarih": "2026-12-22",
+ "not": "Ölçüm seti: tamamı yapay zekâ yazımı tam metinler (kalibrasyonda kullanılmaz).",
+ "metinler": [
+  {
+   "dil": "tr",
+   "konu": "migren",
+   "etiket": "ai",
+   "paragraflar": [
+    "Migren, tekrarlayan baş ağrısı atakları ile seyreden ve bireyin günlük yaşamını önemli ölçüde etkileyen yaygın bir nörolojik hastalıktır. Dünya Sağlık Örgütü verilerine göre migren, en fazla yeti yitimine yol açan hastalıklar arasında yer almaktadır. Hastalığın patofizyolojisi tam olarak aydınlatılamamış olsa da trigeminovasküler sistemin aktivasyonu ve kalsitonin genle ilişkili peptidin salınımı temel mekanizmalar olarak kabul edilmektedir.",
+    "Tedavi yaklaşımları akut atak tedavisi ve koruyucu tedavi olmak üzere iki ana başlık altında değerlendirilmektedir. Akut tedavide basit analjezikler ve triptanlar yaygın olarak kullanılırken, sık atak geçiren hastalarda beta blokerler, antiepileptikler ve antidepresanlar koruyucu amaçla tercih edilmektedir. Son yıllarda geliştirilen monoklonal antikorlar ise özellikle dirençli olgularda umut verici sonuçlar ortaya koymaktadır.",
+    "Sonuç olarak, migrenin etkin yönetimi için bireyselleştirilmiş bir tedavi planının oluşturulması büyük önem taşımaktadır. Hastaların tetikleyici faktörler konusunda bilgilendirilmesi, yaşam tarzı değişikliklerinin teşvik edilmesi ve düzenli takip yapılması, tedavi başarısını artıran temel unsurlar arasında yer almaktadır."
+   ]
+  },
+  {
+   "dil": "tr",
+   "konu": "antibiyotik direnci",
+   "etiket": "ai",
+   "paragraflar": [
+    "Antimikrobiyal direnç, günümüzde küresel halk sağlığını tehdit eden en önemli sorunlardan biri olarak kabul edilmektedir. Antibiyotiklerin uygunsuz ve aşırı kullanımı, dirençli bakterilerin ortaya çıkmasını ve yayılmasını hızlandırmaktadır. Bu durum, tedavi seçeneklerinin daralmasına, hastanede kalış sürelerinin uzamasına ve sağlık harcamalarının artmasına neden olmaktadır.",
+    "Bu çalışmanın amacı, birinci basamak sağlık kuruluşlarında antibiyotik reçeteleme alışkanlıklarını değerlendirmek ve akılcı antibiyotik kullanımını etkileyen faktörleri belirlemektir. Araştırma kapsamında, belirlenen dönemde düzenlenen reçeteler retrospektif olarak incelenmiş ve hekimlerin tanı ile antibiyotik seçimi arasındaki uyum değerlendirilmiştir.",
+    "Elde edilen bulgular, üst solunum yolu enfeksiyonlarında antibiyotik reçeteleme oranının önerilen düzeylerin oldukça üzerinde olduğunu göstermektedir. Bu sonuç, hekimlere yönelik eğitim programlarının yaygınlaştırılması ve reçeteleme süreçlerinin düzenli olarak denetlenmesi gerekliliğini açıkça ortaya koymaktadır."
+   ]
+  },
+  {
+   "dil": "tr",
+   "konu": "yaşlı bakımı",
+   "etiket": "ai",
+   "paragraflar": [
+    "Nüfusun hızla yaşlanması, sağlık sistemleri üzerinde giderek artan bir yük oluşturmaktadır. Yaşlı bireylerde kronik hastalıkların sıklığı, çoklu ilaç kullanımı ve fonksiyonel kayıplar, bakım gereksinimlerini karmaşık hâle getirmektedir. Bu nedenle, yaşlılara yönelik bütüncül ve multidisipliner bakım modellerinin geliştirilmesi önemli bir gereklilik olarak öne çıkmaktadır.",
+    "Evde bakım hizmetleri, yaşlı bireylerin kendi ortamlarında yaşamlarını sürdürmelerine olanak tanıyarak yaşam kalitesinin artırılmasına katkı sağlamaktadır. Bununla birlikte, bakım verenlerin yaşadığı fiziksel ve duygusal yük, bu hizmetlerin sürdürülebilirliğini olumsuz yönde etkileyebilmektedir. Bakım verenlere yönelik destek programlarının oluşturulması, bu sorunun çözümünde kritik bir rol oynamaktadır."
+   ]
+  },
+  {
+   "dil": "tr",
+   "konu": "iş hukuku",
+   "etiket": "ai",
+   "paragraflar": [
+    "İşçinin haklı nedenle iş sözleşmesini feshetmesi, İş Kanunu'nda düzenlenen önemli bir hukuki kurumdur. Kanun, işverenin ahlak ve iyi niyet kurallarına uymayan davranışları ile işçinin sağlığını tehlikeye sokan durumları haklı fesih nedenleri arasında saymaktadır. Bu durumda işçi, bildirim süresine uymaksızın sözleşmeyi sona erdirme hakkına sahip olmaktadır.",
+    "Somut olayda davacı işçinin, ücretlerinin düzenli olarak ödenmemesi nedeniyle iş sözleşmesini feshettiği anlaşılmaktadır. Ücretin zamanında ödenmemesi, yerleşik içtihatlar uyarınca işçi açısından haklı fesih nedeni oluşturmaktadır. Bu itibarla, davacının kıdem tazminatına hak kazandığının kabulü gerekmektedir.",
+    "Açıklanan nedenlerle, ilk derece mahkemesince davanın kabulüne karar verilmesi usul ve yasaya uygun bulunmuş olup davalı vekilinin istinaf başvurusunun esastan reddine karar verilmesi gerekmektedir."
+   ]
+  },
+  {
+   "dil": "tr",
+   "konu": "hemşirelik eğitimi",
+   "etiket": "ai",
+   "paragraflar": [
+    "Simülasyon temelli eğitim, hemşirelik öğrencilerinin klinik becerilerini güvenli bir ortamda geliştirmelerine olanak sağlayan etkili bir öğretim yöntemidir. Bu yöntem, öğrencilerin gerçek hastalarla karşılaşmadan önce karar verme, iletişim ve psikomotor becerilerini pekiştirmelerine katkıda bulunmaktadır. Literatürde, simülasyon uygulamalarının öğrencilerin özgüvenini ve kaygı yönetimini olumlu yönde etkilediği bildirilmektedir.",
+    "Bu araştırma, simülasyon eğitimi alan ve almayan öğrenciler arasında klinik performans açısından anlamlı bir fark olup olmadığını belirlemek amacıyla yarı deneysel olarak tasarlanmıştır. Veriler, araştırmacılar tarafından geliştirilen gözlem formu ve standart bir öz yeterlik ölçeği aracılığıyla toplanmıştır. Bulgular, simülasyon grubunun klinik performans puanlarının kontrol grubuna kıyasla anlamlı düzeyde yüksek olduğunu göstermiştir."
+   ]
+  },
+  {
+   "dil": "tr",
+   "konu": "ilaç güvenliği",
+   "etiket": "ai",
+   "paragraflar": [
+    "İlaç güvenliği, hasta güvenliğinin temel bileşenlerinden biri olarak sağlık hizmetlerinin kalitesini doğrudan etkilemektedir. İlaç uygulama hataları, önlenebilir advers olayların önemli bir kısmını oluşturmakta ve hastalarda ciddi sonuçlara yol açabilmektedir. Bu hataların büyük bölümünün reçeteleme, hazırlama ve uygulama aşamalarında meydana geldiği bilinmektedir.",
+    "Hataların önlenmesinde elektronik reçete sistemleri, barkodlu ilaç uygulama teknolojileri ve klinik eczacı desteği gibi stratejilerin etkili olduğu gösterilmiştir. Ayrıca, sağlık çalışanlarının hata bildirimini bir öğrenme fırsatı olarak görmesini sağlayan cezalandırıcı olmayan bir güvenlik kültürünün oluşturulması da büyük önem taşımaktadır. Bu yaklaşımların bir arada uygulanması, ilaç güvenliğinin sürdürülebilir şekilde iyileştirilmesine katkı sağlayacaktır."
+   ]
+  },
+  {
+   "dil": "en",
+   "konu": "asthma",
+   "etiket": "ai",
+   "paragraflar": [
+    "Asthma is a chronic inflammatory disease of the airways characterized by variable airflow obstruction and bronchial hyperresponsiveness. It affects more than 300 million people worldwide and represents a significant burden on healthcare systems. Despite advances in pharmacological therapy, a substantial proportion of patients continue to experience poorly controlled symptoms, frequent exacerbations, and reduced quality of life.",
+    "Several factors contribute to suboptimal asthma control, including poor adherence to inhaled corticosteroids, incorrect inhaler technique, and exposure to environmental triggers. Furthermore, comorbidities such as obesity, gastroesophageal reflux disease, and allergic rhinitis may exacerbate symptoms and complicate management. Addressing these factors requires a comprehensive, patient-centered approach.",
+    "In conclusion, improving asthma outcomes necessitates a multifaceted strategy that combines optimized pharmacotherapy with structured patient education and regular follow-up. Healthcare providers should routinely assess adherence and inhaler technique, as these simple interventions can lead to meaningful improvements in disease control."
+   ]
+  },
+  {
+   "dil": "en",
+   "konu": "telemedicine",
+   "etiket": "ai",
+   "paragraflar": [
+    "The rapid expansion of telemedicine has fundamentally transformed the delivery of healthcare services in recent years. By enabling remote consultations, monitoring, and follow-up, telemedicine has the potential to improve access to care, particularly for patients in rural or underserved areas. However, its effectiveness and acceptability vary considerably across different clinical settings and patient populations.",
+    "This cross-sectional study aimed to evaluate patient satisfaction with telemedicine consultations and to identify factors associated with a positive experience. A structured questionnaire was administered to patients who had attended at least one virtual consultation during the study period. The results indicated that overall satisfaction was high, with convenience and reduced travel time cited as the most important advantages.",
+    "Nevertheless, a notable proportion of participants reported technical difficulties and concerns regarding the lack of physical examination. These findings highlight the importance of investing in user-friendly platforms and establishing clear criteria for determining when in-person evaluation remains necessary."
+   ]
+  },
+  {
+   "dil": "en",
+   "konu": "mental health",
+   "etiket": "ai",
+   "paragraflar": [
+    "Depression and anxiety are among the most prevalent mental health disorders among university students, with significant implications for academic performance and overall well-being. The transition to university life often involves increased academic pressure, financial stress, and social adjustment, all of which may contribute to psychological distress. Early identification and intervention are therefore essential to prevent long-term consequences.",
+    "Our findings revealed that nearly one-third of participants exhibited moderate to severe symptoms of depression, while a similar proportion reported clinically significant anxiety. Female students, those with lower perceived social support, and those experiencing financial difficulties were at significantly higher risk. These results underscore the urgent need for accessible and stigma-free mental health services on university campuses."
+   ]
+  },
+  {
+   "dil": "en",
+   "konu": "medical malpractice",
+   "etiket": "ai",
+   "paragraflar": [
+    "Medical malpractice liability arises when a healthcare professional deviates from the accepted standard of care, resulting in harm to the patient. To establish liability, the claimant must generally demonstrate the existence of a duty of care, a breach of that duty, causation, and actual damage. Each of these elements must be proven by a preponderance of the evidence.",
+    "In the present case, the expert report indicates that the delay in diagnosis was inconsistent with the standard of care expected of a reasonably prudent physician under similar circumstances. Furthermore, the report establishes a causal link between this delay and the deterioration of the patient's condition. Accordingly, the defendant's liability for the resulting damages must be recognized.",
+    "For the foregoing reasons, the appeal is dismissed and the judgment of the lower court is affirmed in its entirety."
+   ]
+  },
+  {
+   "dil": "en",
+   "konu": "vaccination",
+   "etiket": "ai",
+   "paragraflar": [
+    "Vaccine hesitancy has been identified by the World Health Organization as one of the top ten threats to global health. Despite the proven safety and efficacy of vaccines, declining immunization rates have led to outbreaks of preventable diseases such as measles in several countries. Understanding the determinants of vaccine hesitancy is therefore crucial for developing effective public health interventions.",
+    "Factors contributing to vaccine hesitancy include concerns about side effects, mistrust of healthcare authorities, misinformation spread through social media, and complacency regarding disease risk. Healthcare professionals play a pivotal role in addressing these concerns, as their recommendations remain one of the strongest predictors of vaccine acceptance. Tailored communication strategies that acknowledge parental concerns while providing clear, evidence-based information are essential."
+   ]
+  },
+  {
+   "dil": "en",
+   "konu": "surgery outcomes",
+   "etiket": "ai",
+   "paragraflar": [
+    "Enhanced recovery after surgery (ERAS) protocols represent a multimodal, evidence-based approach designed to reduce surgical stress and accelerate postoperative recovery. These protocols encompass preoperative counseling, optimized anesthesia and analgesia, early mobilization, and early resumption of oral intake. Their implementation has been associated with reduced complication rates and shorter hospital stays across a variety of surgical specialties.",
+    "In this retrospective analysis, we compared the outcomes of patients undergoing colorectal surgery before and after the introduction of an ERAS protocol at our institution. The median length of hospital stay decreased significantly following implementation, without any corresponding increase in readmission or complication rates. These findings support the widespread adoption of ERAS principles in routine surgical practice."
+   ]
+  }
+ ]
+}

@@ -1,10 +1,10 @@
 {
   "ozellikler": [
     {
-      "ad": "Fakülte profili",
+      "ad": "Çalışma alanı profili",
       "surum": "0.2.0",
-      "aciklama": "Asistan fakültenize (tıp, diş, eczacılık, hemşirelik, sağlık bilimleri, veteriner, hukuk) göre kaynak stili ve raporlama kılavuzlarını ayarlar.",
-      "kurulum": "fakülteyi sor → calisma ayar fakulte ..."
+      "aciklama": "Asistan çalışma alanınıza (tıp, diş, eczacılık, hemşirelik, sağlık bilimleri, veteriner, hukuk) göre kaynak stili ve raporlama kılavuzlarını ayarlar.",
+      "kurulum": "çalışma alanını sor → calisma ayar calisma_alani ..."
     },
     {
       "ad": "Hukuk: dilekçe ve emsal karar",
@@ -22,6 +22,24 @@
       "ad": "Güncelleme",
       "surum": "0.2.0",
       "aciklama": "Yeni sürümde yalnız eksik ve değişen dosyalar iner; yeni özellikler sorulur.",
+      "kurulum": ""
+    },
+    {
+      "ad": "Yapay zekâ taraması profili",
+      "surum": "0.3.0",
+      "aciklama": "Bilgisayarın belleğine göre tam / orta / hafif profil önerilir; yalnız seçilen profilin modelleri iner ve kullanılır.",
+      "kurulum": "ai-tarama --kurulum-oner → calisma ayar ai_profil <profil> → ai-tarama --profil-indir <profil>"
+    },
+    {
+      "ad": "Belge düzeyi yapay zekâ kalibrasyonu",
+      "surum": "0.3.0",
+      "aciklama": "Dedektör belgelerde daha isabetli (Türkçe yakalama %35 → %64, insana yanlış alarm %6 → %0); hazır kalibrasyonla gelir, bekleme yok. İsteyen bilgisayarına özel kalibrasyon yapabilir ama çok uzun sürer (saatler, sıradan dizüstünde bir gün).",
+      "kurulum": "isteğe bağlı: ai-tarama --kalibre"
+    },
+    {
+      "ad": "Departmanlı çalışma",
+      "surum": "0.3.0",
+      "aciklama": "Çok aşamalı işler (kaynak, yöntem, istatistik, yazım, denetim, hakem…) arka planda uzman bölümlere dağıtılır; siz yine normal sohbet edersiniz, yalnız gerekli sorular size gelir.",
       "kurulum": ""
     }
   ]

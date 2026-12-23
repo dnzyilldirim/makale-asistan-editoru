@@ -1,0 +1,61 @@
+{
+ "surum": 1,
+ "kaynak": "turnitin-ai-raporu",
+ "ad": "test-1",
+ "dil": "tr",
+ "turnitin_genel_yuzde": 0,
+ "turnitin_yuzde_gizli": false,
+ "kelime": 592,
+ "gercek_etiket": "karisik",
+ "not": "Kalibrasyon belgesi: her paragrafta ilk/son cümle yapay zekâ yazımı dolgu (Claude), ortası yayımlanmış makalelerden kısa insan alıntısı.",
+ "paragraflar": [
+  {
+   "metin": "Bölüm 1A. Bu bölümde Ankara'daki küçük bir çalışma grubunun kış dönemindeki gözlemleri sıralanıyor. that a substantial proportion of WWE Gözlem notları her hafta perşembe öğleden sonra kısa bir toplantıda gözden geçirildi.",
+   "kelime": 31,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 1B. Toplantılarda önce eksik formlar sayıldı, ardından bir sonraki haftanın planı konuşuldu. Obstetricians and family medicine physicians were selected in Grup üyeleri notlarını ortak bir deftere el yazısıyla geçirmeyi tercih etti.",
+   "kelime": 32,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 1C. Defterin ilk sayfasına kimin hangi gün nöbette olduğunu gösteren bir çizelge yapıştırıldı. Two different studies showed that more than half of the Çizelgede kırmızı kalemle işaretlenen günler bayram tatiline denk geliyordu.",
+   "kelime": 33,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 1D. Kasım ayının son haftasında yağan karla birlikte iki ziyaret ertelendi. The Epilepsy Foundation conducted an extensive study among 3500 healthcare workers. It concluded that Ertelenen ziyaretler aralık başında, sabah erken saatlerde tamamlandı.",
+   "kelime": 34,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 1E. Her ziyaretten sonra yolda geçen süre ve bekleme süresi ayrı ayrı yazıldı. The questionnaire was compiled according to the new Estonian guidelines setting out the main principles of epilepsy management for WWE Bekleme süresi en uzun olan birim, hastanenin arka girişindeki eski poliklinik binasıydı.",
+   "kelime": 46,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 1F. Poliklinik binasının asansörü uzun süre arızalı kaldığı için merdiven kullanıldı. ASMs treatment can change the levels of different sex hormones, such as increasing sex hormone-binding globulin (SHBG) concentrations in women, which can reduce levels of bioactive testosterone and estradiol, which may cause menstrual disturbances, sexual problems, and reduction of fertility. Merdiven boşluğundaki panoya asılan duyurular da ayrıca fotoğraflandı.",
+   "kelime": 60,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 1G. Fotoğraflar daha sonra tarih sırasına göre numaralanıp bir klasörde toplandı. \"This cross-sectional study assessed the knowledge of the management of WWE among general practitioners, neurologists, and gynecologist-obstetricians. It was conducted via voluntary online questionnaire in Estonia from June to September 2022.\" Klasördeki dosyaların adları gün, ay ve birim kısaltmasından oluşacak biçimde düzenlendi.",
+   "kelime": 54,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  },
+  {
+   "metin": "Bölüm 1H. Aralık ortasında bütün notlar tek bir tabloya aktarılarak ilk özet çıkarıldı. “A literature review indicates that the physicians’ knowledge of WWE is lacking, particularly about the menstrual cycle, impact on seizure activity, contraceptives, ASMs interaction, pharmacokinetic alternations during pregnancy, teratogenicity effects, breastfeeding, and effects of ASMs on bone health and sexual function.” Özet tablonun son sütununa her gözlem için kısa bir yorum eklendi. Bölüm 1I. Yorumların büyük kısmı ulaşım güçlüğü ve randevu saatleriyle ilgiliydi. 'On the other hand, ASMs have endocrine side effects that might impact fertility, sexuality, thyroid function, and bone health, which impact their well-being and quality of life in WWE.' Grup, ocak ayında aynı düzeni sürdürmeye ve notları aylık olarak birleştirmeye karar verdi.",
+   "kelime": 118,
+   "turnitin_ai": false,
+   "turnitin_vurgulu_kelime": 0
+  }
+ ]
+}

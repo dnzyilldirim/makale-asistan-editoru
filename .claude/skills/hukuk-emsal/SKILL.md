@@ -41,6 +41,6 @@ Dosya adı: `yargitay-3hd-2020-1234-2021-5678.md`. İçerik:
 
 ## 5. Dilekçede kullanım
 - "Hukuki Sebepler" ve olaylar bölümünde: dayanılan ilke + künye (ör. *Yargıtay 3. HD, E. 2020/1234, K. 2021/5678, T. 01.03.2021*), gerekirse kısa birebir alıntı.
-- Dilekçenin zorunlu unsurları için fakülte profiline bak (HMK m. 119 vb.).
+- Dilekçenin zorunlu unsurları için çalışma alanı profiline bak (HMK m. 119 vb.).
 - Her künyeyi `kaynaklar/emsal/` kaydıyla eşleştir; kaydı olmayan künye metinde kalmaz.
 - Gerçek bir uyuşmazlıkta belgenin avukat/öğretim elemanı denetiminden geçmesi gerektiğini bir kez hatırlat.
